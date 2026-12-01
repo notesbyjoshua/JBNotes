@@ -11,6 +11,15 @@ import ReferenceSheetDrawer from './ReferenceSheetDrawer.astro';
 import { findReferenceSheet } from '../data/reference-sheets';
 const path = Astro.url.pathname;
 const isNote = path.startsWith('/notes/');
+const workInProgressSections = [
+  'math', 'chemistry', 'sat', 'ap/apush', 'ap/ap-physics-c-em',
+  'ap/chemistry', 'ap/chem', 'ap/biology', 'ap/statistics', 'ap/stats',
+];
+const notePath = path.replace(/^\/notes\//, '').replace(/\/$/, '');
+const workInProgress = isNote && (
+  workInProgressSections.some((section) => notePath === section || notePath.startsWith(`${section}/`)) ||
+  ['diffeq', 'appintegration', 'ppvvfunc', 'infsumseries'].some((unit) => notePath === `ap/calculus/${unit}`)
+);
 // Cheatsheet drawer: show on notes in a section that has a cheatsheet, except
 // on the cheatsheet page itself.
 const sheet = isNote ? findReferenceSheet(path) : null;
@@ -24,6 +33,11 @@ const isPracticeSubject = path.startsWith('/practiceproblems/') && path !== '/pr
 const filePath = (Astro.locals as any).starlightRoute?.entry?.filePath as string | undefined;
 const editHref = isNote && filePath ? `/admin/edit?path=${encodeURIComponent(`astro/${filePath}`)}` : null;
 ---
+{workInProgress && (
+  <aside class="note-draft-banner" aria-label="Note status" data-pagefind-ignore>
+    This page is a work in progress and hasn’t been finalized yet.
+  </aside>
+)}
 <div class="page-title-row">
   <Default><slot /></Default>
   {isNote && (
@@ -63,6 +77,18 @@ const editHref = isNote && filePath ? `/admin/edit?path=${encodeURIComponent(`as
 {isNote && filePath && <NoteUpdates filePath={filePath} />}
 {isNote && <Highlighter slug={path} />}
 {isPracticeSubject && <PracticeFilters />}
+
+<style>
+  .note-draft-banner {
+    margin-block-end: 1rem;
+    padding: 0.65rem 0.9rem;
+    border-inline-start: 4px solid var(--sl-color-orange-high);
+    border-radius: 0.25rem;
+    background: var(--sl-color-orange-low);
+    color: var(--sl-color-text);
+    font-size: var(--sl-text-sm);
+  }
+</style>
 
 <script>
   import { canEditNotePath, getCurrentUser, getSupabase, type SessionUser } from '../lib/supabase';
