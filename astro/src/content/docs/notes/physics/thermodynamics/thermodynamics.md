@@ -5,522 +5,200 @@ sidebar:
   order: 1
 ---
 
----
+## Temperature and thermal equilibrium
 
-This page is written in collaboration with Michael Zhao.
+Two objects are in thermal contact when they can exchange energy by heating. If that contact produces no net heat flow, they are in thermal equilibrium. The **zeroth law** says that if objects $$A$$ and $$B$$ are each in thermal equilibrium with a third object $$C$$, they are in equilibrium with each other. This lets us compare their temperatures by using the same thermometer for both.
 
----
+A thermometer tracks a reproducible change, such as the length of a rod, the volume of a liquid, electrical resistance, or the pressure of a fixed amount of gas. The ice and steam points of water at standard atmospheric pressure give the traditional Celsius reference points. Celsius and kelvin intervals have the same size.
 
-## Temperature and the Zeroth Law of Thermodynamics
+### The gas thermometer
 
-<div class="theorem-box">
+Keep the amount and volume of a dilute gas fixed. Its pressure is approximately linear in Celsius temperature, $$p=p_0+bT_C$$. Measure the pressure $$p_0$$ at the ice point and $$p_{100}$$ at the steam point, both defined at one atmosphere. The pressure rise per degree is $$b=(p_{100}-p_0)/(100^\circ\mathrm C)$$, so a pressure reading $$p$$ corresponds to $$T_C=(p-p_0)/b$$.
 
-**Theorem (Zeroth Law of Thermodynamics).** If systems $$A$$ and $$B$$ are each in thermal equilibrium with a third system $$C$$, then $$A$$ and $$B$$ are in thermal equilibrium with each other.
+Extrapolating that line to zero pressure gives $$-p_0/b\approx-273.15^\circ\mathrm C$$. Kelvin uses the same size interval but takes this intercept as its zero, so $$T=T_C+273.15$$ when $$T_C$$ is the numerical Celsius reading. This is an extrapolation of dilute-gas behavior. A real gas may condense well before reaching that temperature.
 
-</div>
+## Molecular motion and internal energy
 
-This is what lets temperature be a well-defined property: a thermometer (system $$C$$) can be used to compare any two systems. Two systems placed in thermal contact eventually reach the same temperature.
+A particle in the model can be an atom, a molecule, or an ion, depending on what stays intact through the process. In a solid, particles vibrate near lattice sites. In a liquid, they remain near their neighbors briefly and then move to other locations. In a gas they travel between collisions. Translation, rotation, and vibration are all possible forms of microscopic motion.
 
-The temperature scales are related by
+Particles interact primarily through electromagnetic forces, such as attractions between oppositely charged ions in a crystal or between water molecules. **Internal energy** $$U$$ combines microscopic kinetic energy and the energy of these interactions, measured in the system’s center-of-mass frame. A container can gain bulk kinetic energy when you move it without warming the contents or changing their internal energy.
 
-$$
-T_C = T - 273.15,
-\qquad
-T_F = 1.8\,T_C + 32,
-$$
+## Heat transfer
 
-where $$T$$ is in kelvin. The triple point of water defines the kelvin,
+Heat $$Q$$ is energy crossing the system boundary because of a temperature difference. It is measured in joules. Conduction transfers energy through contact, convection carries it through bulk fluid motion, and radiation carries it by electromagnetic waves.
 
-$$
-T_{\text{tr}} = 273.16\text{ K}.
-$$
+### Thermal conduction
 
-A **constant-volume gas thermometer** measures temperature through the pressure of a fixed volume of gas, read off as a height difference $$h$$ in a mercury manometer. Extrapolating the pressure of a dilute gas to zero defines absolute zero.
+In a uniform slab, each layer passes energy to its colder neighbor. The heat current increases with cross-sectional area $$A$$ and with the steepness of the temperature gradient. Fourier’s law gives a heat flux $$\vec j_Q=-k\nabla T$$, where $$k$$ is thermal conductivity. The minus sign points the flux toward lower temperature.
 
-## Thermal Expansion
+<img class="note-img note-img--w480" src="/assets/physics/usapho/thermo-conduction.svg" alt="An insulated slab conducts heat from its hot left face to its cold right face" loading="lazy" decoding="async" />
 
-Most materials expand when heated due to the increased motion of its atoms. For a solid, the change in any length is
+For a rod of length $$L$$ with insulated sides and fixed end temperatures $$T_H$$ and $$T_L$$, the steady temperature varies linearly. Putting its gradient into Fourier’s law gives the heat current
 
 $$
-\Delta L = \alpha L\,\Delta T,
+P_{\rm cond}=kA\frac{T_H-T_L}{L}.
 $$
 
-where $$\alpha$$ is the **coefficient of linear expansion**.
-
-For an **isotropic** solid (same material everywhere) the fractional change $$\Delta L/L = \alpha\,\Delta T$$ is the same for every line in the body — length, thickness, face diagonal, body diagonal, and the diameter of a hole punched in it. The expansion behaves like a photographic enlargement in three dimensions. Consequently, area and volume scale as
+To see where the diffusion equation comes from, take a thin slice between $$x$$ and $$x+dx$$. Write the signed heat current in the positive $$x$$ direction as $$P(x)=-kA\,dT/dx$$. The slice gains energy at the rate $$P(x)-P(x+dx)\simeq-(dP/dx)\,dx$$. It has mass $$\rho A\,dx$$, so its thermal energy increases at the rate $$\rho cA\,dx\,\partial_tT$$. Equating these rates and canceling the slice volume gives $$\rho c\,\partial_tT=k\,\partial_x^2T$$ for constant $$k$$. The three-dimensional version adds the imbalance of heat flow along the other two directions:
 
 $$
-\Delta A = 2\alpha A\,\Delta T,
-\qquad
-\Delta V = 3\alpha V\,\Delta T.
+\rho c\,\partial_t T=-\nabla\cdot\vec j_Q=k\nabla^2 T,
+\qquad \alpha=\frac{k}{\rho c}.
 $$
 
-A common trap: a hole in a plate gets *larger* when the plate is heated, not smaller, because every line lengthens in the same ratio.
+The diffusivity $$\alpha$$ controls how quickly a temperature difference spreads. In the steady one-dimensional rod, $$\partial_tT=0$$ implies $$d^2T/dx^2=0$$, which is why the temperature profile is linear.
 
-For a liquid we describe expansion by volume directly,
+### Thermal radiation
 
-$$
-\Delta V = \beta V\,\Delta T,
-$$
-
-where $$\beta$$ is the **coefficient of volume expansion** (so $$\beta = 3\alpha$$ for an isotropic solid). Water is the famous exception to $$\beta > 0$$: between $$0^\circ\text{C}$$ and about $$4^\circ\text{C}$$ it *contracts* on heating, reaching maximum density (minimum specific volume) near $$4^\circ\text{C}$$. This is due to IMFs and other chemical properties that won't be discussed here.
-
-Thermal expansion comes from the *asymmetry* of the interatomic potential energy curve $$U(r)$$. Near the equilibrium separation $$r_0$$ the well is steeper on the close-in side than on the far side. As temperature and vibrational energy rise, the average separation $$\langle r\rangle$$ creeps outward even though $$r_0$$ does not change. A perfectly symmetric (parabolic) well would give no expansion.
-
-A **bimetallic strip** bonds two metals with different $$\alpha$$ (e.g. brass and steel). Heating bends the strip toward the lower-$$\alpha$$ metal; coiling it into a helix turns this into a thermometer or thermostat switch.
-
-<div class="theorem-box">
-
-**Example.** Railroad track is laid in $$25\text{ m}$$ steel segments at $$10^\circ\text{C}$$. How wide must the expansion gap between consecutive segments be so the rails do not buckle when the temperature rises to $$50^\circ\text{C}$$? Take $$\alpha_{\text{steel}} = 1.1\times 10^{-5}\ ^\circ\text{C}^{-1}$$.
-
-Each segment lengthens by
-
-$$
-\Delta L = \alpha L\,\Delta T = (1.1\times 10^{-5})(25)(40) = 1.1\times 10^{-2}\text{ m}.
-$$
-
-So a gap of about $$11\text{ mm}$$ is needed. Note that we used the installed length and the temperature *change* (the size of a degree is the same in $$^\circ\text{C}$$ and $$^\circ\text{K}$$); the absolute temperature never enters.
-
-</div>
-
-## The Ideal Gas
-
-<div class="theorem-box">
-
-**Theorem (Ideal Gas Law).** Pressure, volume, temperature, and amount of gas are tied together by
-
-$$
-PV = nRT = Nk_BT.
-$$
-
-</div>
-
-Here
-
-$$
-k_B = 1.38\times 10^{-23}\text{ J/K},
-\qquad
-N_A = 6.02\times 10^{23}\text{ mol}^{-1},
-\qquad
-N = nN_A,
-$$
-
-and the molar gas constant is
-
-$$
-R = k_B N_A = 8.31\text{ J/(mol·K)}.
-$$
-
-$$n$$ is the number of moles of gas (see AP Chemistry for more information), $$N$$ is the number of particles, $$P$$ is pressure, $$V$$ is volume, $$T$$ is temperature (in Kelvin), $$N_A$$ is **Avogadro's number**, and $$k_B$$ is **Boltzmann's constant**.
-
-The model rests on a handful of assumptions:
-
-1. The gas is made of particles in random motion obeying Newton's laws (no quantum effects).
-2. The number of molecules is very large.
-3. The molecules occupy a negligible fraction of the container volume.
-4. No forces act on a molecule except during collisions (with walls or other molecules).
-5. All collisions are elastic and of negligible duration.
-
-### Brownian motion
-
-Robert Brown observed fine particles suspended in a fluid jittering randomly. Einstein modeled this as the cumulative effect of molecular bombardment: for a sphere of radius $$a$$ suspended in a gas of viscosity $$\eta$$,
-
-$$
-\langle(\Delta x)^2\rangle = \frac{RT}{3\pi\eta a N_A}\,\Delta t.
-$$
-
-Note that $$\langle\rangle$$ denotes the average. Jean Baptiste Perrin used measurements of $$\langle(\Delta x)^2\rangle$$ to deduce $$N_A \sim 6\times 10^{23}$$. Qualitatively, a larger $$N_A$$ would mean the bombardment on opposite sides nearly balances (less jitter); a smaller $$N_A$$ would mean bigger fluctuations.
-
-### Pressure from kinetic theory
-
-Treating wall collisions as elastic momentum reversals and extrapolating from one dimension to three gives
-
-$$
-p = \tfrac13 \rho \langle v^2\rangle,
-$$
-
-where $$\rho$$ is the mass density. Solving for the root-mean-square speed,
-
-$$
-v_{\text{rms}} = \sqrt{\langle v^2\rangle} = \sqrt{\frac{3p}{\rho}} = \sqrt{\frac{3k_BT}{m}} = \sqrt{\frac{3RT}{M}}.
-$$
-
-<div class="theorem-box">
-
-**Example.** Find the rms speed of nitrogen molecules ($$\text{N}_2$$, molar mass $$M = 0.028\text{ kg/mol}$$) in air at $$T = 300\text{ K}$$.
-
-Using $$v_{\text{rms}} = \sqrt{3RT/M}$$,
-
-$$
-v_{\text{rms}} = \sqrt{\frac{3(8.31)(300)}{0.028}} = \sqrt{2.67\times 10^{5}} \approx 517\text{ m/s}.
-$$
-
-This is comfortably faster than the speed of sound in air ($$\sim 340\text{ m/s}$$), which makes sense — sound propagates through the same molecular collisions, just slower than the typical molecular speed.
-
-</div>
-
-### Mean free path
-
-A molecule sweeps out a cylinder as it moves; treating it as having effective diameter $$2d$$ (all other molecules being points) and counting collisions gives the **mean free path**
-
-$$
-\lambda = \frac{V}{N\pi d^2}.
-$$
-
-Two refinements: using $$pV = Nk_BT$$ converts this to
-
-$$
-\lambda = \frac{k_BT}{\pi d^2 p},
-$$
-
-and accounting for the fact that the *relative* speed between molecules exceeds the average speed introduces a factor of $$\sqrt 2$$:
-
-$$
-\lambda = \frac{k_BT}{\sqrt2\,\pi d^2 p}.
-$$
-
-### Real gases
-
-For real gases the ideal gas law is the first term of the **virial expansion**
-
-$$
-pV = nRT\left[1 + B_1\frac{n}{V} + B_2\left(\frac nV\right)^2 + \cdots\right],
-$$
-
-which reduces to the ideal gas law as the density $$n/V \to 0$$. The **van der Waals equation** corrects separately for molecular volume and intermolecular attraction:
-
-$$
-\left(p + \frac{an^2}{V^2}\right)(V - nb) = nRT.
-$$
-
-The constant $$a>0$$ for attractive forces: a molecule approaching the wall is pulled back by the others behind it, softening its impact and lowering the pressure. The constant $$b$$ accounts for the finite volume the molecules themselves occupy.
-
-## Heat and Heat Transfer
-
-**Heat** is energy that flows between a system and its environment *because of a temperature difference*. By convention $$Q>0$$ when heat flows into the system. Heat and work are *not* state functions (quantities whose values do not depend on the path). A system does not "contain" heat or work; these describe energy transfer during a process between states.
-
-### Conduction
-
-For a slab of thickness $$\Delta x$$ and cross-section $$A$$, the rate of heat flow is
-
-$$
-H = kA\frac{\Delta T}{\Delta x},
-$$
-
-where $$k$$ is the **thermal conductivity** (units W/m·K). In differential form,
-
-$$
-H = -kA\frac{dT}{dx},
-$$
-
-with the minus sign because heat flows down the temperature gradient. For a rod of length $$L$$ between fixed temperatures $$T_H > T_L$$,
-
-$$
-H = kA\frac{T_H - T_L}{L}.
-$$
-
-Building materials are rated by the **R-value** (thermal resistance)
-
-$$
-R = \frac Lk.
-$$
-
-Conductances in series add like resistances (same $$H$$, temperature drops add); in parallel the areas add.
-
-<div class="theorem-box">
-
-**Example.** Two slabs with thicknesses $$L_1, L_2$$ and conductivities $$k_1, k_2$$ are stacked face to face. The outer faces are held at $$T_1$$ and $$T_2$$ (with $$T_2 > T_1$$). In steady state, find the rate of heat flow and the interface temperature $$T_x$$.
-
-In steady state no energy piles up at the interface, so the same $$H$$ flows through both slabs:
-
-$$
-H = \frac{k_1 A (T_x - T_1)}{L_1} = \frac{k_2 A (T_2 - T_x)}{L_2}.
-$$
-
-Solving the right-hand equality for $$T_x$$ and substituting back gives a result that looks exactly like resistors in series — the thermal resistances $$L/k$$ add:
-
-$$
-H = \frac{A(T_2 - T_1)}{\dfrac{L_1}{k_1} + \dfrac{L_2}{k_2}},
-\qquad
-T_x = \frac{k_1 L_2\,T_1 + k_2 L_1\,T_2}{k_1 L_2 + k_2 L_1}.
-$$
-
-The same idea extends to any number of layers: just sum all the $$L_i/k_i$$ in the denominator.
-
-</div>
-
-### Convection and radiation
-
-**Convection** transfers heat through bulk fluid motion: warmed fluid expands, becomes less dense, and rises while cooler fluid sinks, setting up a circulation.
-
-**Radiation** transfers energy by electromagnetic waves, requiring no medium. Every object emits radiation depending on its temperature; the power radiated scales as the fourth power of the Kelvin temperature (see [Stellar Physics](/notes/physics/modern-stellar/stellarphys/)). Earth's average temperature levels off near $$300\text{ K}$$ because at that temperature it radiates energy away as fast as it absorbs it from the Sun.
+A surface at absolute temperature $$T$$ emits power $$P_{\rm em}=e\sigma AT^4$$, where $$e$$ is emissivity and $$\sigma\approx5.67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$$. An ideal blackbody absorbs all incident radiation and has $$e=1$$. Emissivity and absorptivity agree when compared at the same wavelength and direction. In the simple model where one constant $$e$$ describes both, a surface surrounded by an enclosure at $$T_{\rm s}$$ absorbs $$e\sigma AT_{\rm s}^4$$. Its net radiative loss is then $$e\sigma A(T^4-T_{\rm s}^4)$$. Equal temperatures give no net transfer even though both bodies are still radiating.
 
 ### Heat capacity and latent heat
 
-The **heat capacity** of a body and the **specific heat** of its material are
+Heat capacity describes how much energy must be added as heat to raise temperature along a specified process. For a body of mass $$m$$ with approximately constant specific heat $$c$$,
 
 $$
-C = \frac{Q}{\Delta T},
-\qquad
-c = \frac Cm = \frac{Q}{m\,\Delta T}.
+C=\frac{\delta Q}{dT},\qquad c=\frac{C}{m},\qquad Q=mc\Delta T.
 $$
 
-Therefore the heat to change temperature is
+The process matters because some heat can go into work. Water has a comparatively large specific heat, approximately $$4.2\times10^3\ \mathrm{J/(kg\,K)}$$.
+
+During melting or boiling at fixed pressure, the phase can change while the temperature stays at the transition temperature. An amount $$m$$ that melts or vaporizes absorbs heat $$Q=mL_{\rm lat}$$, where $$L_{\rm lat}$$ is the latent heat per unit mass for that transition. The energy goes into changing internal energy and, especially for vaporization, doing expansion work against the surroundings.
+
+## Work and the first law
+
+Internal energy can rise without heat entering. When two surfaces slide, friction reduces their mechanical energy by $$f\Delta x_{\rm rel}$$ for constant friction magnitude $$f$$. If both are included in an insulated system and this energy is dissipated internally, their combined internal energy rises by that amount.
+
+For a sealed gas under a piston of area $$A$$, an outward displacement $$dx$$ changes the volume by $$dV=A\,dx$$. Work done **on** the gas is negative during expansion against a positive resisting pressure. In the usual piston model,
 
 $$
-Q = mc \Delta T,
-\qquad
-Q = m\int_{T_i}^{T_f} c\,dT
+\delta W=-F_{\rm ext}\,dx=-p_{\rm ext}A\,dx=-p_{\rm ext}\,dV,
+\qquad W=-\int_{V_i}^{V_f}p_{\rm ext}\,dV.
 $$
 
-if $$c$$ varies with temperature. For a phase change at constant temperature, the **latent heat** (heat of transformation) gives
-
-$$
-Q = Lm,
-$$
-
-with $$L_f$$ for fusion (melting/freezing) and $$L_v$$ for vaporization (boiling/condensing).
-
-A useful empirical fact: the molar heat capacity (specific heat times molar mass) of most solids approaches about $$25\text{ J/(mol·K)}$$ at high temperature (the Dulong–Petit value), falling off toward zero at low temperature.
+For a mechanically reversible path $$p_{\rm ext}=p$$ in the limiting sense, so the signed area under a pressure–volume curve gives the work. Different paths between the same states can enclose different areas.
 
 <div class="theorem-box">
 
-**Example.** How much heat is needed to turn $$50\text{ g}$$ of ice at $$-10^\circ\text{C}$$ into water at $$20^\circ\text{C}$$? Use $$c_{\text{ice}} = 2100\ \text{J/(kg·K)}$$, $$c_{\text{water}} = 4186\ \text{J/(kg·K)}$$, and $$L_f = 3.34\times 10^{5}\ \text{J/kg}$$.
-
-Do the problem in three stages — never melt and warm in one step, because melting happens at constant temperature.
-
-1. Warm the ice from $$-10^\circ\text{C}$$ to $$0^\circ\text{C}$$: $$\;Q_1 = mc_{\text{ice}}\,\Delta T = (0.050)(2100)(10) = 1050\text{ J}.$$
-2. Melt the ice at $$0^\circ\text{C}$$: $$\;Q_2 = mL_f = (0.050)(3.34\times 10^{5}) = 16{,}700\text{ J}.$$
-3. Warm the meltwater from $$0^\circ\text{C}$$ to $$20^\circ\text{C}$$: $$\;Q_3 = mc_{\text{water}}\,\Delta T = (0.050)(4186)(20) = 4186\text{ J}.$$
-
-The total is
+**Theorem (First law of thermodynamics).** For a closed system with no change in bulk mechanical energy,
 
 $$
-Q = Q_1 + Q_2 + Q_3 \approx 2.2\times 10^{4}\text{ J} = 22\text{ kJ}.
+\Delta U=Q+W,
 $$
 
-The melting step requires much more heat because latent heats are typically much larger than the heat for a modest temperature change.
+where $$Q>0$$ denotes heat entering the system and $$W>0$$ denotes work done on it.
 
 </div>
 
-When the temperature difference $$\Delta T$$ between a body and its surroundings is small, the cooling rate is proportional to that difference:
+An insulated gas can warm during compression because $$Q=0$$ and $$W>0$$. Both heat and work describe how energy crosses the boundary, while $$U$$ is a property of the equilibrium state.
+
+This also explains why the latent heat is not necessarily the internal energy change. In a phase transition at constant pressure with volume work only, the first law gives $$\Delta U=mL_{\rm lat}-p\Delta V$$. For vaporization, some of the supplied heat goes into pushing back the surroundings as the vapor takes up more volume.
+
+## The ideal gas
+
+For a dilute gas, model the molecules as particles whose own volumes are negligible and whose interactions are limited to brief elastic collisions. Pressure comes from momentum transferred to the walls. For a fixed amount of ideal gas, internal energy depends on temperature. At a common pressure and temperature, equal gas volumes contain equal numbers of molecules by **Avogadro’s law**. The particle count is $$N=nN_A$$, where $$n$$ is the number of moles and $$N_A\approx6.022\times10^{23}\ \mathrm{mol^{-1}}$$.
+
+In a mixture of nonreacting ideal gases, each gas contributes a **partial pressure** equal to the pressure it would exert alone in the same container at the same temperature. The wall receives impacts from every species, so **Dalton’s law** gives $$p=\sum_i p_i$$. If two gas samples initially occupy equal volumes at the same temperature and are then combined in a container of that same volume, their initial pressures add to give the final pressure.
+
+### Boyle’s law and isothermal processes
+
+At fixed temperature and particle count, $$pV=p_iV_i$$. In a quasistatic expansion, this gives the work done on the gas:
 
 $$
-\frac{d\,\Delta T}{dt} = -A\,\Delta T
+W=-\int_{V_i}^{V_f}p\,dV
+  =-p_iV_i\int_{V_i}^{V_f}\frac{dV}{V}
+  =-p_iV_i\ln\frac{V_f}{V_i}.
+$$
+
+Because the ideal gas ends at the same temperature, $$\Delta U=0$$. The gas must absorb $$Q=-W$$ during an expansion to replace the work it delivers.
+
+### Gay-Lussac’s law and isochoric processes
+
+At fixed volume and particle count, $$p/T$$ stays constant. There is no volume work. The heat absorbed goes into internal energy, giving $$Q_V=\Delta U=nC_V\Delta T$$ for constant molar heat capacity $$C_V$$.
+
+The fixed-volume process is a convenient way to *measure* the energy change, but the result for $$\Delta U$$ also applies to an ideal gas that changes volume. Since $$U$$ depends only on $$T$$ for this gas, any two paths between the same temperatures give the same $$\Delta U$$. With the additive energy reference suppressed, this model writes $$U=nC_VT$$.
+
+### Charles’s law and isobaric processes
+
+At fixed pressure and particle count, $$V/T$$ stays constant. The gas does work when it expands, so $$W=-p\Delta V$$. For the same temperature rise, the gas requires more heat than in the fixed-volume case. The extra heat is the energy $$p\Delta V$$ needed to do that work.
+
+### Equation of state and paths
+
+To combine the experimental laws, connect $$(p_i,V_i,T_i)$$ to $$(p_f,V_f,T_f)$$ by two convenient steps. First change the volume to $$V_f$$ at temperature $$T_i$$; Boyle’s law gives the intermediate pressure $$p_*V_f=p_iV_i$$. Then keep $$V_f$$ fixed and change the temperature to $$T_f$$; Gay-Lussac’s law gives $$p_*/T_i=p_f/T_f$$. Eliminating $$p_*$$ gives $$p_iV_i/T_i=p_fV_f/T_f$$. This relates the states even if the gas actually took a different path. The constant is proportional to the amount of gas, so
+
+$$
+pV=nRT=Nk_BT,\qquad R=N_Ak_B.
+$$
+
+At constant pressure this gives $$p\Delta V=nR\Delta T$$. Substituting into the first law,
+
+$$
+Q_p=\Delta U-W=nC_V\Delta T+p\Delta V
+   =n(C_V+R)\Delta T.
+$$
+
+By definition $$Q_p=nC_p\Delta T$$, so $$C_p-C_V=R$$. The difference is the expansion work per mole per kelvin at constant pressure.
+
+The two forms of the gas law use $$R\approx8.31\ \mathrm{J/(mol\,K)}$$ and $$k_B\approx1.38\times10^{-23}\ \mathrm{J/K}$$. As a scale check, one mole at $$0^\circ\mathrm C$$ and $$1\ \mathrm{atm}$$ occupies $$V=RT/p\approx0.0224\ \mathrm{m^3}=22.4\ \mathrm L$$.
+
+For fixed $$n$$, two of $$p,V,T$$ determine the third. Each equilibrium state is a point on a pressure–volume diagram. A **quasistatic** process travels slowly enough for successive states to be approximately in equilibrium, so the path can be drawn as a curve. Equilibrium endpoints can also be marked for a rapid process, but a dashed line joining them is only a guide if the gas has no single pressure or temperature in between.
+
+### Adiabatic processes
+
+An adiabatic process has $$Q=0$$. For a mechanically reversible ideal-gas path, the first law gives $$nC_V\,dT=-p\,dV$$. This already gives the sign of the temperature change: an insulated gas cools when it expands and does work. To get the pressure as a function of volume, differentiate $$pV=nRT$$ at fixed $$n$$:
+
+$$
+nR\,dT=p\,dV+V\,dp.
+$$
+
+Eliminate $$dT$$ between the two equations:
+
+$$
+-R\,p\,dV=C_V(p\,dV+V\,dp)
 \quad\Longrightarrow\quad
-\Delta T = \Delta T_0\,e^{-At}.
+C_VV\,dp+C_pp\,dV=0.
 $$
 
-The excess temperature decays exponentially. This is **Newton's Law of Cooling**.
-
-## The First Law of Thermodynamics
-
-<div class="theorem-box">
-
-**Theorem (First Law of Thermodynamics).** Energy is conserved when we count both heat and work:
+Divide by $$C_VpV$$ and integrate from the initial to the final state, taking $$\gamma=C_p/C_V$$ to be constant:
 
 $$
-\Delta E_{\text{int}} = Q + W.
+\frac{dp}{p}+\gamma\frac{dV}{V}=0
+\quad\Longrightarrow\quad
+\ln\frac{p_f}{p_i}+\gamma\ln\frac{V_f}{V_i}=0
+\quad\Longrightarrow\quad p_fV_f^\gamma=p_iV_i^\gamma.
 $$
 
-</div>
+Using the ideal-gas law to eliminate $$p$$ or $$V$$ gives the equivalent forms $$TV^{\gamma-1}=\mathrm{constant}$$ and $$p^{1-\gamma}T^\gamma=\mathrm{constant}$$. Use whichever form contains the variables given in the problem. At a state $$(p,V)$$, an isotherm has slope $$-p/V$$ and an adiabat has slope $$-\gamma p/V$$. Since $$C_p>C_V$$, the adiabat is steeper: increasing the volume reduces pressure, and the accompanying cooling reduces it further.
 
-In this sign convention, $$Q$$ is the heat added *to* the system and $$W$$ is the work done *on* the system, so both positive $$Q$$ and positive $$W$$ raise the internal energy.
-
-:::warning
-Some texts write $$\Delta E_{\text{int}} = Q - W$$ with $$W$$ as work done *by* the gas; be careful which convention a problem uses.
-:::
-
-### Work done on a gas
-
-The work done *on* the gas during a volume change is
+Write $$K=p_iV_i^\gamma$$. The work done on the gas is
 
 $$
-W = -\int p\,dV.
+\begin{aligned}
+W&=-K\int_{V_i}^{V_f} V^{-\gamma}\,dV\\
+ &=\frac{K}{\gamma-1}\left(V_f^{1-\gamma}-V_i^{1-\gamma}\right)
+ =\frac{p_fV_f-p_iV_i}{\gamma-1}.
+\end{aligned}
 $$
 
-The sign is the subtle part: when the gas expands ($$dV>0$$) it does positive work on its surroundings, so negative work is done *on* the gas. On a $$pV$$ diagram the magnitude of the work is the area under the curve, and **work is path-dependent** — different paths between the same endpoints give different work.
+The last expression also follows from $$W=\Delta U=nC_V(T_f-T_i)$$ since $$\gamma-1=R/C_V$$ and $$pV=nRT$$. In an expansion $$W<0$$ with this sign convention.
+### Free expansion into a vacuum
 
-The internal energy of an ideal gas depends only on temperature. With $$f$$ degrees of freedom (talked about in the next section),
+When a partition breaks in an insulated vessel, a gas spreads into the evacuated space. It pushes against no resisting pressure and exchanges no heat, so $$W=Q=0$$ and $$\Delta U=0$$. An ideal gas then has equal initial and final temperatures. There is no quasistatic path between the endpoints during the actual expansion. Although it is adiabatic in the sense of zero heat transfer, the reversible relation $$pV^\gamma=\mathrm{constant}$$ does not apply.
 
-$$
-E_{\text{int}} = \frac f2 nRT,
-\qquad
-\Delta E_{\text{int}} = \frac f2 nR\,\Delta T = nC_V\,\Delta T.
-$$
+The [Boltzmann distribution and heat engines](/notes/physics/thermodynamics/boltzmann-distribution-and-heat-engines/) notes explain how molecular motion produces pressure and how gas processes combine into cycles.
 
-### Degrees of freedom and equipartition
+:::equations
 
-The total kinetic energy of a molecule splits among independent quadratic terms (translational, rotational, and for some molecules vibrational):
+| Idea | Relation | Conditions |
+|---|---|---|
+| Conducted heat current | $$P_{\rm cond}=kA(T_H-T_L)/L$$ | Uniform rod, steady flow, insulated sides |
+| Heat diffusion | $$\partial_t T=\alpha\nabla^2T,\quad\alpha=k/(\rho c)$$ | Constant material properties, no internal heating |
+| Emitted radiation | $$P_{\rm em}=e\sigma AT^4$$ | Absolute temperature |
+| Heating or phase change | $$Q=mc\Delta T,\quad Q=mL_{\rm lat}$$ | Constant $$c$$ for a temperature change, latent heat for a phase change |
+| First law and piston work | $$\Delta U=Q+W,\quad W=-\int p_{\rm ext}\,dV$$ | Work on the gas is positive |
+| Ideal gas and partial pressure | $$pV=nRT=Nk_BT,\quad p=\sum_i p_i$$ | Ideal-gas model |
+| Isothermal | $$W=-nRT\ln(V_f/V_i),\quad Q=-W$$ | Reversible ideal-gas path |
+| Gas heat capacities | $$Q_V=nC_V\Delta T,\quad Q_p=nC_p\Delta T,\quad C_p-C_V=R$$ | Constant heat capacities, fixed volume or pressure as indicated |
+| Adiabat | $$pV^\gamma=\mathrm{constant},\quad TV^{\gamma-1}=\mathrm{constant}$$ | Reversible ideal gas, constant heat capacities |
+| Adiabatic work on the gas | $$W=\Delta U=nC_V\Delta T=(p_fV_f-p_iV_i)/(\gamma-1)$$ | Ideal gas, constant heat capacities, no heat transfer |
 
-$$
-K = \tfrac12 mv_x^2 + \tfrac12 mv_y^2 + \tfrac12 mv_z^2 + \tfrac12 I_x\omega_x^2 + \tfrac12 I_y\omega_y^2 + \cdots
-$$
-
-The **equipartition theorem** says each independent degree of freedom carries an average energy $$\tfrac12 k_BT$$. Therefore
-
-$$
-E_{\text{int}} = N\left(\frac f2 k_BT\right) = \frac f2 nRT,
-$$
-
-with
-
-- monatomic gas: $$f = 3$$, so $$E_{\text{int}} = \tfrac32 nRT$$;
-- diatomic gas: $$f = 5$$ (3 translational + 2 rotational), so $$E_{\text{int}} = \tfrac52 nRT$$;
-- polyatomic gas (nonlinear): $$f = 6$$, so $$E_{\text{int}} = 3nRT$$.
-
-A linear molecule like $$\text{CO}_2$$ has no kinetic energy for rotation about its own axis, so that mode does not count. Vibration adds further degrees of freedom at high temperature.
-
-### Molar heat capacities of an ideal gas
-
-How much heat raises the temperature depends on how the heat is added.
-
-At constant volume no work is done, so
-
-$$
-Q = \Delta E_{\text{int}},
-\qquad
-C_V = \frac{Q}{n\,\Delta T} = \frac{\Delta E_{\text{int}}}{n\,\Delta T} = \frac f2 R.
-$$
-
-At constant pressure the gas also does expansion work. Substituting $$Q = nC_p\Delta T$$ and $$W = -nR\Delta T$$ into the first law (with $$\Delta E_{\text{int}}$$ the same as the constant-volume path between the same isotherms) gives **Mayer's relation**:
-
-$$
-C_p = C_V + R.
-$$
-
-The ratio of heat capacities,
-
-$$
-\gamma = \frac{C_p}{C_V},
-$$
-
-is called the adiabatic gas constant and controls adiabatic processes. Collecting values:
-
-| Gas | $$C_V$$ | $$C_p$$ | $$\gamma$$ |
-|---|---|---|---|
-| Monatomic | $$\tfrac32 R = 12.5$$ | $$\tfrac52 R = 20.8$$ | $$5/3 \approx 1.67$$ |
-| Diatomic | $$\tfrac52 R = 20.8$$ | $$\tfrac72 R = 29.1$$ | $$7/5 = 1.40$$ |
-| Polyatomic | $$\tfrac72 R = 24.9$$ | $$4R = 33.3$$ | $$4/3 \approx 1.33$$ |
-
-(Heat capacities in J/(mol·K).)
-
-## Thermodynamic Processes
-
-Each type of process is a different constraint applied to the first law. The table at the end summarizes them.
-
-### Isochoric (constant volume)
-
-No volume change means no work:
-
-$$
-W = 0,
-\qquad
-\Delta E_{\text{int}} = Q = nC_V\,\Delta T.
-$$
-
-All heat goes into internal energy.
-
-### Isobaric (constant pressure)
-
-$$
-W = -p\,\Delta V,
-\qquad
-Q = nC_p\,\Delta T,
-\qquad
-\Delta E_{\text{int}} = Q + W.
-$$
-
-### Isothermal (constant temperature)
-
-For an ideal gas $$\Delta E_{\text{int}} = 0$$, so $$Q = -W$$. The path is a hyperbola $$pV = \text{const}$$, and
-
-$$
-W = -\int_{V_i}^{V_f} p\,dV = -nRT\ln\frac{V_f}{V_i}.
-$$
-
-This work is negative when the gas expands ($$V_f > V_i$$) and positive when it is compressed.
-
-### Adiabatic (no heat flow)
-
-With $$Q = 0$$,
-
-$$
-\Delta E_{\text{int}} = W.
-$$
-
-The gas follows
-
-$$
-pV^\gamma = \text{const},
-\qquad
-TV^{\gamma-1} = \text{const},
-\qquad
-T^\gamma p^{1-\gamma} = \text{const}.
-$$
-
-Since $$\gamma > 1$$, an adiabat is steeper than an isotherm through the same point, so an adiabatic expansion does less work and cools the gas. Carrying out the integral,
-
-$$
-W = -\int_{V_i}^{V_f} p\,dV = \frac{1}{\gamma-1}\left(p_fV_f - p_iV_i\right).
-$$
-
-<div class="theorem-box">
-
-**Example.** A diatomic ideal gas ($$\gamma = 7/5$$) initially at $$T_i = 300\text{ K}$$ is compressed adiabatically to half its volume. Find the final temperature.
-
-Along an adiabat $$TV^{\gamma-1}$$ is constant, so
-
-$$
-T_f = T_i\left(\frac{V_i}{V_f}\right)^{\gamma-1} = 300\,(2)^{0.4}.
-$$
-
-Since $$2^{0.4} = e^{0.4\ln 2} \approx 1.32$$,
-
-$$
-T_f \approx 300(1.32) \approx 396\text{ K}.
-$$
-
-The gas heats up even though no heat was added — all of the compression work went into internal energy. This is the principle behind a diesel engine igniting fuel without a spark plug.
-
-</div>
-
-### Cyclical and free expansion
-
-Over a complete **cycle** the system returns to its initial state, so $$\Delta E_{\text{int}} = 0$$ and $$Q = -W$$: the net heat absorbed equals the net work done by the gas, which is the area enclosed by the cycle on a $$pV$$ diagram.
-
-In a **free expansion** a gas rushes into vacuum: no work is done ($$W=0$$) and no heat is exchanged ($$Q=0$$), so $$\Delta E_{\text{int}} = 0$$ and for an ideal gas $$\Delta T = 0$$. This is an irreversible, nonequilibrium process — the $$pV$$ path is not even well defined between the endpoints, though the endpoints themselves are equilibrium states, and cannot be reversed (unless you vacuum the surroundings) because gas will flow from high pressure to low pressure.
-
-### Thermodynamic process summary table
-
-Underlined results apply to ideal gases only.
-
-| Process | Restriction | First law | Other results |
-|---|---|---|---|
-| All | none | $$\Delta E_{\text{int}} = Q + W$$ | $$\underline{\Delta E_{\text{int}} = nC_V\Delta T}$$, $$W = -\int p\,dV$$ |
-| Adiabatic | $$Q = 0$$ | $$\Delta E_{\text{int}} = W$$ | $$\underline{W = (p_fV_f - p_iV_i)/(\gamma-1)}$$ |
-| Constant volume | $$W = 0$$ | $$\Delta E_{\text{int}} = Q$$ | $$Q = nC_V\Delta T$$ |
-| Constant pressure | $$\Delta p = 0$$ | $$\Delta E_{\text{int}} = Q + W$$ | $$W = -p\Delta V$$, $$Q = nC_p\Delta T$$ |
-| Isothermal | $$\Delta E_{\text{int}} = 0$$ | $$Q = -W$$ | $$\underline{W = -nRT\ln(V_f/V_i)}$$ |
-| Cycle | $$\Delta E_{\text{int}} = 0$$ | $$Q = -W$$ | |
-| Free expansion | $$Q = W = 0$$ | $$\Delta E_{\text{int}} = 0$$ | $$\underline{\Delta T = 0}$$ |
-
----
-
-## Problem-solving strategy
-
-Read the process first, then pick the constraint that turns the first law into something solvable:
-
-:::strategy
-1. **Heating/cooling or a phase change, no gas process**: Stack $$Q = mc\,\Delta T$$ for each temperature change and $$Q = Lm$$ for each phase change, and add (do the stages separately — never melt and warm in one step). For mixtures set $$\sum Q = 0$$.
-2. **Conduction / steady-state heat flow**: Use $$H = kA(T_H - T_L)/L$$, treat layers as thermal resistances $$R = L/k$$ in series (add $$L_i/k_i$$) and areas in parallel; the same $$H$$ flows through every series layer.
-3. **A named gas process**: Apply $$\Delta E_{\text{int}} = Q + W$$ with the matching constraint — isochoric $$W=0$$, isobaric $$W=-p\,\Delta V$$, isothermal $$\Delta E_{\text{int}}=0$$ so $$W=-nRT\ln(V_f/V_i)$$, adiabatic $$Q=0$$ with $$pV^\gamma=\text{const}$$ and $$W=(p_fV_f-p_iV_i)/(\gamma-1)$$. Always $$\Delta E_{\text{int}} = nC_V\Delta T$$.
-4. **Cycle on a $$pV$$ diagram**: $$\Delta E_{\text{int}}=0$$ over the cycle, so net $$\lvert W\rvert$$ = enclosed area = net heat; add up $$Q$$ leg by leg for efficiency.
-:::
-
-:::mistakes
-- Sign convention: this page uses $$\Delta E_{\text{int}} = Q + W$$ with $$W$$ done *on* the gas, so gas expansion gives $$W<0$$. Check which convention a problem uses before plugging in.
-- $$Q = nC_V\Delta T$$ only at constant volume and $$Q = nC_p\Delta T$$ only at constant pressure, but $$\Delta E_{\text{int}} = nC_V\Delta T$$ holds for *any* ideal-gas process.
-- Use the right degrees of freedom $$f$$ (3 monatomic, 5 diatomic, 6 nonlinear polyatomic); the wrong $$f$$ corrupts $$C_V$$, $$C_p$$, and $$\gamma$$.
-- In thermal-expansion problems a hole gets *larger* when heated, and only the temperature *change* matters — $$^\circ\text{C}$$ and K give the same $$\Delta T$$.
 :::

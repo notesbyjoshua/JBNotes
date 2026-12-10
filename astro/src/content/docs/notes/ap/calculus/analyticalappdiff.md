@@ -5,143 +5,6 @@ sidebar:
   order: 5
 ---
 
-## Mean Value Theorem (MVT) and Rolle's Theorem
-
-<div class="theorem-box">
-
-**Theorem (Mean Value Theorem).** If $$f$$ is continuous on $$[a,b]$$ and differentiable on $$(a,b)$$, then there exists $$c \in (a,b)$$ such that
-
-$$
-f'(c) = \frac{f(b)-f(a)}{b-a}.
-$$
-
-**Rolle's Theorem** is the special case where $$f(a)=f(b)$$.
-
-</div>
-
-The Mean Value Theorem says that under the right smoothness conditions, some instantaneous rate equals the average rate over the interval.
-
-The hypotheses are essential:
-
-:::conditions
-- Continuous on $$[a,b]$$
-- Differentiable on $$(a,b)$$
-:::
-
-If either hypothesis fails, the theorem may not apply, even if the conclusion happens to be true.
-
-Rolle's Theorem is the same idea when the average rate is zero. If a smooth function starts and ends at the same height, then somewhere in between it has a horizontal tangent.
-
-<div class="theorem-box">
-
-**Proof (MVT).** Define the secant-line function through the endpoints:
-
-$$
-L(x)=f(a)+\frac{f(b)-f(a)}{b-a}(x-a).
-$$
-
-Now define
-
-$$
-g(x)=f(x)-L(x).
-$$
-
-Because $$f$$ and $$L$$ are continuous on $$[a,b]$$ and differentiable on $$(a,b)$$, so is $$g$$. Also,
-
-$$
-g(a)=f(a)-L(a)=0,
-$$
-
-and
-
-$$
-g(b)=f(b)-L(b)=0.
-$$
-
-By Rolle's Theorem, there is some $$c\in(a,b)$$ such that $$g'(c)=0$$. Since
-
-$$
-g'(x)=f'(x)-\frac{f(b)-f(a)}{b-a},
-$$
-
-we get
-
-$$
-0=f'(c)-\frac{f(b)-f(a)}{b-a}.
-$$
-
-Therefore,
-
-$$
-f'(c)=\frac{f(b)-f(a)}{b-a}.
-$$
-
-// prove MVT without Rolle's theorem (its circular reasoning)
-
-</div>
-
-<div class="theorem-box">
-
-**Example.** Verify Rolle's Theorem for
-
-$$
-f(x)=x^2-4x+3
-$$
-
-on $$[1,3]$$, then find the value of $$c$$.
-
-The function is a polynomial, so it is continuous on $$[1,3]$$ and differentiable on $$(1,3)$$. Check the endpoint values:
-
-$$
-f(1)=1-4+3=0,
-$$
-
-and
-
-$$
-f(3)=9-12+3=0.
-$$
-
-Since $$f(1)=f(3)$$, Rolle's Theorem applies. Differentiate:
-
-$$
-f'(x)=2x-4.
-$$
-
-Set $$f'(c)=0$$:
-
-$$
-2c-4=0
-\quad\Longrightarrow\quad
-c=2.
-$$
-
-The value $$c=2$$ lies in $$(1,3)$$, so it is the point guaranteed by Rolle's Theorem.
-
-</div>
-
-<div class="theorem-box">
-
-**Example.** For $$f(x)=x+1/x$$ on $$[1,4]$$, find the value $$c$$ guaranteed by the Mean Value Theorem.
-
-The function is continuous on $$[1,4]$$ and differentiable on $$(1,4)$$ because the interval excludes zero. The average rate of change is
-
-$$
-\frac{f(4)-f(1)}{4-1}=\frac{17/4-2}{3}=\frac34.
-$$
-
-Since $$f'(x)=1-1/x^2$$, set the instantaneous rate equal to the average rate:
-
-$$
-1-\frac1{c^2}=\frac34\quad\Longrightarrow\quad c^2=4.
-$$
-
-Only $$c=2$$ lies in $$(1,4)$$, so it is the value guaranteed by the theorem.
-
-</div>
-
----
-
 ## Using the derivative in graphs
 
 When looking at a function, its first derivative can tell you a lot about the direction, as we know from previous units:
@@ -231,7 +94,19 @@ This theorem explains why critical numbers matter, but it does not say every cri
 A point where $$f'(c)=0$$ is not automatically a maximum or minimum. For example, $$f(x)=x^3$$ has $$f'(0)=0$$, but $$x=0$$ is not an extremum.
 :::
 
-// add an example question
+<div class="theorem-box">
+
+**Example.** Find all critical numbers of $$f(x)=x^{2/3}(x-2)$$, and explain why checking only $$f'(x)=0$$ is insufficient.
+
+For $$x\ne0$$,
+
+$$
+f'(x)=\frac{5x-4}{3x^{1/3}}.
+$$
+
+The derivative is zero at $$x=4/5$$ and undefined at $$x=0$$. Both inputs belong to the domain, so both are critical numbers. The derivative is positive for $$x<0$$, negative for $$0<x<4/5$$, and positive for $$x>4/5$$. Thus zero is a local maximum and $$4/5$$ is a local minimum. Solving only the numerator equation would miss the maximum at the nondifferentiable point.
+
+</div>
 
 ---
 
@@ -350,8 +225,6 @@ The inflection point is $$(1,-2)$$.
 
 </div>
 
-
-
 ### The Second Derivative Test
 
 The Second Derivative Test is an alternate way of finding minima and maxima.
@@ -433,7 +306,32 @@ When doing the First Derivative Test, we often talk about cases where $$f'(x)=0$
 
 All three are critical points when they lie in the domain. A cusp or corner can be an extremum, but the vertical tangent is usually not: the function increases on both sides. Check the first-derivative signs rather than assuming the point is an extremum.
 
-// add an example of graphing with vertical tangents/cusps and stuff
+<div class="theorem-box">
+
+**Example.** Compare the sketches of $$f(x)=x^{1/3}$$, $$g(x)=x^{2/3}$$, and $$h(x)=\lvert x\rvert$$ near zero. Identify any extrema and describe the slopes.
+
+For $$x\ne0$$, $$f'(x)=1/(3x^{2/3})>0$$ on both sides. Both one-sided slopes approach $$+\infty$$, so $$f$$ passes through a vertical tangent without an extremum. Its concavity changes from up on the left to down on the right.
+
+For $$g$$, $$g'(x)=2/(3x^{1/3})$$ is negative on the left and positive on the right, with limits $$-\infty$$ and $$+\infty$$. The graph has a cusp and local minimum. Its second derivative is negative on both sides, so the cusp is not an inflection point.
+
+For $$h$$, the one-sided slopes are $$-1$$ and $$1$$. This gives a corner and local minimum. In each case the function is defined and continuous at zero even though its ordinary derivative does not exist there.
+
+```tikz Vertical tangent, cusp, and corner at the origin
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\begin{tikzpicture}
+\begin{axis}[axis lines=middle,xmin=-2,xmax=2,ymin=-1.5,ymax=2,width=10cm,height=6cm,xlabel=$x$,ylabel=$y$,legend pos=north west,grid=both,grid style={gray!15}]
+\addplot[blue,thick,domain=-1.2:1.2,samples=121,variable=\t] ({\t^3},{\t});
+\addlegendentry{$x^{1/3}$}
+\addplot[orange!85!black,thick,domain=-1.3:1.3,samples=131,variable=\t] ({\t^3},{\t^2});
+\addlegendentry{$x^{2/3}$}
+\addplot[red,dashed,thick] coordinates {(-2,2) (0,0) (2,2)};
+\addlegendentry{$\lvert x\rvert$}
+\end{axis}
+\end{tikzpicture}
+```
+
+</div>
 
 ---
 
@@ -494,7 +392,19 @@ $$
 
 Although $$f''$$ is undefined at the cusp, concavity is up on both sides, so zero is not an inflection point. Finally, $$f(x)\to-\infty$$ as $$x\to-\infty$$ and $$f(x)\to\infty$$ as $$x\to\infty$$; there are no asymptotes.
 
-// give a graph of the function
+```tikz A cusp maximum, a smooth minimum, and an inflection point
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\begin{tikzpicture}
+\begin{axis}[axis lines=middle,xmin=-2.5,xmax=5,ymin=-10,ymax=5,width=10cm,height=6.5cm,xlabel=$x$,ylabel=$f(x)$,grid=both,grid style={gray!15}]
+\addplot[blue,thick,domain=-1.4:1.72,samples=201,variable=\t] ({\t^3},{\t^2*(\t^3-4)});
+\addplot[only marks,orange!85!black] coordinates {(0,0) (1.6,-3.2831538) (-0.8,-4.1365146) (4,0)};
+\node[above right] at (axis cs:0,0) {cusp max};
+\node[below right] at (axis cs:1.6,-3.2831538) {min};
+\node[left] at (axis cs:-0.8,-4.1365146) {inflection};
+\end{axis}
+\end{tikzpicture}
+```
 
 </div>
 
@@ -512,7 +422,19 @@ $$
 
 The second derivative is negative on $$(0,\pi)$$ and positive on $$(\pi,2\pi)$$, giving an inflection point at $$(\pi,\pi)$$. The endpoints are $$(0,0)$$ and $$(2\pi,2\pi)$$; these, together with the two extrema and the inflection point, determine the shape of the sketch.
 
-// give a graph of the function
+```tikz The extrema and inflection point of x + 2 sin x
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\begin{tikzpicture}
+\begin{axis}[axis lines=middle,xmin=0,xmax=6.7,ymin=0,ymax=7,width=10cm,height=6cm,xlabel=$x$,ylabel=$f(x)$,xtick={0,2.094395,3.141593,4.188790,6.283185},xticklabels={$0$,$2\pi/3$,$\pi$,$4\pi/3$,$2\pi$},grid=both,grid style={gray!15}]
+\addplot[blue,thick,domain=0:6.283185,samples=151] {x+2*sin(deg(x))};
+\addplot[only marks,orange!85!black] coordinates {(0,0) (2.094395,3.826446) (3.141593,3.141593) (4.188790,2.456739) (6.283185,6.283185)};
+\node[above] at (axis cs:2.094395,3.826446) {local max};
+\node[below right] at (axis cs:4.188790,2.456739) {local min};
+\node[above right] at (axis cs:3.141593,3.141593) {inflection};
+\end{axis}
+\end{tikzpicture}
+```
 
 </div>
 
@@ -747,6 +669,144 @@ The minimizing enclosure happens to be square because the total cost of the two 
 
 ---
 
+## Rolle's Theorem and the Mean-Value Theorem (MVT)
+
+<div class="theorem-box">
+
+**Theorem (Rolle's Theorem).** If $$f$$ is continuous on $$[a,b]$$ and differentiable on $$(a,b)$$ and $$f(a)=f(b)$$, then there exists $$c \in (a,b)$$ such that
+
+$$
+f'(c) = 0.
+$$
+
+</div>
+
+<div class="theorem-box">
+
+**Proof (Rolle's Theorem).** By the Extreme Value Theorem, $$f$$ attains an absolute maximum and minimum on $$[a,b]$$. If $$f$$ is constant, every interior point has derivative zero. Otherwise, some value differs from the common endpoint value $$f(a)=f(b)$$. If it is greater, an absolute maximum occurs in the interior; if it is smaller, an absolute minimum occurs in the interior. At that interior extremum, Fermat's theorem gives $$f'(c)=0$$.
+
+</div>
+
+<div class="theorem-box">
+
+**Theorem (Mean Value Theorem).** If $$f$$ is continuous on $$[a,b]$$ and differentiable on $$(a,b)$$, then there exists $$c \in (a,b)$$ such that
+
+$$
+f'(c) = \frac{f(b)-f(a)}{b-a}.
+$$
+
+Note that Rolle's Theorem is just the special case where $$f(a)=f(b)$$.
+
+</div>
+
+<div class="theorem-box">
+
+**Proof (MVT).** Define the secant-line function through the endpoints:
+
+$$
+L(x)=f(a)+\frac{f(b)-f(a)}{b-a}(x-a).
+$$
+
+Now define
+
+$$
+g(x)=f(x)-L(x).
+$$
+
+Because $$f$$ and $$L$$ are continuous on $$[a,b]$$ and differentiable on $$(a,b)$$, so is $$g$$. Also,
+
+$$
+g(a)=f(a)-L(a)=0,
+$$
+
+and
+
+$$
+g(b)=f(b)-L(b)=0.
+$$
+
+If $$g$$ is identically zero, its derivative is zero at every interior point. Otherwise, $$g$$ has a positive value or a negative value, since its endpoints are zero. By the Extreme Value Theorem, a positive absolute maximum or a negative absolute minimum is attained at an interior point $$c$$. Fermat's theorem gives $$g'(c)=0$$ there. Thus, in every case there is $$c\in(a,b)$$ with $$g'(c)=0$$. Since
+
+$$
+g'(x)=f'(x)-\frac{f(b)-f(a)}{b-a},
+$$
+
+we get
+
+$$
+0=f'(c)-\frac{f(b)-f(a)}{b-a}.
+$$
+
+Therefore,
+
+$$
+f'(c)=\frac{f(b)-f(a)}{b-a}.
+$$
+
+</div>
+
+<div class="theorem-box">
+
+**Example.** Verify Rolle's Theorem for
+
+$$
+f(x)=x^2-4x+3
+$$
+
+on $$[1,3]$$, then find the value of $$c$$.
+
+The function is a polynomial, so it is continuous on $$[1,3]$$ and differentiable on $$(1,3)$$. Check the endpoint values:
+
+$$
+f(1)=1-4+3=0,
+$$
+
+and
+
+$$
+f(3)=9-12+3=0.
+$$
+
+Since $$f(1)=f(3)$$, Rolle's Theorem applies. Differentiate:
+
+$$
+f'(x)=2x-4.
+$$
+
+Set $$f'(c)=0$$:
+
+$$
+2c-4=0
+\quad\Longrightarrow\quad
+c=2.
+$$
+
+The value $$c=2$$ lies in $$(1,3)$$, so it is the point guaranteed by Rolle's Theorem.
+
+</div>
+
+<div class="theorem-box">
+
+**Example.** For $$f(x)=x+1/x$$ on $$[1,4]$$, find the value $$c$$ guaranteed by the Mean Value Theorem.
+
+The function is continuous on $$[1,4]$$ and differentiable on $$(1,4)$$ because the interval excludes zero. The average rate of change is
+
+$$
+\frac{f(4)-f(1)}{4-1}=\frac{17/4-2}{3}=\frac34.
+$$
+
+Since $$f'(x)=1-1/x^2$$, set the instantaneous rate equal to the average rate:
+
+$$
+1-\frac1{c^2}=\frac34\quad\Longrightarrow\quad c^2=4.
+$$
+
+Only $$c=2$$ lies in $$(1,4)$$, so it is the value guaranteed by the theorem.
+
+</div>
+
+---
+
 ## Newton's method
 
 As a reminder, linearization is the process of estimating the value of a function using its derivative:
@@ -906,17 +966,6 @@ So the solution is approximately $$x\approx0.7391$$.
 
 </div>
 
-
----
-
-### Recognizing a failed iteration
-
-Before accepting a decimal answer, check that it approximately satisfies the original equation. Nearby successive guesses are useful evidence only if the formula was implemented correctly and the original function is defined there.
-
-For $$f(x)=x^3-2x+2$$, starting at $$x_0=0$$ gives $$x_1=1$$, and starting from $$1$$ gives $$x_2=0$$. The iteration repeats forever even though the polynomial has a real root elsewhere. The tangent construction itself is valid, but this starting value produces a cycle.
-
-For a root at which $$f'=0$$, the update may become undefined or converge more slowly. If an iterate hits a point where the denominator vanishes, choose a different starting value or another numerical method. Newton's method supplies an approximation procedure, not the existence guarantee supplied by IVT or the uniqueness argument supplied by monotonicity.
-
 ## Tips for the exam
 
 Analytical applications ask you to turn derivative information into a story about the original function. The safest approach is to separate **where candidates occur** from **what those candidates mean**.
@@ -948,3 +997,267 @@ For optimization, the derivative work is only the middle of the problem. A compl
 | Second derivative test | $$f'(c)=0,\quad f''(c)>0:\text{ min};\quad f''(c)<0:\text{ max}$$ |
 | Newton update | $$x_{n+1}=x_n-f(x_n)/f'(x_n),\quad f'(x_n)\ne0$$ |
 :::
+
+---
+
+## Practice
+
+::::problem
+1. A differentiable function has $$f'(x)=(x+2)(x-1)^2(x-3)$$ and $$f(0)=5$$. Determine its increasing and decreasing intervals and classify every critical number. Identify which critical numbers are also inflection points of $$f$$, justifying your answer without finding $$f$$.
+
+:::solution
+The derivative is positive on $$(-\infty,-2)$$ and $$(3,\infty)$$, and negative on $$(-2,1)$$ and $$(1,3)$$. Thus $$-2$$ is a local maximum, $$3$$ is a local minimum, and $$1$$ is neither because its squared factor creates no sign change.
+
+For $$x\ne1$$, write $$f'(x)=(x-1)^2(x^2-x-6)$$. Differentiation gives
+
+$$
+f''(x)=(x-1)(4x^2-5x-11).
+$$
+
+At $$x=1$$, the quadratic factor is negative, so $$f''$$ changes from positive to negative. This makes $$1$$ a stationary inflection point. At $$-2$$ and $$3$$, $$f''$$ is respectively negative and positive and nonzero, so neither is an inflection point. The initial value is unnecessary for this derivative-based classification. In summary:
+
+$$
+\boxed{\begin{gathered}
+\text{Increasing on }(-\infty,-2)\text{ and }(3,\infty)\\
+\text{Decreasing on }(-2,3)\\
+\text{Local maximum at }x=-2\\
+\text{Local minimum at }x=3\\
+\text{Stationary inflection at }x=1,\text{ neither extremum}
+\end{gathered}}
+$$
+:::
+::::
+
+::::problem
+2. For $$f(x)=x^{2/3}(x-4)$$ on $$[-1,4]$$, find the absolute maximum and minimum, and determine every inflection point in the interval's interior. Explain why a cusp can be an extremum even though the Second Derivative Test does not apply.
+
+:::solution
+For $$x\ne0$$,
+
+$$
+f'(x)=\frac{5x-8}{3x^{1/3}},\qquad f''(x)=\frac{10x+8}{9x^{4/3}}.
+$$
+
+Compare both endpoints and both critical numbers:
+
+$$
+f(-1)=-5,\quad f(0)=0,\quad
+f(8/5)=-\frac{12}{5}\left(\frac85\right)^{2/3},\quad f(4)=0.
+$$
+
+Since $$\frac{12}{5}(8/5)^{2/3}<\frac{12}{5}(8/5)=96/25<5$$, the absolute minimum is $$-5$$ at $$x=-1$$. The absolute maximum is $$0$$ at $$x=0,4$$. At zero, $$f'$$ changes from positive to negative, giving a cusp maximum even though $$f'(0)$$ does not exist.
+
+The only inflection point has $$x=-4/5$$, where $$f''$$ changes from negative to positive. Its ordinate is $$-\frac{24}{5}(4/5)^{2/3}$$. Concavity does not change at zero.
+
+$$
+\boxed{\begin{gathered}
+\text{Absolute minimum: }-5\text{ at }x=-1\\
+\text{Absolute maximum: }0\text{ at }x=0,4\\
+\text{Inflection point: }
+\left(-\frac45,-\frac{24}{5}\left(\frac45\right)^{2/3}\right)
+\end{gathered}}
+$$
+:::
+::::
+
+::::problem
+3. Let $$f_k(x)=x^3-3kx$$ on $$[-2,2]$$. Find every real $$k$$ for which Rolle's Theorem applies and then find all corresponding values of $$c$$. For $$k=1$$, instead apply the Mean Value Theorem and find all its values of $$c$$.
+
+:::solution
+All these polynomials meet the continuity and differentiability hypotheses. Equal endpoint values require
+
+$$
+8-6k=-8+6k\quad\Longrightarrow\quad k=4/3.
+$$
+
+Then $$f_k'(c)=3c^2-4=0$$ gives $$c=\pm2/\sqrt3$$, both interior. For $$k=1$$, the secant slope is $$[f_1(2)-f_1(-2)]/4=1$$. Thus $$3c^2-3=1$$ again gives $$c=\pm2/\sqrt3$$. Rolle's equal-endpoint condition fails for $$k=1$$, but the MVT still applies.
+
+$$
+\boxed{\begin{gathered}
+\text{Rolle's Theorem: }k=\frac43,\quad c=\pm\frac{2}{\sqrt3}\\
+\text{MVT for }k=1:\quad c=\pm\frac{2}{\sqrt3}
+\end{gathered}}
+$$
+:::
+::::
+
+::::problem
+4. A closed rectangular box has square base side $$x$$ and volume $$32$$ cubic meters. The base material costs twice as much per square meter as the material used for the top and sides. If the latter costs one unit per square meter, find the dimensions minimizing total cost and justify an absolute minimum.
+
+:::solution
+With height $$h=32/x^2$$ and $$x>0$$, cost is
+
+$$
+C(x)=3x^2+4xh=3x^2+\frac{128}{x}.
+$$
+
+The critical equation $$C'(x)=6x-128/x^2=0$$ gives $$x^3=64/3$$, so $$x=4/\sqrt[3]3$$ and $$h=2\sqrt[3]9$$ meters. The derivative is negative before this value and positive afterward on the entire positive domain, proving the absolute minimum. The coefficient $$3$$ includes the double-cost base and the ordinary-cost top.
+
+$$
+\boxed{\text{Base side: }\frac{4}{\sqrt[3]3}\,\mathrm m,\quad
+\text{height: }2\sqrt[3]9\,\mathrm m.}
+$$
+:::
+::::
+
+::::problem
+5. A continuous function on $$[0,6]$$ is differentiable on $$(0,6)$$, with $$f(0)=1$$ and $$f(6)=13$$. Can $$f'(x)<2$$ at every interior point? If instead $$1\le f'(x)\le3$$ throughout the interior, bound $$f(4)$$ using both endpoints.
+
+:::solution
+The MVT guarantees an interior point with derivative $$(13-1)/6=2$$, so the answer is $$\boxed{\text{No}}$$.
+
+Applying the MVT on $$[0,4]$$ gives $$5\le f(4)\le13$$. Applying it on $$[4,6]$$ gives $$2\le13-f(4)\le6$$, or $$7\le f(4)\le11$$. Intersecting the two bounds yields
+
+$$
+\boxed{7\le f(4)\le11.}
+$$
+
+Using both endpoint conditions gives a stronger bound than using the left endpoint alone.
+:::
+::::
+
+::::problem
+6. Apply two Newton iterations to $$f(x)=x^3-2x-2$$ starting at $$x_0=2$$. Then explain what happens to Newton's method for $$g(x)=x^3-2x+2$$ starting at $$x_0=0$$.
+
+:::solution
+For $$f$$,
+
+$$
+\begin{aligned}
+x_1&=2-\frac{2}{10}=\boxed{\frac95},\\
+x_2&=\frac95-\frac{29/125}{193/25}=\boxed{\frac{1708}{965}}\approx1.769948.
+\end{aligned}
+$$
+
+For $$g$$, $$g'(x)=3x^2-2$$. The iterates satisfy
+
+$$
+x_1=0-\frac2{-2}=1,\qquad x_2=1-\frac1{1}=0.
+$$
+
+The sequence repeats $$0,1,0,1,\ldots$$, so $$\boxed{\text{the iteration for }g\text{ does not converge}}$$. Nonzero derivative at each iterate allows the calculation but does not guarantee convergence to a root.
+:::
+::::
+
+::::problem
+7. Find all inflection points of $$f(x)=x/(1+x^2)$$.
+
+:::solution
+The function is smooth on the entire real line, so the only candidates are zeros of the second derivative:
+
+$$
+f'(x)=\frac{1-x^2}{(1+x^2)^2},
+\qquad
+f''(x)=\frac{2x(x^2-3)}{(1+x^2)^3}.
+$$
+
+The denominator is always positive. The numerator changes sign at each of its three distinct roots, so all three candidates are inflection points:
+
+$$
+\boxed{\left(-\sqrt3,-\frac{\sqrt3}{4}\right),\quad
+(0,0),\quad
+\left(\sqrt3,\frac{\sqrt3}{4}\right).}
+$$
+:::
+::::
+
+::::problem
+8. For which real values of $$a$$ does $$f_a(x)=x^4-2ax^2$$ have exactly two distinct local minima?
+
+:::solution
+The derivative is $$f_a'(x)=4x(x^2-a)$$. If $$a<0$$, the second factor is always positive, so the only local minimum is at zero. If $$a=0$$, the Second Derivative Test is inconclusive at zero, but $$4x^3$$ still changes from negative to positive there.
+
+If $$a>0$$, the critical numbers are $$-\sqrt a,0,\sqrt a$$. Since $$f_a''(x)=12x^2-4a$$, we have $$f_a''(0)=-4a<0$$ and $$f_a''(\pm\sqrt a)=8a>0$$. Thus there are exactly two local minima precisely when $$\boxed{a>0}$$.
+:::
+::::
+
+::::problem
+9. Find all points on the parabola $$y=x^2$$ that are closest to $$(0,3)$$.
+
+:::solution
+Minimizing the distance is equivalent to minimizing its square:
+
+$$
+D(x)=x^2+(x^2-3)^2,
+\qquad
+D'(x)=2x(2x^2-5).
+$$
+
+The critical numbers are $$0$$ and $$\pm\sqrt{5/2}$$. To compare them and rule out every other point at once, complete the square in $$x^2$$:
+
+$$
+D(x)=\left(x^2-\frac52\right)^2+\frac{11}{4}.
+$$
+
+The squared term is zero exactly when $$x=\pm\sqrt{5/2}$$. Both closest points are therefore $$\boxed{\bigl(\pm\sqrt{5/2},5/2\bigr)}$$. In particular, the vertex at $$x=0$$ is stationary for the distance but is not a minimizer.
+:::
+::::
+
+::::problem
+10. Prove that $$x-\ln x=2$$ has exactly two positive solutions without approximating either solution.
+
+:::solution
+Let $$g(x)=x-\ln x-2$$. We have $$g(1)=-1$$, $$g(e^{-2})=e^{-2}>0$$, and $$g(e^2)=e^2-4>0$$ since $$e>2$$. Continuity and the Intermediate Value Theorem give one root on each side of $$1$$.
+
+If there were a third root, Rolle's Theorem applied between consecutive roots would give at least two distinct zeros of $$g'$$. But $$g'(x)=1-1/x$$ vanishes only at $$x=1$$, so there are $$\boxed{\text{exactly two positive solutions}}$$.
+:::
+::::
+
+::::problem
+11. Newton's method is applied to $$f(x)=(x-2)^4(x+1)$$ starting at $$x_0=3$$. Determine the exact limit of the successive error ratio $$\dfrac{x_{n+1}-2}{x_n-2}$$ as $$n\to\infty$$.
+
+:::solution
+For $$x>2$$, the derivative is $$(x-2)^3(5x+2)$$. Writing $$e_n=x_n-2$$, the Newton update gives
+
+$$
+e_{n+1}=e_n-\frac{e_n(e_n+3)}{5e_n+12}
+=e_n\frac{4e_n+9}{5e_n+12}.
+$$
+
+For $$e_n>0$$ the factor is positive and less than $$4/5$$. Starting with $$e_0=1$$, all errors remain positive, so no iterate hits the zero derivative at $$x=2$$. Also, $$0<e_n\le(4/5)^n$$, which gives $$e_n\to0$$. Substituting that limit into the factor shows that the successive error ratio approaches $$9/12=\boxed{3/4}$$.
+:::
+::::
+
+::::frq{id="calc-analyticalappdiff-bonus-newton-iteration"}
+12. (Bonus, Which root does Newton's method find?)
+
+    Let $$f(x)=(x-r)(x-s)$$ with $$r<s$$. Choose any real starting value $$x_0\ne(r+s)/2$$, including a value between the roots. Newton's method repeatedly takes the $$x$$-intercept of the current tangent line as the next iterate. Find a closed formula for $$x_n$$ and use it to determine which root the iteration approaches. Hint: compare the signed differences from the two roots.
+
+:::solution
+Let $$a$$ be whichever root is closer to $$x_0$$, and let $$b$$ be the other root. The excluded midpoint is the only starting value that makes the distances equal or the derivative zero. Newton's update is
+
+$$
+x_{n+1}=x_n-\frac{(x_n-a)(x_n-b)}{2x_n-a-b}.
+$$
+
+Subtracting each root from this update gives
+
+$$
+x_{n+1}-a=\frac{(x_n-a)^2}{2x_n-a-b},
+\qquad
+x_{n+1}-b=\frac{(x_n-b)^2}{2x_n-a-b}.
+$$
+
+Since $$x_0$$ is closer to $$a$$, squaring the distances and dividing both by the same nonzero magnitude leaves $$x_1$$ closer to $$a$$ as well. By induction, the iterates never hit the midpoint or $$b$$, so all the updates are defined.
+
+Set $$q_n=(x_n-a)/(x_n-b)$$. Dividing the two identities turns the Newton update into $$q_{n+1}=q_n^2$$, so $$q_n=q_0^{\,2^n}$$. Solving for $$x_n$$ gives
+
+$$
+\boxed{x_n=\frac{a-bq_0^{\,2^n}}{1-q_0^{\,2^n}}},
+\qquad
+q_0=\frac{x_0-a}{x_0-b}.
+$$
+
+Because $$\lvert q_0\rvert<1$$, the power tends to zero and $$x_n\to a$$. In terms of the original roots,
+
+$$
+\boxed{\lim_{n\to\infty}x_n=
+\begin{cases}
+r,&x_0<(r+s)/2,\\
+s,&x_0>(r+s)/2.
+\end{cases}}
+$$
+
+A start strictly between the roots has $$q_0<0$$, but the first step squares it. In fact, $$x_1-a=(a-b)q_1/(1-q_1)$$, so that step jumps outside the interval on the side of the nearer root.
+:::
+::::

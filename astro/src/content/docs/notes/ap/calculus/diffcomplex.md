@@ -1040,7 +1040,7 @@ Before moving on, make sure you can explain which rule is being used at each ste
 
 ## Practice
 
-::::frq{id="calc-diffcomplex-2"}
+::::problem
 1. A differentiable function $$f\colon\mathbb R\to\mathbb R$$ has the following values:
 
    | $$x$$ | $$f(x)$$ | $$f'(x)$$ |
@@ -1073,7 +1073,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-3"}
+::::problem
 2. Find the equation of the tangent line at $$(0,1)$$ to the curve
 
    $$
@@ -1103,7 +1103,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-4"}
+::::problem
 3. The curve
 
    $$
@@ -1147,7 +1147,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-5"}
+::::problem
 4. Let $$g=f^{-1}$$, where
 
    $$
@@ -1180,7 +1180,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-6"}
+::::problem
 5. A twice-continuously-differentiable function $$f$$ has a local inverse $$g$$ near $$f(1)=3$$ and satisfies
 
    $$
@@ -1231,7 +1231,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-7"}
+::::problem
 6. Using the principal inverse secant, let
 
    $$
@@ -1262,7 +1262,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-8"}
+::::problem
 7. Let
 
    $$
@@ -1317,7 +1317,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-9"}
+::::problem
 8. For
 
    $$
@@ -1350,7 +1350,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-10"}
+::::problem
 9. A differentiable positive function $$y(x)$$ satisfies
 
     $$
@@ -1388,7 +1388,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-11"}
+::::problem
 10. Let
 
     $$
@@ -1426,7 +1426,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-diffcomplex-12"}
+::::problem
 11. A positive function $$f$$ is three times differentiable near $$0$$ and satisfies
 
     $$

@@ -200,7 +200,7 @@ If the question asks only for acceleration of a connected system, the system app
 
 <div class="theorem-box">
 
-**Example.** In the setup shown, $$m_1=3.0\ \text{kg}$$ and $$m_2=2.0\ \text{kg}$$. The table is frictionless and the taut rope and pulley are ideal. Find the acceleration and tension.
+**Example.** In the setup shown below, $$m_1=3.0\ \text{kg}$$ and $$m_2=2.0\ \text{kg}$$. The table is frictionless and the taut rope and pulley are ideal. Find the acceleration of the system and the tension of the string.
 
 <img class="note-img note-img--w640" src="/assets/physics/forces-table.svg" alt="Table and hanging mass setup, with separate free-body diagrams." loading="lazy" decoding="async" />
 
@@ -486,7 +486,7 @@ with pull distance positive in the direction that lifts the load. A larger mecha
 
 <div class="theorem-box">
 
-**Example.** The ideal two-rope system shown has upper mass $$M$$ and lower masses $$m$$ and $$2m$$. The upper rope supports the lower pulley by its axle. Released from rest with both ropes taut, find all three mass accelerations, both tensions, and the values of $$M$$ for which the lower masses initially move in opposite directions.
+**Example.** An ideal two-rope system shown has upper mass $$M$$ and lower masses $$m$$ and $$2m$$. The upper rope supports the lower pulley by its axle. Released from rest with both ropes taut, find all three mass accelerations, both tensions, and the values of $$M$$ for which the lower masses initially move in opposite directions.
 
 <img class="note-img note-img--w640" src="/assets/physics/forces-pulley.svg" alt="Compound Atwood machine: upper rope supports M and a movable lower pulley carrying m and 2m." loading="lazy" decoding="async" />
 
@@ -1102,6 +1102,7 @@ The speed approaches zero asymptotically. While it is positive, the required wal
 (D) $$\dfrac{P}{mg}$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1132,6 +1133,7 @@ Perpendicular balance gives $$N=mg\cos\theta$$. Gravity's downhill component exc
 (D) $$mg/\sin\alpha$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1162,6 +1164,7 @@ The wall normal is $$N=F\cos\alpha$$. At the lower force threshold, upward frict
 (D) $$2F/3-\mu mg$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1200,6 +1203,7 @@ Total friction is $$\mu mg+(2\mu)(2mg)=5\mu mg$$, so $$a=(F-5\mu mg)/(3m)$$. For
 (D) $$2mg/b,\ 2mg$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1228,6 +1232,7 @@ With downward positive, $$mg-bv=m(g/3)$$. Thus $$bv=2mg/3$$ and $$v=2mg/(3b)$$. 
 (D) $$mg(\sin\theta-\mu_s\cos\theta)$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1262,6 +1267,7 @@ The push both acts uphill and increases the normal force: $$N=mg\cos\theta+F\sin
 (D) $$T=m\sqrt{a_x^2+a_y^2},\ \tan\theta=a_x/a_y$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1290,6 +1296,7 @@ The bob shares the cabin's acceleration. Its component equations are $$T\sin\the
 (D) $$g/3$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1319,6 +1326,7 @@ The radial equation gives $$v^2/R=2g/3$$, but the tangential acceleration comes 
 (D) $$\sqrt{3gR},\ 3mg$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1347,6 +1355,7 @@ At the side, gravity is entirely tangential, so $$a_t=-g$$. The normal supplies 
 (D) $$3mg/2$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1376,6 +1385,7 @@ The vertical tension component must be $$m(g+g/2)=3mg/2$$. The horizontal compon
 (D) $$a/g$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1405,6 +1415,7 @@ The block's ground-frame acceleration is rightward. Projecting perpendicular giv
 (D) $$9mg$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -1434,6 +1445,7 @@ At the top, $$T_t+mg=mv_t^2/R$$, so $$v_t^2/R=3g/2$$. Since $$v_b=2v_t$$, $$v_b^
 (D) $$\dfrac{b}{g+a_y}$$
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}

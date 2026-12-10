@@ -5,20 +5,11 @@ sidebar:
   order: 1
 ---
 
-## Timeline and turning points
-
-| Date | Development | Why it matters |
-| --- | --- | --- |
-| Before 1492 | Diverse Indigenous societies develop across the Americas | Geography, agriculture, and trade support many different ways of life |
-| 1492 | Columbus reaches the Caribbean | Sustained contact links the Americas, Europe, and Africa |
-| 1494 | Treaty of Tordesillas | Spain and Portugal divide claims to overseas expansion |
-| 1519–1521 | Spanish conquest of the Mexica (Aztec) Empire | Spain gains a base for a large American empire |
-| 1565 | Spain establishes St. Augustine | A lasting Spanish settlement develops in present-day Florida |
-| 1607 | England establishes Jamestown | Permanent English colonization begins in the Chesapeake |
-
----
-
 ## Native American societies before European contact
+
+A traveler going from the Pacific coast to the Mississippi valley in the centuries before Columbus would have crossed places where people gathered food, built homes, and governed themselves in markedly different ways. On the Northwest Coast, the seasonal return of salmon supplied a food source that could be dried and stored. Families could live in substantial settlements and build up stores for exchange without planting fields of maize. Along rivers in the interior, cultivated floodplains supplied some of the food needed to sustain towns. A settlement's permanence depended on whether people could dependably obtain food throughout the year, and there were several ways to do so.
+
+The archaeological record preserves the results of choices that no single written account can describe for the entire continent. At **Cahokia**, near present-day St. Louis, builders moved earth on a scale that required labor from far beyond one household. Mounds and plazas gave public form to religious and political life, while farmers in the surrounding area supported the concentration of people. Cahokia had already declined before Columbus crossed the Atlantic. Its history makes 1491 a starting point for comparing societies on the eve of sustained contact, rather than the beginning of their history.
 
 The Americas were already home to large, organized societies before Europeans arrived. Native peoples spoke many languages, maintained trade networks, and developed political systems ranging from small kinship communities to large empires. There was no single Native American culture.
 
@@ -28,16 +19,11 @@ The Americas were already home to large, organized societies before Europeans ar
 
 Geography shaped the choices available to people, but it did not determine every part of their lives. Communities adapted to changing environments and exchanged goods and knowledge with neighbors.
 
-| Region | Examples and ways of life | Connection to the environment |
-| --- | --- | --- |
-| Southwest | Pueblo peoples built settled communities and practiced agriculture | Irrigation and careful water use supported farming in dry conditions |
-| Great Basin | Many communities combined gathering with mobile hunting | Sparse rainfall and scattered resources encouraged seasonal movement |
-| Great Plains | Communities combined hunting, gathering, and, in some areas, village agriculture | Grasslands supported bison; river valleys supported farming |
-| Pacific Northwest | Fishing communities developed substantial permanent settlements | Salmon and other abundant resources supported settlement without dependence on maize |
-| Eastern Woodlands | Many peoples combined farming, hunting, and fishing | Forests and rivers provided food, transport, and building materials |
-| Mississippi Valley | Earlier Mississippian societies built towns, ceremonial mounds, and trade networks | Productive agriculture supported social and political specialization |
+In the **Southwest**, Pueblo peoples sustained settled communities through agriculture. Irrigation was useful where water could be diverted to fields, while other farmers placed crops where soils and runoff offered enough moisture. In the **Great Basin**, lower and less predictable rainfall made widely dispersed resources important. Seasonal movement allowed communities to gather plants and hunt as food became available in different places.
 
-**Cahokia**, near present-day St. Louis, had been a major Mississippian center centuries before Columbus. Its decline before 1492 does not mean that North America had lacked cities or complex political organization. In the Northeast, the **Haudenosaunee Confederacy** linked several nations through a shared political alliance while preserving the identities of its members.
+The **Great Plains** contained grasslands that supported bison and river valleys where communities could plant crops. Hunting and cultivation could be parts of the same economy. Farther east, rivers and forests supplied fish, game, building materials, and routes for travel. Peoples of the **Eastern Woodlands** combined these resources with farming in different proportions. Across the **Mississippi Valley**, productive agriculture supported towns large enough to sustain specialized work, ceremonial centers, and extensive exchange. On the **Pacific Northwest coast**, abundant salmon supported comparably durable settlements through an economy centered on fishing. Across these regions, people developed different responses to the same practical problems of feeding households, storing food, and obtaining materials that could not be produced locally.
+
+In the Northeast, the **Haudenosaunee Confederacy** linked several nations through a shared political alliance while preserving the identities of its members.
 
 :::warning
 The horse-based Plains cultures often shown in popular images developed after Europeans reintroduced horses to the Americas. Do not project that way of life backward onto all Plains peoples in 1491.
@@ -52,6 +38,10 @@ The **Mexica Empire**, centered on Tenochtitlán, controlled many surrounding co
 In the Andes, the **Inca Empire** organized roads, storage facilities, and labor obligations across difficult terrain. Its administrative systems helped rulers move resources and maintain authority. Spanish conquerors would later adapt existing labor obligations to colonial extraction, showing that conquest sometimes redirected Indigenous institutions rather than replacing every institution from scratch.
 
 North of these empires, political authority often operated on a smaller scale. A town might govern itself while belonging to a wider alliance. Leaders frequently depended on persuasion, kinship, and reciprocal obligations rather than commanding through a centralized bureaucracy. Europeans sometimes misunderstood these arrangements, assuming that one leader could surrender land or make commitments for an entire people.
+
+The **Maya**, whose communities extended across the Yucatán Peninsula and neighboring areas, developed writing, mathematical and astronomical knowledge, water-management systems, and large ceremonial centers. Their political history included competing city-states rather than one permanently unified empire. Maya peoples continued to live in the region after the decline of many earlier cities and after Spanish conquest.
+
+Along the Pacific coast, **Chinook** communities used river and maritime resources and participated in extensive trade, while **Chumash** communities in present-day California sustained settled communities through fishing, gathering, and exchange. These examples reinforce the distinction between agricultural settlement and other ways of supporting permanent communities. Earlier **Hopewell** exchange networks in eastern North America also demonstrate that long-distance commerce and ceremonial centers existed centuries before 1491; Hopewell should not be treated as a newly emerging society at European contact.
 
 ### Gender, kinship, and belonging
 
@@ -69,13 +59,19 @@ Many Native communities understood land through collective access, use rights, a
 
 Trade connected distant communities through goods such as shells, copper, and stone. These networks also carried political relationships and cultural practices. Native societies were changing before European contact; they were not isolated or frozen in time.
 
+Many Europeans expected a deed to identify an owner who could sell a defined tract outright. In some Native communities, a family could hold a recognized right to cultivate a particular field while a wider community retained rights to hunt, travel, or gather in the same area. A political leader might negotiate permission to share a place without having authority to surrender every claim to it. When settlers treated occupancy as a permanent and exclusive transfer, people who had agreed to coexist could discover that they had understood the arrangement very differently. Practices varied from community to community, so the issue was usually the particular rights at stake rather than a single Indigenous view of property.
+
+The **Haudenosaunee** offer an example of political authority operating across communities without absorbing them into one centralized state. Member nations retained their own identities and affairs while using a council to deliberate on shared concerns. Kinship and clan relationships also connected households across settlements. Institutions of this sort gave Native peoples ways to coordinate decisions about peace, trade, and defense well before Europeans tried to draw them into imperial alliances.
+
 ---
 
 ## Africa and Europe before sustained Atlantic contact
 
+Overseas expansion grew out of trade systems that long predated Atlantic voyages. A merchant in Iberia who wanted Asian goods could buy them through established commercial networks. A voyage around Africa promised more direct access to sources of supply and to profits that other merchants and rulers had previously collected. That prospect helped justify the expense of expeditions whose crews might return with little to sell. Along the West African coast, Portuguese crews entered markets where local merchants and rulers could bargain over goods and access to ports. Overseas commerce depended on such negotiations long before European states could impose their terms over large areas.
+
 ### African societies and early Atlantic trade
 
-West and Central Africa contained kingdoms, trading cities, farming communities, and many religious and linguistic traditions. The region was connected to the Mediterranean and wider Islamic world through trans-Saharan commerce. Gold, salt, textiles, and other goods moved through networks that long predated European oceanic expansion.
+West and Central Africa contained kingdoms, trading cities, farming communities, and many religious and linguistic traditions. West African trade networks connected to the Mediterranean and wider Islamic world through trans-Saharan commerce. Gold, salt, textiles, and other goods moved through networks that long predated European oceanic expansion.
 
 Portuguese traders developed maritime contacts along the African coast during the fifteenth century. They traded with African authorities rather than immediately conquering the continent's interior. Their access depended on local rulers and merchants, who had their own political and commercial goals. Some African leaders participated in the trade in captives; others resisted enslavement or attempted to limit foreign influence.
 
@@ -93,12 +89,7 @@ Commercial growth gave merchants incentives to find profitable routes, while inc
 
 ## Why Europeans crossed the Atlantic
 
-European exploration grew out of several developments working together:
-
-- **Commerce:** Merchants and rulers wanted more direct access to Asian luxury goods and new sources of wealth.
-- **State competition:** Monarchies sponsored voyages to gain territory, revenue, and advantages over rivals.
-- **Religion:** Christian expansion and conversion helped justify conquest. Spain's overseas expansion followed the completion of the Reconquista in 1492.
-- **Maritime knowledge:** Improvements in ships, navigation, and mapmaking made long voyages more practical.
+Long voyages required rulers and investors to commit money before they knew what a ship could bring back. A new route could secure access to expensive Asian goods and divert revenue from rival states. Monarchs also expected territory and prestige, and they could justify their claims through Christian expansion and conversion. In Spain, the conquest of Granada in 1492 ended the Reconquista in Iberia in the same year that Columbus sailed west. Improvements in ships, navigation, and mapmaking made the voyages more practical, though the purposes for which rulers commissioned them came from the politics and commerce of the time.
 
 Portugal developed routes along Africa and into the Indian Ocean. Spain sponsored Columbus's attempt to reach Asia by sailing west. His voyages instead began sustained exchanges across the Atlantic.
 
@@ -128,12 +119,9 @@ A European map showing a vast imperial claim is evidence of what an empire wante
 
 The **Columbian Exchange** was the movement of plants, animals, people, and diseases between the Eastern and Western Hemispheres after sustained contact began. It changed diets, environments, population patterns, and labor systems.
 
-| Movement | Examples | Effects |
-| --- | --- | --- |
-| Americas to Europe, Africa, and Asia | Maize, potatoes, tomatoes, cacao | New food sources supported population growth and changed diets |
-| Europe, Africa, and Asia to the Americas | Wheat, sugarcane, cattle, pigs, horses | New farming systems and animals transformed land use and transportation |
-| Disease transmission to the Americas | Smallpox and measles | Epidemics devastated communities with little prior exposure to these diseases |
-| Forced migration across the Atlantic | Enslaved Africans | Plantation production expanded through coercion and displacement |
+Plants crossed the Atlantic in both directions and changed what farmers could produce. Maize and potatoes could grow under conditions in which some established crops performed poorly. Their adoption across parts of Europe, Africa, and Asia widened food supplies over time. Tomatoes and cacao entered new diets and commercial networks. Wheat and sugarcane moved to the Americas, where climate, land ownership, labor systems, and demand determined their local effects. Cattle and pigs introduced new sources of food and changed the use of land. Horses expanded the range over which people could travel, trade, and hunt.
+
+The ships that carried commodities also carried enslaved Africans across the ocean. Plantation demand helped make those forced migrations a continuing feature of the Atlantic economy. Disease spread through a different process. People could transmit smallpox and measles during travel or exchange, and Indigenous communities with little prior exposure suffered devastating epidemics. Those epidemics affected the societies through which crops, animals, and trade goods were moving. A community contending with a sudden loss of farmers or leaders had fewer resources to meet demands from settlers or to recover from a failed harvest.
 
 Disease caused catastrophic population losses in many Native communities. Warfare, forced labor, displacement, and food shortages compounded the damage. These losses weakened some communities' ability to resist conquest, but Native peoples continued to negotiate, adapt, and resist.
 
@@ -169,22 +157,36 @@ The exchange of a crop or animal can produce several kinds of change at once. Su
 
 ## Spanish conquest and colonial society
 
+The fall of Tenochtitlán in 1521 began with political relationships the Spanish did not create. The Mexica drew tribute from communities around their capital, and their rivals could gain from weakening that system. The **Tlaxcalans**, who had retained their independence, became crucial allies of Cortés. They supplied soldiers and support on a scale the Spanish could never have provided alone. Smallpox struck during the struggle and further weakened the city's ability to resist. When the capital fell, the outcome reflected a siege, an epidemic, and a coalition whose members had sharply different expectations of what would follow.
+
+Victory at an imperial capital left the Spanish with a problem of government. They could claim tribute, but a small body of colonists could collect it only by making use of officials, communities, and obligations that already existed. In the Andes, Spanish authorities adapted a system of rotating labor obligations to send workers to mines such as **Potosí**. Communities that supplied workers still had to produce food and sustain families in their absence. The silver that financed trade across oceans depended on those local transfers of time, labor, and risk.
+
 ### Conquest and Native alliances
 
 **Hernán Cortés** defeated the Mexica Empire with crucial support from Indigenous enemies of Mexica rule. Disease and political divisions also contributed. **Francisco Pizarro** later conquered the Inca Empire during a period of internal conflict.
 
 European weapons mattered, but a simple story of a few Europeans defeating entire empires leaves out Native allies, epidemics, and local political struggles. Indigenous participants pursued their own goals; they were not merely supporting characters in European expansion.
 
+Across the Caribbean, Spanish settlement also changed as colonists tried to turn early expeditions into lasting sources of revenue. On Hispaniola, Columbus and his successors demanded tribute and labor from **Taíno** communities. Spanish officials and settlers could enforce those demands in some places, while flight and resistance made control uneven. Epidemics and the interruption of food production compounded the effects of forced labor. The experience supplied precedents for extracting labor on the mainland, even though the Spanish encountered political systems there that differed greatly from those of the islands.
+
+The conquest in the Andes followed a distinct sequence. **Atahualpa** had prevailed over his brother **Huáscar** in a struggle for Inca rule when Pizarro's expedition arrived. The Spanish captured Atahualpa at Cajamarca in 1532 and executed him the following year. They then took Cuzco with the help of allies drawn partly from the empire's internal divisions. Spanish claims to imperial succession did not settle who held authority outside the cities they occupied. Resistance continued, and an independent Inca center endured at Vilcabamba for decades. Both the Andes and central Mexico show how the capture of a ruler or capital could redirect an existing political system while leaving large parts of the population beyond immediate colonial control.
+
 ### Labor and wealth
 
 Spain extracted wealth through agriculture and mining, especially silver. Colonial labor systems placed heavy demands on Indigenous communities.
 
-- **Encomienda:** The crown granted colonists claims to Indigenous tribute and labor, supposedly in exchange for protection and Christian instruction. In practice, it enabled severe exploitation.
-- **Repartimiento:** Officials required communities to supply workers for periods of labor. Payment did not make the system voluntary.
-- **African slavery:** Colonists increasingly exploited enslaved Africans, especially where plantation agriculture demanded large labor forces.
+An **encomienda** allowed a colonist to claim tribute or labor from a designated Indigenous community. The grant carried obligations of protection and Christian instruction, which did little to protect many communities from exploitation. Under the **repartimiento**, officials assigned communities quotas of workers for limited periods. Workers could receive wages while lacking the power to decline the assignment. Colonists also relied on enslaved Africans, especially in plantation districts where owners sought a large and permanently controlled workforce. These arrangements differed legally, but each gave colonial employers or officials power over people whose work supplied wealth to others.
 
 :::key{name="Labor systems"}
 An encomienda was a grant of claims to Indigenous labor and tribute, not simply a grant of land. Keep the labor arrangement separate from the question of who held land.
+:::
+
+### Claiming authority through the Requerimiento
+
+The **Requerimiento of 1513** declared Spanish and Catholic authority and demanded submission from Indigenous peoples, threatening war and enslavement for refusal. Its claim that resistance justified conquest depended on the fiction that people had received a meaningful opportunity to consent, even when the proclamation was read in a language they did not understand. It is evidence of the legal and religious language used to authorize coercion.
+
+:::warning
+Columbus sailed west to reach Asia; his voyage was not an experiment to prove that Earth was round. Educated Europeans already generally understood Earth to be spherical.
 :::
 
 ### Colonial institutions and the extraction of wealth
@@ -208,6 +210,10 @@ A law describing protections for Indigenous people tells you what authorities fo
 Spanish colonial society ranked people partly by ancestry, birthplace, legal status, and wealth. People born in Spain generally held advantages over American-born Spaniards. Categories such as **mestizo** and **mulatto** reflected mixed ancestry, but actual social position was more complicated than a fixed chart of racial categories.
 
 Catholic missions promoted conversion and attempted to reshape Native life. Indigenous peoples sometimes adopted Christian practices while maintaining or adapting older traditions. Africans also preserved and developed cultural practices under coercive conditions. Colonial culture emerged through unequal exchanges, resistance, and adaptation.
+
+Legal status and ancestry affected which work people could be compelled to do and which offices they could hold. Spanish-born officials could invoke their ties to the crown, American-born Spaniards could draw on family wealth and local connections, and recognized Indigenous communities might petition to defend lands and privileges. Enslaved people faced the possibility of sale and separation from family. Free people of African or mixed ancestry could sometimes acquire property or practice skilled trades while still confronting restrictions and social prejudice. Wealth, family ties, and local reputation could alter an individual's position within categories that officials treated as fixed on paper.
+
+Missionaries sought to replace Indigenous religious authority, while converts approached the new religion under widely varying conditions. An Indigenous community might attend a mission, translate Christian stories into its own language, and continue practices missionaries condemned. Language and translation mattered because instruction required intermediaries with knowledge the clergy lacked. The resulting religious life was shaped by pressure, negotiation, and choices about what could be retained or altered.
 
 ---
 
@@ -247,8 +253,6 @@ Archaeology, oral traditions, material objects, and environmental evidence help 
 
 For this period, the most useful causal explanation connects several levels: commercial and religious motives encouraged voyages; voyages produced sustained contact; contact spread diseases and goods; conquest and colonial institutions redirected land and labor. Each link describes a mechanism. Simply listing “gold, God, and glory” names motives but does not explain how a colony actually developed.
 
----
-
 ### Comparing the societies that entered the Atlantic world
 
 Before sustained contact, societies on all three sides of the Atlantic had trade, political hierarchies, and forms of conflict. They differed in their institutions and technologies, but none lacked history or the capacity for change. Starting from that comparison avoids treating Europeans as the only people with economic interests or political strategies.
@@ -274,7 +278,15 @@ The most important continuity across this transformation was the pursuit of comm
 Before contact, the Americas contained diverse societies connected by trade and shaped by regional environments. Atlantic contact brought new goods and opportunities alongside epidemics, conquest, and coerced labor. By 1607, Spain had built a substantial empire, while England was beginning a permanent foothold on the Atlantic coast.
 :::
 
-## Sources and further reading
+---
 
-- [College Board: AP U.S. History course framework, Unit 1](https://apcentral.collegeboard.org/media/pdf/ap-us-history-course-and-exam-description.pdf)
-- [The American Yawp: Indigenous America](https://www.americanyawp.com/text/01-the-new-world/)
+## Timeline and turning points
+
+| Date | Development | Why it matters |
+| --- | --- | --- |
+| Before 1492 | Diverse Indigenous societies develop across the Americas | Geography, agriculture, and trade support many different ways of life |
+| 1492 | Columbus reaches the Caribbean | Sustained contact links the Americas, Europe, and Africa |
+| 1494 | Treaty of Tordesillas | Spain and Portugal divide claims to overseas expansion |
+| 1519–1521 | Spanish conquest of the Mexica (Aztec) Empire | Spain gains a base for a large American empire |
+| 1565 | Spain establishes St. Augustine | A lasting Spanish settlement develops in present-day Florida |
+| 1607 | England establishes Jamestown | Permanent English colonization begins in the Chesapeake |

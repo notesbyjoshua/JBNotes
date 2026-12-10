@@ -20,7 +20,19 @@ a^2-b^2=(a-b)(a+b),\qquad
 a^3\pm b^3=(a\pm b)(a^2\mp ab+b^2).
 $$
 
-// add like a general form of a^n + b^n, as well as the fact that any polynomial can be factored up to quadratics
+For any positive integer $$n$$,
+
+$$
+a^n-b^n=(a-b)\sum_{k=0}^{n-1}a^{n-1-k}b^k.
+$$
+
+When $$n$$ is odd, there is also a sum-of-powers factorization:
+
+$$
+a^n+b^n=(a+b)\sum_{k=0}^{n-1}(-1)^k a^{n-1-k}b^k.
+$$
+
+The alternating sum ends in $$+b^{n-1}$$. For even $$n$$, $$a+b$$ is generally not a factor of $$a^n+b^n$$. Over the reals, every nonconstant real polynomial factors into linear factors and irreducible quadratics. This guarantees that such factors exist; it does not guarantee simple coefficients or an easy method for finding them.
 
 Another useful (lesser-known) factorization is **Sophie Germain's identity**:
 
@@ -50,9 +62,41 @@ The required square root is $$419$$.
 
 </div>
 
-// add an AMC/AIME problem as an example
+### Completing the square
 
-// add a section on completing the square and stuff
+Completing the square turns a quadratic into a squared distance from a center:
+
+$$
+ax^2+bx+c=a\left(x+\frac{b}{2a}\right)^2+c-\frac{b^2}{4a},\qquad a\ne0.
+$$
+
+This reveals a quadratic's extreme value and can expose a repeated expression hidden under a radical. For several variables, complete one square at a time and keep track of each constant added or subtracted.
+
+<div class="theorem-box">
+
+**Example.** For the equation $$x^2+18x+30=2\sqrt{x^2+18x+45}$$, determine the product of all real solutions. ([1983 AIME, Problem 3](https://circles.math.ucla.edu/circles/lib/data/Handout-1974-1705.pdf))
+
+Complete the square inside the radical:
+
+$$
+x^2+18x+45=(x+9)^2-36.
+$$
+
+Let $$t=\sqrt{x^2+18x+45}\ge0$$. The left side is $$t^2-15$$, so
+
+$$
+t^2-15=2t\quad\Longrightarrow\quad(t-5)(t+3)=0.
+$$
+
+Only $$t=5$$ is allowed. Returning to $$x$$ gives
+
+$$
+x^2+18x+20=0.
+$$
+
+Its discriminant is positive, and both roots make the original radical equal to $$5$$. Vieta's formulas therefore give the required product $$20$$.
+
+</div>
 
 ### Simon's Favorite Factoring Trick
 
@@ -441,6 +485,9 @@ For inequalities involving floors, use the defining bounds $$\lfloor u\rfloor\le
 :::equations
 | Tool | Identity or condition |
 | --- | --- |
+| Difference of powers | $$a^n-b^n=(a-b)\sum_{k=0}^{n-1}a^{n-1-k}b^k$$, integer $$n\ge1$$ |
+| Sum of odd powers | $$a^n+b^n=(a+b)\sum_{k=0}^{n-1}(-1)^k a^{n-1-k}b^k$$, odd $$n\ge1$$ |
+| Completing the square | $$ax^2+bx+c=a(x+b/(2a))^2+c-b^2/(4a)$$, $$a\ne0$$ |
 | Difference of squares | $$a^2-b^2=(a-b)(a+b)$$ |
 | Symmetric squares | $$x^2+y^2=(x+y)^2-2xy$$ |
 | Symmetric cubes | $$x^3+y^3=(x+y)^3-3xy(x+y)$$ |

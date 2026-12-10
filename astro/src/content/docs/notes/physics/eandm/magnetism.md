@@ -184,6 +184,8 @@ Choose a direction around the **Amperian loop** first. Curl your right-hand fing
 
 The law is true for any closed loop in magnetostatics, but it only makes the calculation simple when symmetry tells you enough about $$\vec B$$. Zero enclosed current means zero circulation, not necessarily zero field everywhere on the loop. Time-dependent fields require the additional displacement-current term; the formulas here use the steady-current limit.
 
+The charging-capacitor example shows where that extra term comes from. See [Maxwell’s Equations and Electromagnetic Waves](/notes/physics/eandm/electromagnetic-waves/).
+
 :::strategy
 1. Use symmetry to determine the field’s direction and which coordinates its magnitude can depend on.
 2. Choose a loop where $$\vec B$$ is tangent and constant on useful segments, and perpendicular to the other segments.

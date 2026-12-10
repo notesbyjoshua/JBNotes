@@ -5,36 +5,19 @@ sidebar:
   order: 8
 ---
 
-## Timeline and turning points
-
-| Date | Development | Why it matters |
-| --- | --- | --- |
-| 1947–1949 | Truman Doctrine, Marshall Plan, and NATO | Containment becomes a durable U.S. commitment |
-| 1950–1953 | Korean War | Cold War rivalry produces a major armed conflict |
-| 1954–1955 | Brown v. Board of Education; Montgomery bus boycott | Legal challenges and mass activism attack segregation |
-| 1962 | Cuban Missile Crisis | Nuclear confrontation brings the superpowers close to war |
-| 1964–1965 | Civil Rights Act, Voting Rights Act, and Great Society laws | Federal protection of rights and social provision expand |
-| 1968 | Tet Offensive and political upheaval | Confidence in Vietnam policy and national leadership weakens |
-| 1973–1974 | U.S. withdrawal from Vietnam; Watergate; oil crisis | Foreign-policy limits, distrust, and economic instability deepen |
-| 1979–1980 | Iran hostage crisis and conservative resurgence | Dissatisfaction helps reshape national politics |
-
----
-
 ## The origins of the Cold War
+
+Victory over Germany left the former Allies with occupying armies, displaced populations, damaged industries, and governments whose future was uncertain. The Soviet Union had suffered enormous losses in the war and sought security through influence over its neighbors. The United States regarded Soviet control of Eastern Europe as a threat to independent government and a stable international economy. Each government interpreted the other's actions through its own experience of vulnerability, and the settlement of Europe became a continuing struggle over which powers could decide its future.
+
+American officials gradually gave this struggle a set of institutions. Economic aid aimed to restore production and weaken the appeal of communist parties in Western Europe. Military alliances turned commitments to particular countries into continuing obligations. What began as a dispute over the fate of places recently liberated from Germany eventually shaped U.S. policy toward revolutions, elections, and civil wars far from Europe.
 
 The **Cold War** was a prolonged rivalry between the United States and the Soviet Union involving ideology, military power, economic systems, and influence over other countries. Their wartime alliance broke down as they disagreed over Eastern Europe, Germany, and the postwar balance of power.
 
-The Soviet Union sought security through control over neighboring states. U.S. leaders viewed Soviet expansion as a threat to self-determination and an open international economy. Each side interpreted the other's actions as evidence of aggressive intentions.
-
 **Containment**, associated with diplomat **George Kennan**, aimed to prevent the spread of Soviet power rather than directly overthrow the Soviet government.
 
-| Policy or event | Purpose and significance |
-| --- | --- |
-| Truman Doctrine, 1947 | Supports Greece and Turkey against perceived communist pressure |
-| Marshall Plan | Funds European recovery, helping stabilize economies and reduce communist appeal |
-| Berlin Airlift, 1948–1949 | Supplies West Berlin during a Soviet blockade |
-| NATO, 1949 | Creates a lasting collective-defense alliance |
-| NSC-68, 1950 | Calls for a large military buildup to confront a global Soviet threat |
+The **Truman Doctrine** took shape in 1947 when Truman asked Congress for aid to Greece and Turkey against perceived communist pressure. That request gave a regional decision a broader justification. The **Marshall Plan** approached the problem through economic recovery. Restoring production and reducing hardship could strengthen Western European institutions and make communist parties less attractive to voters.
+
+The division of Germany made the conflict more immediate. When Soviet authorities cut off land access to West Berlin in 1948, the **Berlin Airlift** supplied the city without trying to reopen the routes by force. In 1949, **NATO** made collective defense a lasting commitment, changing the terms on which the United States would respond to an attack in Europe. **NSC-68** then proposed a larger military buildup in 1950 on the grounds that the Soviet challenge was global. These policies gave the United States several ways to act, with the choice among aid, air transport, military preparation, and alliance commitments depending on the immediate problem.
 
 The communist victory in China and the Soviet atomic test in 1949 heightened U.S. fears. Nuclear weapons made direct superpower war increasingly dangerous, encouraging competition through alliances, arms races, and conflicts elsewhere.
 
@@ -68,9 +51,9 @@ Ideological rivalry mattered, but policy also reflected geography, economic acce
 
 ### Korea and the nuclear arms race
 
-After North Korea invaded South Korea in 1950, a U.S.-led United Nations force intervened. China entered the war after UN troops advanced north. The fighting ended in an armistice in 1953 near the original dividing line, leaving Korea divided.
+Korea had been divided at the **38th parallel** after Japanese rule ended in 1945, and rival governments emerged in the North and South. When North Korean forces invaded in June 1950, the United States acted under United Nations authorization to defend South Korea. The initial aim of repelling the invasion changed once UN forces gained the advantage and advanced north. Chinese intervention pushed them back, placing the limits of American power in view and changing the debate over what counted as victory.
 
-President Truman dismissed **Douglas MacArthur** after disagreements over expanding the war. The episode reinforced civilian control of the military and the difficulty of fighting a limited war in a nuclear age.
+General **Douglas MacArthur** favored widening the conflict, while Truman sought to avoid a larger war with China or the Soviet Union. Truman removed MacArthur in 1951 after their disagreement became public, reaffirming civilian control of the military. Fighting continued until an **armistice** in 1953 established a demilitarized zone around the new front. It left two Korean states and no final peace treaty. Containment had preserved South Korea, but the costs of trying to achieve unification showed where political and military aims could diverge.
 
 Under **Dwight Eisenhower**, nuclear deterrence and the threat of **massive retaliation** became central to strategy. The launch of **Sputnik** in 1957 intensified the space race and encouraged federal investment in science and education. Eisenhower later warned about the influence of the **military-industrial complex**.
 
@@ -83,6 +66,8 @@ In Cuba, the failed **Bay of Pigs invasion** in 1961 damaged Kennedy's administr
 :::warning
 Local conflicts were not simply contests controlled by Washington and Moscow. Nationalism, colonial rule, land reform, and domestic political struggles shaped events in countries where the superpowers intervened.
 :::
+
+The Soviet-led **Warsaw Pact**, established in 1955, institutionalized the opposing military alliance in Eastern Europe. It followed NATO rather than appearing simultaneously in 1949. Soviet control also depended on force against challenges within its sphere, not only voluntary alliance commitments.
 
 ### Nuclear deterrence and the risk of escalation
 
@@ -107,6 +92,8 @@ Government campaigns also targeted gay and lesbian employees during the **Lavend
 :::key{name="Security and liberty"}
 Separate evidence of espionage from the wider use of accusation and guilt by association. A real security threat does not establish that every investigation, dismissal, or restriction was justified.
 :::
+
+The **Rosenberg espionage case**, ending in Julius and Ethel Rosenberg's executions in 1953, intensified fears of nuclear espionage. It should be distinguished from unsupported accusations against unrelated citizens: evidence must be evaluated for each person and charge. The **Hollywood Ten's** refusal to cooperate with congressional investigations and subsequent blacklisting reveal how employment sanctions could extend beyond an espionage prosecution.
 
 ### The political effects of suspicion
 
@@ -160,23 +147,21 @@ The civil rights movement grew from decades of local organizing, legal challenge
 
 ### From desegregation to federal legislation
 
-| Event or organization | Contribution |
-| --- | --- |
-| Brown v. Board of Education, 1954 | Rejects racial segregation in public schools as unconstitutional |
-| Montgomery bus boycott, 1955–1956 | Uses sustained collective action against segregated transportation |
-| Little Rock, 1957 | Federal troops enforce school desegregation against state resistance |
-| Sit-ins and Freedom Rides | Challenge segregation through direct action |
-| SCLC and SNCC | Organize campaigns, voter registration, and community action |
-| Birmingham campaign and March on Washington, 1963 | Build pressure for federal civil rights action |
-| Civil Rights Act, 1964 | Prohibits major forms of segregation and employment discrimination |
-| Voting Rights Act, 1965 | Strengthens federal action against racial barriers to voting |
-| Fair Housing Act, 1968 | Prohibits major forms of housing discrimination |
+The legal campaign reached a turning point in **Brown v. Board of Education** in 1954, when the Supreme Court ruled that racial segregation in public schools violated the Fourteenth Amendment. Families who tried to enroll their children in newly desegregated schools still faced officials willing to resist the ruling. In **Little Rock** in 1957, that resistance drew federal troops into Arkansas to enforce admission. The confrontation established how much could depend on whether federal officials were prepared to enforce a right the courts had recognized.
+
+In **Montgomery**, the bus boycott of 1955–1956 demonstrated what sustained collective action could do to a system that depended on Black passengers. Organizers arranged alternative transportation and continued to withdraw fares while lawyers challenged bus segregation. The **Southern Christian Leadership Conference (SCLC)** drew on church networks to support direct action. Student sit-ins and the **Student Nonviolent Coordinating Committee (SNCC)** brought younger organizers into campaigns that continued through voter registration drives and the **Freedom Rides**, which challenged segregation in interstate travel.
+
+The **Birmingham campaign** and the **March on Washington** in 1963 brought local demands and national attention together. Congress passed the **Civil Rights Act of 1964**, which outlawed major forms of segregation and employment discrimination. The **Voting Rights Act of 1965** gave federal authorities stronger tools against racial barriers to voting. When Congress passed the **Fair Housing Act of 1968**, it took on discrimination in another area where equality in law and the choices available to families had long diverged.
 
 **Martin Luther King Jr.** promoted nonviolent direct action to expose injustice and force negotiation. Organizers such as **Ella Baker**, **Fannie Lou Hamer**, and local student activists built participation and challenged dependence on a single charismatic leader.
 
+**Executive Order 9981**, issued by Truman in 1948, required equality of treatment and opportunity in the armed services and initiated desegregation that took time to implement. It belongs between segregated World War II service and the later civil rights campaigns.
+
+The murder of **Emmett Till in 1955** and his mother **Mamie Till-Mobley's** decision to expose the brutality publicly helped mobilize opposition to racial terror. In Little Rock, the **Little Rock Nine** confronted obstruction by Governor **Orval Faubus** and violent crowds before federal enforcement protected school entry. The **Southern Manifesto of 1956**, signed by many southern members of Congress, illustrates organized official resistance to Brown.
+
 ### How legal action and direct action reinforced one another
 
-The NAACP's legal campaign challenged the logic of separate but equal through carefully selected cases. Brown rejected segregation in public schools, but the decision did not provide a simple enforcement timetable that immediately integrated every district. **Massive resistance** by white officials, school closures, and intimidation delayed change.
+The NAACP's legal campaign challenged the logic of separate but equal through carefully selected cases. Brown rejected segregation in public schools in 1954. Brown II in 1955 called for implementation with “all deliberate speed,” a vague standard that allowed substantial delay rather than immediately integrating every district. **Massive resistance** by white officials, school closures, and intimidation delayed change.
 
 Direct action made the cost of delay visible. A boycott withdrew money from a segregated business or service; a sit-in challenged a discriminatory practice in the place where it operated. Arrests and attacks could reveal the violence needed to maintain a system that its defenders described as orderly.
 
@@ -208,10 +193,9 @@ The Civil Rights Act and Voting Rights Act were major turning points, not the en
 
 President **Lyndon Johnson's Great Society** expanded federal efforts in health care, education, poverty reduction, and civil rights.
 
-- **Medicare** provided health insurance mainly for older Americans; **Medicaid** supported eligible people with low incomes through a federal-state system.
-- **Head Start** and education funding sought to reduce unequal opportunity.
-- The **War on Poverty** supported community programs and job training.
-- The **Immigration and Nationality Act of 1965** ended the national-origins quota system, helping reshape later immigration from Asia and Latin America.
+The **Great Society** extended federal commitments into several parts of daily life. **Medicare** provided health insurance primarily to older Americans, while **Medicaid** financed coverage for eligible people with low incomes through a partnership between federal and state governments. **Head Start** and federal education funding addressed inequalities that could begin before a child entered a classroom. The **War on Poverty** also supported community programs and job training. Their effects depended on how administrators distributed resources and whether local institutions gave people the means to use them.
+
+Congress changed the terms of immigration as well. The **Immigration and Nationality Act of 1965** ended the national-origins quota system, opening more possibilities for immigration from places that had been restricted under the earlier rules. Over time, new immigration from Asia and Latin America helped reshape American communities.
 
 The Warren Court also expanded protections for defendants and addressed representation. **Gideon v. Wainwright** protected access to counsel in state felony cases, and **Miranda v. Arizona** required warnings before custodial interrogation.
 
@@ -225,19 +209,27 @@ The war in Vietnam placed pressure on spending and political attention. Critics 
 
 The persistence of poverty did not by itself establish that every program failed. Outcomes depended on the problem being addressed, the resources supplied, and the measure used. A policy could reduce hardship without eliminating the structural causes of inequality.
 
+### Court decisions, privacy, and representation
+
+The Supreme Court's decisions extended across several areas of public and private life. In **Engel v. Vitale** (1962), the Court barred state-sponsored prayer in public schools. Students retained the freedom to engage in private religious expression. That year **Baker v. Carr** allowed federal courts to hear challenges to legislative apportionment. Later rulings built on that opening by requiring districts to reflect population more closely, giving residents of growing urban and suburban areas a way to challenge outdated representation.
+
+In **Griswold v. Connecticut** (1965), the Court protected married couples' access to contraception through a constitutional privacy rationale. In **Loving v. Virginia** (1967), it struck down state bans on interracial marriage. Each ruling placed a limit on state control of family life under a different legal rationale. The later **Regents of the University of California v. Bakke** decision (1978) dealt with access to a public institution. It rejected the challenged racial quota at UC Davis's medical school while allowing race to be considered in admissions under the Court's approach at the time.
+
+These decisions affected different dimensions of liberty and equality. Bakke concerned the medical school at UC Davis, not UCLA, and its historical rule should not be presented as an unchanged description of admissions law today.
+
+**Betty Friedan's The Feminine Mystique (1963)** criticized the assumption that domestic life necessarily satisfied every woman's ambitions. **Gloria Steinem** and *Ms.* magazine expanded feminist public discussion. Their prominence should be considered alongside women of color and working-class organizers whose concerns extended beyond the suburban experiences emphasized in Friedan's book.
+
 ### Youth activism and the counterculture
 
-The **New Left**, including **Students for a Democratic Society**, criticized concentrated power and called for participatory democracy. Campus organizers challenged university restrictions, racial injustice, and the Vietnam War. The **counterculture** questioned conventional expectations about consumption, sexuality, dress, and authority through music, communal living, and other experiments. Political activism and cultural rebellion overlapped, but they were not the same movement.
+University expansion brought more young adults into institutions whose policies they could challenge together. Students organized around civil rights, freedom of speech on campus, and eventually the draft and the Vietnam War. As part of the **New Left**, **Students for a Democratic Society** challenged concentrations of power and called for participatory democracy, a principle that grew out of frustration with distant authorities making decisions over people's lives. Opposition to the war brought together students with clergy, veterans, and others who questioned either the purpose of the conflict or the way it was being fought.
+
+A broader **counterculture** experimented with music, sexual norms, dress, and communal living. It overlapped with organized protest, although people who rejected prevailing expectations about family and work did not necessarily share a political program. Their visibility gave conservative organizers evidence for appeals to order and traditional authority. The arguments in the streets and on campuses thus became part of electoral politics as well as disputes over how people should live.
 
 ### Other movements
 
-| Movement | Main concerns and examples |
-| --- | --- |
-| Women's movement | Employment, education, reproductive autonomy, and unequal domestic expectations; NOW and Title IX |
-| Chicano movement | Farm labor, educational equality, political representation, and cultural pride; César Chávez and Dolores Huerta |
-| Native activism | Sovereignty, treaty rights, and control of community life; AIM and the occupation of Alcatraz |
-| Gay liberation | Resistance to criminalization and discrimination; organizing accelerated after Stonewall in 1969 |
-| Environmental movement | Pollution, pesticides, and conservation; Rachel Carson, Earth Day, and the EPA |
+Women's rights organizations pursued changes in hiring, pay, education, and reproductive autonomy. The **National Organization for Women (NOW)** pressed for political and legal change, and **Title IX** applied federal protections against sex discrimination to education programs receiving federal financial assistance. The organizing challenged the assumption that domestic responsibilities ought to determine women's access to public life. **Chicano activists** addressed a different set of barriers through campaigns for political representation, education, cultural recognition, and farm labor rights. Work by **César Chávez** and **Dolores Huerta** showed how a labor dispute over conditions in the fields could reach consumers through a national boycott.
+
+Native activists pressed the government to honor treaty obligations and recognize tribal control over community affairs. The occupation of **Alcatraz** and campaigns of the **American Indian Movement (AIM)** brought questions about sovereignty before national audiences. **Gay liberation** organizers challenged policing, criminalization, and discrimination, with organizing accelerating after **Stonewall** in 1969. Environmental organizing drew attention to pollution, pesticides, and conservation. **Rachel Carson's** work, the first **Earth Day**, and the creation of the **Environmental Protection Agency (EPA)** trace part of the movement from public concern to federal administration.
 
 **Roe v. Wade** in 1973 recognized constitutional protection for abortion and intensified political conflict. The **Equal Rights Amendment** passed Congress but failed to gain enough state ratifications by its deadline. Its opponents, including **Phyllis Schlafly**, helped mobilize conservative women.
 
@@ -247,7 +239,17 @@ Civil rights victories provided strategies and language for other movements, but
 
 ---
 
+The **United Farm Workers**, associated with **César Chávez and Dolores Huerta**, used strikes and a national grape boycott to demand better pay, recognition, and working conditions. The **Indian Self-Determination and Education Assistance Act of 1975** expanded tribal opportunities to administer federally funded programs, marking movement away from earlier assimilation and termination policies.
+
+The **Port Huron Statement of 1962** expressed SDS's commitment to participatory democracy. Conservative **Young Americans for Freedom**, founded in 1960, also mobilized students, showing that youth politics included organized defenders of conservative values. Cultural experimentation at **Woodstock in 1969** did not represent every young person's political outlook.
+
+---
+
 ## Vietnam and the crisis of confidence
+
+American involvement deepened through a series of decisions made under different presidents. After the end of French colonial rule, Washington gave assistance to South Vietnam because officials feared that a communist victory would affect other countries in the region. Advisors and material aid created an American stake in the survival of the southern government. When that government's position weakened, officials who had made earlier commitments faced a choice between revising their aims and increasing the resources devoted to them.
+
+Open warfare created a second problem of interpretation. Commanders could report territory retaken or casualties inflicted, but those figures could say little about whether a government would retain authority once military units left. The **Tet Offensive** exposed the distance between official confidence and the enemy's capacity to mount simultaneous attacks. As reports of the fighting reached Americans who had repeatedly been told that progress was steady, the credibility of official accounts became an issue in its own right.
 
 U.S. involvement in Vietnam grew from containment, the **domino theory**, and support for an anticommunist South Vietnamese government after French colonial rule ended. Kennedy expanded advisers; Johnson escalated after the **Gulf of Tonkin Resolution** in 1964.
 
@@ -255,7 +257,7 @@ Large troop deployments and bombing failed to produce the quick victory official
 
 The draft, casualties, television reporting, and revelations such as the **My Lai massacre** expanded opposition. The **Pentagon Papers** exposed gaps between official statements and internal assessments. Protests varied from student activism to veterans' opposition; many Americans also continued to support the war.
 
-Nixon pursued **Vietnamization**, shifting combat responsibilities to South Vietnamese forces while withdrawing U.S. troops. He also expanded operations into Cambodia. The **Paris Peace Accords** in 1973 ended direct U.S. combat involvement, but fighting continued until North Vietnam's victory in 1975.
+Nixon pursued **Vietnamization**, shifting combat responsibilities to South Vietnamese forces while withdrawing U.S. troops. He also expanded operations into Cambodia. The **Paris Peace Accords** in January 1973 provided for a cease-fire in Vietnam and the withdrawal of U.S. troops, completed that March. U.S. bombing in Cambodia continued until August 1973, and the war between North and South Vietnam continued until North Vietnam's victory in 1975.
 
 :::warning
 The Vietnam War did not end in 1973 for the Vietnamese. That date marks the U.S. agreement and withdrawal; the war continued until 1975.
@@ -285,15 +287,25 @@ President **Jimmy Carter** emphasized human rights and helped negotiate the **Ca
 
 ### Watergate and distrust
 
-The **Watergate scandal** involved a break-in at Democratic headquarters and efforts to cover up wrongdoing. Investigations revealed broader abuses of executive power. Nixon resigned in 1974 as impeachment became likely. The scandal, together with Vietnam, deepened distrust of government.
+The **Watergate scandal** began in June 1972 with the arrest of men connected to Nixon's reelection effort during a break-in at the Democratic National Committee's offices. The arrests led investigators toward the people who had organized or financed the operation and then toward official efforts to obstruct the inquiry. A Senate investigation made testimony public, and the discovery that Nixon had recorded conversations in the White House gave investigators evidence they could pursue independently of the accounts offered by administration officials.
 
-The **War Powers Resolution** of 1973 attempted to limit unilateral presidential military commitments. It reflected congressional efforts to reassert authority after Vietnam.
+Nixon resisted demands for the recordings on grounds of executive privilege. In **United States v. Nixon**, the Supreme Court required him to turn over tapes sought for a criminal trial. Recordings then revealed his involvement in efforts to impede the investigation. The House Judiciary Committee approved articles of impeachment, and Nixon resigned in August 1974 as congressional support collapsed. His departure demonstrated that courts and Congress could check the president. It also confirmed that abuses had persisted inside an administration whose public assurances had long denied their seriousness. Coming after the credibility gap over Vietnam, the revelations deepened public distrust of government.
+
+Congress also confronted the growth of presidential authority over military operations. In 1973 it enacted the **War Powers Resolution** over Nixon's veto. It required presidents to report certain deployments to Congress and generally to end them within 60 days without authorization, with limited additional time for withdrawal. Members of Congress hoped that clearer procedures would prevent another extended conflict from developing through executive decisions. Disagreement over the resolution's constitutionality and application continued, leaving the division of war powers contested.
 
 ### Stagflation and conservatism
 
 **Stagflation** combined high inflation with weak growth and unemployment. Oil shocks, productivity problems, international competition, and other pressures challenged postwar economic assumptions. Deindustrialization damaged many older manufacturing communities.
 
 Conservative activists criticized taxes, regulation, welfare programs, and changes in social norms. The **Southern Strategy**, suburban organizing, business mobilization, and the rise of the **religious right** helped expand the Republican coalition. Conservative growth was gradual and involved more than a reaction to one president or one policy.
+
+### Energy and environmental politics
+
+The **1973 Arab oil embargo**, imposed by Arab petroleum-exporting states amid the Arab-Israeli war and U.S. support for Israel, intensified fuel shortages and inflation. It should not be equated with every OPEC member acting identically. The **Three Mile Island accident of 1979** increased public concern over nuclear safety and complicated arguments for alternatives to imported oil.
+
+The **Clean Air Act's major 1970 amendments**, the **Clean Water Act of 1972**, and the EPA expanded federal environmental regulation. The **Cuyahoga River fire of 1969** became a symbol of industrial water pollution. These developments explain why environmental politics addressed air, water, pesticides, and energy rather than focusing solely on nuclear power.
+
+Conservative institutions included **William F. Buckley Jr.'s National Review**, which defended conservative ideas while disputing some conspiratorial claims of the **John Birch Society**. **Barry Goldwater's 1964 presidential campaign** lost decisively but helped build activist networks that later supported Reagan. Electoral defeat could therefore coexist with long-term organizational growth.
 
 ### Why the postwar political consensus weakened
 
@@ -320,9 +332,17 @@ The period therefore ends with a transformation in expectations rather than a di
 The Cold War made global leadership a lasting U.S. commitment. Economic growth and federal programs expanded opportunity, while social movements challenged the exclusions built into postwar society. War, scandal, and economic instability weakened confidence in liberal government and helped conservatives gain influence by 1980.
 :::
 
-## Sources and further reading
+---
 
-- [College Board: AP U.S. History course framework, Unit 8](https://apcentral.collegeboard.org/media/pdf/ap-us-history-course-and-exam-description.pdf)
-- [The American Yawp: The Cold War](https://www.americanyawp.com/text/25-the-cold-war/)
-- [The American Yawp: The Sixties](https://www.americanyawp.com/text/27-the-sixties/)
-- [The American Yawp: The Unraveling](https://www.americanyawp.com/text/28-the-unraveling/)
+## Timeline and turning points
+
+| Date | Development | Why it matters |
+| --- | --- | --- |
+| 1947–1949 | Truman Doctrine, Marshall Plan, and NATO | Containment becomes a durable U.S. commitment |
+| 1950–1953 | Korean War | Cold War rivalry produces a major armed conflict |
+| 1954–1955 | Brown v. Board of Education; Montgomery bus boycott | Legal challenges and mass activism attack segregation |
+| 1962 | Cuban Missile Crisis | Nuclear confrontation brings the superpowers close to war |
+| 1964–1965 | Civil Rights Act, Voting Rights Act, and Great Society laws | Federal protection of rights and social provision expand |
+| 1968 | Tet Offensive and political upheaval | Confidence in Vietnam policy and national leadership weakens |
+| 1973–1974 | U.S. withdrawal from Vietnam; Watergate; oil crisis | Foreign-policy limits, distrust, and economic instability deepen |
+| 1979–1980 | Iran hostage crisis and conservative resurgence | Dissatisfaction helps reshape national politics |

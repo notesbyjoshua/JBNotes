@@ -5,8 +5,6 @@ sidebar:
   order: 4
 ---
 
----
-
 :::variables
 - $$\vec{p}$$ = linear momentum (Units: $$\text{kg}\cdot\text{m/s}$$)
 - $$\vec{J}$$ = impulse (Units: $$\text{N}\cdot\text{s}$$)
@@ -20,21 +18,25 @@ sidebar:
 
 ## Linear Momentum
 
-The linear momentum of a particle is
+<div class="theorem-box">
+
+**Definition.** The linear momentum of a particle is defined to be
 
 $$
 \vec{p} = m\vec{v}.
 $$
 
-Momentum is a vector, so the components must be conserved independently. Newton's second law can be written in its more general form as
+</div>
+
+Momentum is defined to be a vector (since $$\vec{v}$$ is one), so the components must be conserved independently by axis, much like how force or velocity are. Using the property that $$a=\frac{dv}{dt}$$, Newton's second law alternatively be written as
 
 $$
-\vec{F}_{\text{net}} = \frac{d\vec{p}}{dt}.
+\vec{F}_{\text{net}} = m\vec{a}=\frac{m d\vec{v}}{dt}=\frac{d(m\vec{v})}{dt}=\frac{d\vec{p}}{dt}.
 $$
 
-For constant mass, this reduces to $$\vec{F}_{\text{net}} = m\vec{a}$$. However, the momentum form is the more fundamental statement of Newton's second law (in fact, it was the original statement of the law!), and it is essential whenever mass is not constant, such as a rocket burning fuel or a rope piling onto the ground.
+For constant mass, this reduces to $$\vec{F}_{\text{net}} = m\frac{d\vec{v}}{dt}$$. However, the momentum form is the more fundamental statement of Newton's second law (in fact, it was the original statement of the law!), and it is essential whenever mass is not constant, such as a rocket burning fuel or a rope piling onto the ground.
 
-Intuitively, momentum measures how hard it is to stop something because of **both mass and velocity**. A slow truck and a fast baseball can both have large momentum, but for different reasons. Force changes momentum over time, which is why stopping the same object gently means spreading the same momentum change over a longer time.
+Intuitively, momentum measures how hard it is to stop something because of **both mass and velocity**. A slow truck and a fast baseball can both have large momentum, but for different reasons.
 
 <div class="theorem-box">
 
@@ -66,7 +68,7 @@ $$
 K_{\text{car}}=\frac{1}{2}(1200)(0.0050)^2=0.015\ \text{J}.
 $$
 
-So equal momentum does **not** mean equal kinetic energy. For the same momentum, the lighter object must move much faster, and because $$K=p^2/(2m)$$, it carries more kinetic energy.
+So equal momentum does **not** mean equal kinetic energy.
 
 </div>
 
@@ -74,13 +76,26 @@ So equal momentum does **not** mean equal kinetic energy. For the same momentum,
 
 ## Impulse
 
-**Impulse** is the change in momentum caused by a force acting over time:
+<div class="theorem-box">
+
+**Impulse** is defined to be the change in momentum caused by a force acting over time:
 
 $$
-\vec{J} = \int_{t_i}^{t_f} \vec{F}_{\text{net}}\,dt = \Delta \vec{p}.
+\vec{J} = \Delta \vec{p}
 $$
 
-This result is called the **impulse-momentum theorem**. It says a force changes motion by accumulating over time, not just by being large at one instant.
+</div>
+
+<div class="theorem-box">
+
+**Theorem (Impulse-Momentum Theorem).**: The impulse of an object is equal to the force accumulating over time, or equivalently:
+
+$$
+\int_{t_i}^{t_f}\vec{F}_{\text{net}}\,dt
+=\Delta \vec p.
+$$
+
+</div>
 
 <div class="theorem-box">
 
@@ -115,10 +130,10 @@ By definition, the integral of force over time is impulse, so $$\vec J=\Delta\ve
 
 </div>
 
-For a constant force,
+Equivalently, over a period of time,
 
 $$
-\vec{J} = \vec{F}_{\text{net}}\Delta t.
+\vec{J} = \vec{F}_{\text{avg}}\Delta t.
 $$
 
 On a force-time graph, impulse is the signed area under the curve. This is the time-domain analog of how work is the area under a force-position graph in [Unit 3](/notes/ap/ap-physics-c-mechanics/work/). During a collision, the peak force may be hard to model, but the impulse can often be found from the initial and final momenta, since $$\vec{J}=\Delta\vec{p}$$ does not care about the detailed shape of $$\vec{F}(t)$$.
@@ -127,11 +142,12 @@ On a force-time graph, impulse is the signed area under the curve. This is the t
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.16}
 \begin{tikzpicture}
-\begin{axis}[axis lines=left,width=8cm,height=5cm,xmin=0,xmax=6,ymin=0,ymax=5,xlabel={$t$},ylabel={$F$},xtick=\empty,ytick=\empty]
+\begin{axis}[axis lines=left,width=8cm,height=5cm,xmin=0,xmax=6,ymin=0,ymax=5,xlabel={$t$},xtick=\empty,ytick=\empty]
 \addplot[fill=blue!18, draw=none, domain=0:5.5, samples=120] {0.35+3.7*exp(-0.55*(x-2.8)^2)} \closedcycle;
 \addplot[blue,very thick,domain=0:5.5,samples=120] {0.35+3.7*exp(-0.55*(x-2.8)^2)};
 \draw[dashed] (axis cs:5.5,0) -- (axis cs:5.5,0.55);
 \node at (axis cs:2.8,1.4) {impulse};
+\node[anchor=north west] at (axis cs:0,5) {$F$};
 \end{axis}
 \end{tikzpicture}
 ```
@@ -285,13 +301,7 @@ $$
 mv=mv+m\,dv-v\,dM-dM\,dv+dM\,v-u\,dM.
 $$
 
-The terms $$-v\,dM$$ and $$dM\,v$$ cancel. The product $$dM\,dv$$ is second-order small, so ignore it:
-
-$$
-mv=mv+m\,dv-u\,dM.
-$$
-
-Thus
+The terms $$-v\,dM$$, $$dM\,v$$, and $$mv$$ cancel. The product $$dM\,dv$$ is second-order small, so we can ignore it:
 
 $$
 m\,dv=u\,dM.
@@ -385,180 +395,87 @@ $$
 
 </div>
 
----
+### Isolated and non-isolated systems
 
-## Center of Mass
+An **isolated system** exchanges neither matter nor interactions with its surroundings. For momentum calculations, the condition we need is specifically zero **net external impulse** over the interval. Individual external forces can be present and cancel, or their combined impulse can be negligible during a short collision. This is the sense in which a system is often called isolated in a collision model.
 
-The center of mass simplifies the motion of a complex shape or system of particles. Its velocity determines the system’s total momentum, and its acceleration is set by the net external force, so we can study the overall motion without tracking each particle separately.
-
-```tikz
-\usepackage{tikz}
-\usetikzlibrary{arrows.meta,calc,positioning,patterns,decorations.pathmorphing,angles,quotes}
-\begin{tikzpicture}[>=Stealth, font=\small]
-\fill[blue] (-2,0.8) circle (4pt) node[above left] {$m_1$};
-\fill[blue] (0,-0.6) circle (6pt) node[below=7pt] {$m_2$};
-\fill[blue] (2,0.5) circle (3pt) node[above right] {$m_3$};
-\fill[red] (0.15,0.05) circle (3pt) node[below right] {$\vec r_{\text{cm}}$};
-\draw[dashed,gray] (-2,0.8)--(0.15,0.05)--(0,-0.6);
-\draw[dashed,gray] (2,0.5)--(0.15,0.05);
-\draw[thick, rounded corners] (3,-1) .. controls (4,-1.8) and (5,1.1) .. (6,0.7) .. controls (5.2,2) and (3.3,1.5) .. (3,-1);
-\fill[red] (4.6,0.4) circle (3pt) node[above left] {CoM};
-\end{tikzpicture}
-```
-
-For discrete particles, the position $$r$$ (in whatever coordinate direction you define $$r$$ to be in) for an object's center of mass (for one coordinate, e.g. x-coordinate or y-coordinate) is equal to 
+A **non-isolated system** receives an external impulse, so its momentum changes by
 
 $$
-\vec{r}_{\text{cm}} = \frac{1}{M}\sum_i m_i\vec{r}_i,
+\vec P_f-\vec P_i=\vec J_{\rm ext}.
 $$
 
-where
+An internal push can redistribute momentum between objects but cannot change the total. Changing the system boundary changes which forces are external: a spring force is external to one cart but internal to two carts connected by that spring. For an open system, also track the momentum carried across the boundary by mass.
+
+### Momentum and Collisions in Two Dimensions
+
+In two dimensions (or even three), conserve components separately:
 
 $$
-M = \sum_i m_i.
+\sum p_{x,i} = \sum p_{x,f}, \qquad \sum p_{y,i} = \sum p_{y,f}.
 $$
 
-The proof for the formula uses topics covered later on, so will not be covered here. For a continuous body, 
-
-$$
-\vec{r}_{\text{cm}} = \frac{1}{M}\int \vec{r}\,dm.
-$$
-
-The center of mass moves as if all external force acted on the total mass:
-
-$$
-\sum \vec{F}_{\text{ext}} = M\vec{a}_{\text{cm}}.
-$$
-
-The total momentum of a system is
-
-$$
-\vec{P}_{\text{sys}} = M\vec{v}_{\text{cm}}.
-$$
+Momentum may be conserved in one direction but not another. Check the external impulse in each component before writing a conservation equation.
 
 <div class="theorem-box">
 
-**Proof (Center-of-Mass Motion).** Start from the discrete center-of-mass definition:
+**Example.** A cart of mass $$M$$ travels horizontally at speed $$v_0$$ on a frictionless level track. A water packet of mass $$m$$ falls vertically into it with downward speed $$w$$ and stays in the cart. Find the cart's final speed and explain which momentum components are conserved during capture.
+
+For the fixed system consisting of the cart and this water packet, horizontal external impulse is zero, so
 
 $$
-\vec{r}_{\text{cm}}=\frac{1}{M}\sum_i m_i\vec{r}_i.
+Mv_0=(M+m)v_f\quad\Longrightarrow\quad v_f=\frac{Mv_0}{M+m}.
 $$
 
-Differentiate once:
-
-$$
-\vec{v}_{\text{cm}}=\frac{1}{M}\sum_i m_i\vec{v}_i.
-$$
-
-Multiplying both sides by $$M$$ gives
-
-$$
-M\vec{v}_{\text{cm}}=\sum_i m_i\vec{v}_i=\vec{P}_{\text{sys}}.
-$$
-
-Differentiate again:
-
-$$
-M\vec{a}_{\text{cm}}=\frac{d\vec{P}_{\text{sys}}}{dt}.
-$$
-
-Using the momentum result above,
-
-$$
-\frac{d\vec{P}_{\text{sys}}}{dt}=\sum \vec{F}_{\text{ext}},
-$$
-
-so
-
-$$
-\sum \vec{F}_{\text{ext}}=M\vec{a}_{\text{cm}}.
-$$
+Taking upward positive, initial vertical momentum is $$-mw$$ and final vertical momentum is zero. The track supplies an upward impulse in addition to balancing weight, so vertical momentum is not conserved. The net vertical external impulse is $$+mw$$. Horizontal conservation does not imply full vector conservation.
 
 </div>
 
 <div class="theorem-box">
 
-**Example.** Find the center of mass of a uniform right-triangular plate with legs along the axes: vertices at $$(0,0)$$, $$(b,0)$$, and $$(0,h)$$. It may be helpful to define a surface mass density $$\sigma$$ (mass per area).
+**Example.** A $$0.20\ \text{kg}$$ puck moving east at $$5.0\ \text{m/s}$$ strikes a stationary $$0.30\ \text{kg}$$ puck. After the collision the $$0.20\ \text{kg}$$ puck moves at $$3.0\ \text{m/s}$$ at $$37^\circ$$ north of east. Find the velocity (magnitude and direction) of the $$0.30\ \text{kg}$$ puck.
 
-Since the plate is uniform, $$\sigma$$ is constant all throughout the plate. Thus, the total mass is $$M = \sigma \cdot \tfrac{1}{2}bh$$ (mass/area times area). Slice the triangle into thin vertical strips of width $$dx$$ at position $$x$$. At that $$x$$, the hypotenuse runs from $$(0,h)$$ to $$(b,0)$$, so its height is
+Conserve momentum in each direction. Initial momentum is entirely along $$x$$ (east): $$p_x = (0.20)(5.0) = 1.0\ \text{kg}\cdot\text{m/s}$$, $$p_y = 0$$.
 
-$$
-y(x) = h\left(1 - \frac{x}{b}\right).
-$$
-
-The strip has area $$y(x)\,dx$$ and mass $$dm = \sigma\, y(x)\,dx$$. Then
+The $$0.20\ \text{kg}$$ puck afterward has components
 
 $$
-x_{\text{cm}} = \frac{1}{M}\int_0^b x\,dm = \frac{\sigma}{M}\int_0^b x\,h\left(1-\frac{x}{b}\right)dx.
+p_{1fx} = (0.20)(3.0)\cos 37^\circ = (0.20)(3.0)(0.799) = 0.479,
 $$
 
-Evaluate the integral:
-
 $$
-\int_0^b \left(x - \frac{x^2}{b}\right)dx = \frac{b^2}{2} - \frac{b^2}{3} = \frac{b^2}{6}.
+p_{1fy} = (0.20)(3.0)\sin 37^\circ = (0.20)(3.0)(0.602) = 0.361.
 $$
 
-So
+For the $$0.30\ \text{kg}$$ puck, conservation gives
 
 $$
-x_{\text{cm}} = \frac{\sigma h}{M}\cdot\frac{b^2}{6} = \frac{\sigma h b^2/6}{\sigma bh/2} = \frac{b}{3}.
+p_{2fx} = 1.0 - 0.479 = 0.521, \qquad p_{2fy} = 0 - 0.361 = -0.361.
 $$
 
-By symmetry of the argument (slicing horizontally), $$y_{\text{cm}} = h/3$$. The centroid of a uniform triangle sits one-third of the way in from each leg, at $$(b/3,\,h/3)$$.
+Its velocity components are $$v_{2fx} = 0.521/0.30 = 1.74\ \text{m/s}$$ and $$v_{2fy} = -0.361/0.30 = -1.20\ \text{m/s}$$. The speed is
+
+$$
+v_{2f} = \sqrt{1.74^2 + 1.20^2} = \sqrt{3.03 + 1.44} = 2.11\ \text{m/s},
+$$
+
+at an angle below the east axis of
+
+$$
+\theta = \tan^{-1}\!\left(\frac{1.20}{1.74}\right) = 34.6^\circ \text{ south of east}.
+$$
+
+The struck puck recoils to the opposite side, balancing the $$y$$-momentum that the first puck gained.
 
 </div>
 
-<div class="theorem-box">
-
-**Example.** A thin rod of length $$L$$ lies along the $$x$$-axis from $$x=0$$ to $$x=L$$. Its linear mass density increases as $$\lambda(x) = \lambda_0\,\dfrac{x}{L}$$. Find its center of mass.
-
-The mass element is $$dm = \lambda(x)\,dx = \lambda_0\dfrac{x}{L}\,dx$$. The total mass is
-
-$$
-M = \int_0^L \lambda_0\frac{x}{L}\,dx = \frac{\lambda_0}{L}\cdot\frac{L^2}{2} = \frac{\lambda_0 L}{2}.
-$$
-
-The center of mass is
-
-$$
-x_{\text{cm}} = \frac{1}{M}\int_0^L x\,dm = \frac{1}{M}\int_0^L x\cdot\lambda_0\frac{x}{L}\,dx = \frac{\lambda_0}{ML}\int_0^L x^2\,dx = \frac{\lambda_0}{ML}\cdot\frac{L^3}{3}.
-$$
-
-Substituting $$M = \lambda_0 L/2$$,
-
-$$
-x_{\text{cm}} = \frac{\lambda_0 L^3/3}{(\lambda_0 L/2)L} = \frac{2L}{3}.
-$$
-
-The center of mass sits at $$2L/3$$, shifted toward the heavy end, as expected. For a uniform rod the answer would have been $$L/2$$.
-
-</div>
-
-<div class="theorem-box">
-
-**Example.** A firework of mass $$M$$ is launched and, at the top of its arc, is momentarily moving horizontally at $$v_0$$ when it explodes into two equal pieces. One piece is observed to fall straight down with zero horizontal velocity immediately after the burst. Where does the other piece go, and where is the center of mass?
-
-The explosion is internal, and over the brief burst gravity's impulse is negligible, so horizontal momentum is conserved across the explosion. Before:
-
-$$
-P_x = Mv_0.
-$$
-
-After, piece 1 (mass $$M/2$$) has horizontal velocity $$0$$, so piece 2 (mass $$M/2$$) must carry all the horizontal momentum:
-
-$$
-Mv_0 = \frac{M}{2}(0) + \frac{M}{2}v_{2x} \;\Rightarrow\; v_{2x} = 2v_0.
-$$
-
-The second piece moves forward at twice the original speed, while the **center of mass continues on the original parabolic trajectory** as if no explosion happened, because gravity remains the only external force. The pieces fan out around that path; their CM lands exactly where the unexploded firework would have landed.
-
-</div>
+To test the variable-mass argument yourself, Practice FRQ 4 asks you to derive the rocket equation from the exhaust velocity in the ground frame, then include gravity during a finite burn.
 
 ---
 
 ## Collisions
 
-All collisions conserve momentum for an isolated system. Kinetic energy may or may not be conserved.
+Collisions often occur over a short enough time that the net external impulse is negligible. Then total momentum is conserved for the colliding system, although kinetic energy may or may not be conserved. Always check the external impulse rather than assuming every collision is isolated.
 
 ### Elastic collisions
 
@@ -676,211 +593,6 @@ The lighter cart shoots right quickly because it receives momentum and kinetic e
 
 </div>
 
-### Inelastic collisions
-
-An **inelastic collision** is a collision that conserves momentum but not kinetic energy. Some mechanical energy becomes internal energy, deformation, heat, or sound. A **perfectly inelastic collision** is the special case where objects stick together after impact:
-
-$$
-m_1\vec{v}_{1i}+m_2\vec{v}_{2i} = (m_1+m_2)\vec{v}_f.
-$$
-
-The kinetic energy lost in a perfectly inelastic collision can be computed directly:
-
-$$
-\Delta K = K_f - K_i = \frac{1}{2}(m_1+m_2)v_f^2 - \left(\frac{1}{2}m_1 v_{1i}^2 + \frac{1}{2}m_2 v_{2i}^2\right).
-$$
-
-This loss is maximal among all collisions with the same initial momenta, because sticking together leaves the objects with the least possible kinetic energy consistent with conserved momentum (the energy of the center-of-mass motion alone).
-
-For inelastic collisions, the most reliable shortcut is to solve for the center-of-mass velocity:
-
-$$
-\vec{v}_{\text{cm}}=\frac{\vec{P}_{\text{tot}}}{M_{\text{tot}}}.
-$$
-
-In a perfectly inelastic collision, the stuck-together object moves at exactly $$\vec{v}_{\text{cm}}$$. The kinetic energy after sticking is the kinetic energy of the center-of-mass motion; everything else has been converted into internal energy.
-
-<div class="theorem-box">
-
-**Example.** A $$0.20\ \text{kg}$$ puck moving east at $$6.0\ \text{m/s}$$ sticks to a $$0.30\ \text{kg}$$ puck moving north at $$4.0\ \text{m/s}$$. Find the final velocity of the stuck pair and the kinetic energy lost.
-
-Conserve momentum in components. The total mass is $$0.50\ \text{kg}$$. Initial momentum components:
-
-$$
-P_x=(0.20)(6.0)=1.2\ \text{kg}\cdot\text{m/s},
-$$
-
-$$
-P_y=(0.30)(4.0)=1.2\ \text{kg}\cdot\text{m/s}.
-$$
-
-Thus the final velocity components are
-
-$$
-v_{fx}=\frac{1.2}{0.50}=2.4\ \text{m/s},\qquad
-v_{fy}=\frac{1.2}{0.50}=2.4\ \text{m/s}.
-$$
-
-The stuck pair moves northeast with speed
-
-$$
-v_f=\sqrt{2.4^2+2.4^2}=3.4\ \text{m/s}.
-$$
-
-Initial kinetic energy:
-
-$$
-K_i=\tfrac12(0.20)(6.0)^2+\tfrac12(0.30)(4.0)^2=3.6+2.4=6.0\ \text{J}.
-$$
-
-Final kinetic energy:
-
-$$
-K_f=\tfrac12(0.50)(3.4)^2\approx2.9\ \text{J}.
-$$
-
-So about $$3.1\ \text{J}$$ is lost to deformation, heat, and sound.
-
-</div>
-
-### The Ballistic Pendulum
-
-The **ballistic pendulum** is the classic problem that requires *both* momentum and energy, applied to *different stages*. The most standard example involves a bullet embedding itself in a hanging block which causes the block to swing up.
-
-:::strategy
-The trick is recognizing that the embedding (a perfectly inelastic collision) conserves momentum but loses energy, while the subsequent swing (no friction, no collision) conserves mechanical energy. Analyze each stage with the correct conserved quantity, then combine.
-:::
-
-<div class="theorem-box">
-
-**Example.** A bullet of mass $$m$$ moving at speed $$v$$ embeds in a block of mass $$M$$ hanging at rest from a string. The block-plus-bullet then rises to a maximum height $$h$$. Find $$v$$ in terms of $$m$$, $$M$$, $$h$$, and $$g$$.
-
-**Stage 1 — collision (momentum conserved, energy not).** The embedding is fast and perfectly inelastic. During it, momentum is conserved:
-
-$$
-mv = (m+M)V,
-$$
-
-where $$V$$ is the speed of the combined mass just after impact. Solving,
-
-$$
-V = \frac{m}{m+M}\,v.
-$$
-
-Do **not** set the bullet's kinetic energy equal to anything here; most of it is lost to embedding.
-
-**Stage 2 — swing (energy conserved, momentum not).** After impact, the combined mass rises. The string tension does no work, so mechanical energy is conserved during the swing (momentum is *not* conserved here, because gravity and tension are external):
-
-$$
-\tfrac{1}{2}(m+M)V^2 = (m+M)gh.
-$$
-
-Solving for $$V$$,
-
-$$
-V = \sqrt{2gh}.
-$$
-
-**Combine.** Set the two expressions for $$V$$ equal:
-
-$$
-\frac{m}{m+M}\,v = \sqrt{2gh},
-$$
-
-so
-
-$$
-v = \frac{m+M}{m}\sqrt{2gh}.
-$$
-
-The two stages must be analyzed separately with the correct conserved quantity for each. Mixing them (e.g. equating the bullet's initial kinetic energy to the final potential energy) gives a wrong, larger answer because it ignores the energy lost in embedding.
-
-</div>
-
----
-
-## Momentum and Collisions in Two Dimensions
-
-In two dimensions, conserve components separately:
-
-$$
-\sum p_{x,i} = \sum p_{x,f}, \qquad \sum p_{y,i} = \sum p_{y,f}.
-$$
-
-Angles enter through vector components. The momentum vector triangle is often more important than speed alone, because momentum depends on both mass and velocity. A useful sanity check: the total momentum vector before equals the total momentum vector after, so the "after" vectors must tip-to-tail close the same vector as the "before" vectors.
-
-A very useful formula when dealing with 2D elastic collisions is the 90° separation rule, where unless the collision is head-on, the two objects move off at right angles.
-
-<div class="theorem-box">
-
-**Proof (equal-mass 2D elastic collision: 90° separation).** A moving object of mass $$m$$ elastically strikes an identical mass $$m$$ at rest. Show that, unless the collision is head-on, the two objects move off at right angles.
-
-Momentum conservation (the masses cancel):
-
-$$
-\vec{v}_{1i} = \vec{v}_{1f} + \vec{v}_{2f}.
-$$
-
-Kinetic energy conservation (factors of $$\tfrac{1}{2}m$$ cancel):
-
-$$
-v_{1i}^2 = v_{1f}^2 + v_{2f}^2.
-$$
-
-Take the dot product of the momentum equation with itself:
-
-$$
-v_{1i}^2 = \vec{v}_{1i}\cdot\vec{v}_{1i} = (\vec{v}_{1f}+\vec{v}_{2f})\cdot(\vec{v}_{1f}+\vec{v}_{2f}) = v_{1f}^2 + v_{2f}^2 + 2\,\vec{v}_{1f}\cdot\vec{v}_{2f}.
-$$
-
-Comparing with the energy equation forces
-
-$$
-2\,\vec{v}_{1f}\cdot\vec{v}_{2f} = 0.
-$$
-
-If both objects move ($$v_{1f},v_{2f}\neq 0$$), the dot product vanishing means the final velocities are perpendicular: the objects separate at $$90^\circ$$. This is the familiar billiards result for equal-mass balls; it fails if the masses differ or the collision is inelastic. Treat it as the two-dimensional cousin of the equal-mass velocity-exchange rule from elastic collisions.
-
-</div>
-
-<div class="theorem-box">
-
-**Example.** A $$0.20\ \text{kg}$$ puck moving east at $$5.0\ \text{m/s}$$ strikes a stationary $$0.30\ \text{kg}$$ puck. After the collision the $$0.20\ \text{kg}$$ puck moves at $$3.0\ \text{m/s}$$ at $$37^\circ$$ north of east. Find the velocity (magnitude and direction) of the $$0.30\ \text{kg}$$ puck.
-
-Conserve momentum in each direction. Initial momentum is entirely along $$x$$ (east): $$p_x = (0.20)(5.0) = 1.0\ \text{kg}\cdot\text{m/s}$$, $$p_y = 0$$.
-
-The $$0.20\ \text{kg}$$ puck afterward has components
-
-$$
-p_{1fx} = (0.20)(3.0)\cos 37^\circ = (0.20)(3.0)(0.799) = 0.479,
-$$
-
-$$
-p_{1fy} = (0.20)(3.0)\sin 37^\circ = (0.20)(3.0)(0.602) = 0.361.
-$$
-
-For the $$0.30\ \text{kg}$$ puck, conservation gives
-
-$$
-p_{2fx} = 1.0 - 0.479 = 0.521, \qquad p_{2fy} = 0 - 0.361 = -0.361.
-$$
-
-Its velocity components are $$v_{2fx} = 0.521/0.30 = 1.74\ \text{m/s}$$ and $$v_{2fy} = -0.361/0.30 = -1.20\ \text{m/s}$$. The speed is
-
-$$
-v_{2f} = \sqrt{1.74^2 + 1.20^2} = \sqrt{3.03 + 1.44} = 2.11\ \text{m/s},
-$$
-
-at an angle below the east axis of
-
-$$
-\theta = \tan^{-1}\!\left(\frac{1.20}{1.74}\right) = 34.6^\circ \text{ south of east}.
-$$
-
-The struck puck recoils to the opposite side, balancing the $$y$$-momentum that the first puck gained.
-
-</div>
-
 <div class="theorem-box">
 
 **Example.** Three identical smooth disks lie on a frictionless table. Two disks are initially at rest and touching. A third disk is launched with speed $$v$$ directly toward the midpoint of the two stationary disks, so all three disks collide simultaneously and elastically. Find the final velocity of the originally moving disk.
@@ -940,6 +652,317 @@ $$
 The originally moving disk rebounds with speed $$v/5$$ opposite its initial direction.
 
 </div>
+
+### Inelastic collisions
+
+An **inelastic collision** is a collision that conserves momentum but not kinetic energy. Some mechanical energy becomes internal energy, deformation, heat, or sound. A **perfectly inelastic collision** is the special case where objects stick together after impact:
+
+$$
+m_1\vec{v}_{1i}+m_2\vec{v}_{2i} = (m_1+m_2)\vec{v}_f.
+$$
+
+The kinetic energy lost in a perfectly inelastic collision can be computed directly:
+
+$$
+\Delta K = K_f - K_i = \frac{1}{2}(m_1+m_2)v_f^2 - \left(\frac{1}{2}m_1 v_{1i}^2 + \frac{1}{2}m_2 v_{2i}^2\right).
+$$
+
+This loss is maximal among all collisions with the same initial momenta, because sticking together leaves the objects with the least possible kinetic energy consistent with conserved momentum.
+
+// move the paragraph below (everything below this but before the example) to the v_cm section
+
+For inelastic collisions, the most reliable shortcut is to solve for the center-of-mass velocity:
+
+$$
+\vec{v}_{\text{cm}}=\frac{\vec{P}_{\text{tot}}}{M_{\text{tot}}}.
+$$
+
+In a perfectly inelastic collision, the stuck-together object moves at exactly $$\vec{v}_{\text{cm}}$$. The kinetic energy after sticking is the kinetic energy of the center-of-mass motion; everything else has been converted into internal energy.
+
+<div class="theorem-box">
+
+**Example.** A $$0.20\ \text{kg}$$ puck moving east at $$6.0\ \text{m/s}$$ sticks to a $$0.30\ \text{kg}$$ puck moving north at $$4.0\ \text{m/s}$$. Find the final velocity of the stuck pair and the kinetic energy lost.
+
+Conserve momentum in components. The total mass is $$0.50\ \text{kg}$$. Initial momentum components:
+
+$$
+P_x=(0.20)(6.0)=1.2\ \text{kg}\cdot\text{m/s},
+$$
+
+$$
+P_y=(0.30)(4.0)=1.2\ \text{kg}\cdot\text{m/s}.
+$$
+
+Thus the final velocity components are
+
+$$
+v_{fx}=\frac{1.2}{0.50}=2.4\ \text{m/s},\qquad
+v_{fy}=\frac{1.2}{0.50}=2.4\ \text{m/s}.
+$$
+
+The stuck pair moves northeast with speed
+
+$$
+v_f=\sqrt{2.4^2+2.4^2}=3.4\ \text{m/s}.
+$$
+
+Initial kinetic energy:
+
+$$
+K_i=\tfrac12(0.20)(6.0)^2+\tfrac12(0.30)(4.0)^2=3.6+2.4=6.0\ \text{J}.
+$$
+
+Final kinetic energy:
+
+$$
+K_f=\tfrac12(0.50)(3.4)^2\approx2.9\ \text{J}.
+$$
+
+So about $$3.1\ \text{J}$$ is lost to deformation, heat, and sound.
+
+</div>
+
+<div class="theorem-box">
+
+**Example.** A puck of mass $$m$$ moving at speed $$u$$ strikes a stationary puck of mass $$2m$$ on frictionless ice. The first puck leaves at $$60^\circ$$ to its original direction with speed $$v$$. If the collision releases no internal energy, find the largest possible $$v$$ and determine when that upper bound occurs.
+
+Choose $$x$$ along the initial motion. Momentum conservation gives the second puck's velocity:
+
+$$
+\vec V=\frac12\left\langle u-\frac v2,-\frac{\sqrt3v}{2}\right\rangle.
+$$
+
+Its squared speed is $$(u^2-uv+v^2)/4$$. The final kinetic energy is therefore
+
+$$
+K_f=\frac12mv^2+mV^2=\frac m4(u^2-uv+3v^2).
+$$
+
+Requiring $$K_f\le K_i=mu^2/2$$ gives $$3v^2-uv-u^2\le0$$. Since $$v\ge0$$,
+
+$$
+0\le v\le\frac{1+\sqrt{13}}6u.
+$$
+
+The upper bound is the elastic case. Smaller positive speeds correspond to energy loss; $$v=0$$ is the limiting case where the first puck stops, so its outgoing angle is no longer defined.
+
+</div>
+
+---
+
+## Explosions and internal energy release
+
+An explosion converts stored internal energy into kinetic energy. It can increase kinetic energy while preserving total momentum, provided the external impulse during the explosion is negligible. Conserve momentum across that short event, then use energy release only if the problem supplies it. Over a longer flight, gravity changes vertical momentum even though the explosion itself contributes no net internal impulse.
+
+For an initially stationary object splitting into two pieces, their momenta are equal and opposite. Their speeds need not be equal: $$m_1v_1=m_2v_2$$. Writing $$K=p^2/(2m)$$ shows that the lighter piece receives more kinetic energy for the same momentum magnitude.
+
+<div class="theorem-box">
+
+**Example.** An object of mass $$3m$$ moves at velocity $$V\hat x$$ and separates into fragments of masses $$m$$ and $$2m$$. Their relative velocity afterward is $$w\hat x$$, with $$w>0$$ and the lighter fragment faster. Find both velocities and the kinetic energy released. Can both fragments move forward?
+
+The two equations are
+
+$$
+mv_1+2mv_2=3mV,\qquad v_1-v_2=w.
+$$
+
+Solving gives
+
+$$
+v_1=V+\frac{2w}{3},\qquad v_2=V-\frac w3.
+$$
+
+The kinetic energy increase is
+
+$$
+\Delta K=\frac12m\left(V+\frac{2w}{3}\right)^2
++\frac12(2m)\left(V-\frac w3\right)^2-\frac12(3m)V^2
+=\frac{mw^2}{3}.
+$$
+
+Both move forward if $$V>w/3$$. Opposite fragment momenta are required in the original center-of-mass frame, not necessarily in the ground frame.
+
+</div>
+
+---
+
+## Center of Mass
+
+The center of mass simplifies the motion of a complex shape or system of particles. Its velocity determines the system’s total momentum, and its acceleration is set by the net external force, so we can study the overall motion without tracking each particle separately.
+
+```tikz
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns,decorations.pathmorphing,angles,quotes}
+\begin{tikzpicture}[>=Stealth, font=\small]
+\fill[blue] (-2,0.8) circle (4pt) node[above left] {$m_1$};
+\fill[blue] (0,-0.6) circle (6pt) node[below=7pt] {$m_2$};
+\fill[blue] (2,0.5) circle (3pt) node[above right] {$m_3$};
+\fill[red] (0.15,0.05) circle (3pt) node[below right] {$\vec r_{\text{cm}}$};
+\draw[dashed,gray] (-2,0.8)--(0.15,0.05)--(0,-0.6);
+\draw[dashed,gray] (2,0.5)--(0.15,0.05);
+\draw[thick, rounded corners] (3,-1) .. controls (4,-1.8) and (5,1.1) .. (6,0.7) .. controls (5.2,2) and (3.3,1.5) .. (3,-1);
+\fill[red] (4.6,0.4) circle (3pt) node[above left] {CoM};
+\end{tikzpicture}
+```
+
+For discrete particles, the position $$r$$ (in whatever coordinate direction you define $$r$$ to be in) for an object's center of mass (for one coordinate, e.g. x-coordinate or y-coordinate) is equal to
+
+$$
+\vec{r}_{\text{cm}} = \frac{1}{M}\sum_i m_i\vec{r}_i,
+$$
+
+where
+
+$$
+M = \sum_i m_i.
+$$
+
+The proof for the formula uses topics covered later on, so will not be covered here. For a continuous body,
+
+$$
+\vec{r}_{\text{cm}} = \frac{1}{M}\int \vec{r}\,dm.
+$$
+
+The center of mass moves as if all external force acted on the total mass:
+
+$$
+\sum \vec{F}_{\text{ext}} = M\vec{a}_{\text{cm}}.
+$$
+
+The total momentum of a system is
+
+$$
+\vec{P}_{\text{sys}} = M\vec{v}_{\text{cm}}.
+$$
+
+<div class="theorem-box">
+
+**Proof (Center-of-Mass Motion).** Start from the discrete center-of-mass definition:
+
+$$
+\vec{r}_{\text{cm}}=\frac{1}{M}\sum_i m_i\vec{r}_i.
+$$
+
+Differentiate once:
+
+$$
+\vec{v}_{\text{cm}}=\frac{1}{M}\sum_i m_i\vec{v}_i.
+$$
+
+Multiplying both sides by $$M$$ gives
+
+$$
+M\vec{v}_{\text{cm}}=\sum_i m_i\vec{v}_i=\vec{P}_{\text{sys}}.
+$$
+
+Differentiate again:
+
+$$
+M\vec{a}_{\text{cm}}=\frac{d\vec{P}_{\text{sys}}}{dt}.
+$$
+
+Using the momentum result above,
+
+$$
+\frac{d\vec{P}_{\text{sys}}}{dt}=\sum \vec{F}_{\text{ext}},
+$$
+
+so
+
+$$
+\sum \vec{F}_{\text{ext}}=M\vec{a}_{\text{cm}}.
+$$
+
+</div>
+
+<div class="theorem-box">
+
+**Example.** Find the center of mass of a uniform right-triangular plate with legs along the axes: vertices at $$(0,0)$$, $$(b,0)$$, and $$(0,h)$$. It may be helpful to define a surface mass density $$\sigma$$ (mass per area).
+
+Since the plate is uniform, $$\sigma$$ is constant all throughout the plate. Thus, the total mass is $$M = \sigma \cdot \tfrac{1}{2}bh$$ (mass/area times area). Slice the triangle into thin vertical strips of width $$dx$$ at position $$x$$. At that $$x$$, the hypotenuse runs from $$(0,h)$$ to $$(b,0)$$, so its height is
+
+$$
+y(x) = h\left(1 - \frac{x}{b}\right).
+$$
+
+The strip has area $$y(x)\,dx$$ and mass $$dm = \sigma\, y(x)\,dx$$. Then
+
+$$
+x_{\text{cm}} = \frac{1}{M}\int_0^b x\,dm = \frac{\sigma}{M}\int_0^b x\,h\left(1-\frac{x}{b}\right)dx.
+$$
+
+Evaluate the integral:
+
+$$
+\int_0^b \left(x - \frac{x^2}{b}\right)dx = \frac{b^2}{2} - \frac{b^2}{3} = \frac{b^2}{6}.
+$$
+
+So
+
+$$
+x_{\text{cm}} = \frac{\sigma h}{M}\cdot\frac{b^2}{6} = \frac{\sigma h b^2/6}{\sigma bh/2} = \frac{b}{3}.
+$$
+
+By symmetry of the argument (slicing horizontally), $$y_{\text{cm}} = h/3$$. The centroid of a uniform triangle sits one-third of the way in from each leg, at $$(b/3,\,h/3)$$.
+
+</div>
+
+<div class="theorem-box">
+
+**Example.** A solid occupies the box $$0\le x\le a$$, $$0\le y\le b$$, and $$0\le z\le c$$. Its volume mass density is $$\rho(x,y,z)=\rho_0(1+xy/(ab)+z/c)$$. Find its center of mass.
+
+Use the scaled coordinates $$u=x/a$$, $$v=y/b$$, and $$w=z/c$$ so that all three integrations run from zero to one. The volume element contributes a factor of $$abc$$. The mass is
+
+$$
+M=\rho_0abc\int_0^1\int_0^1\int_0^1(1+uv+w)\,du\,dv\,dw
+=\rho_0abc\left(1+\frac14+\frac12\right).
+$$
+
+The $$x$$ moment weights each mass element by $$x=au$$. After integrating first in $$v$$ and $$w$$,
+
+$$
+x_{\mathrm{cm}}
+=\frac{\rho_0abc\,a}{M}\int_0^1 u\left(\frac32+\frac u2\right)\,du
+=a\frac{3/4+1/6}{7/4}
+=\frac{11a}{21}.
+$$
+
+The scaled density is symmetric in $$u$$ and $$v$$, so $$y_{\mathrm{cm}}=11b/21$$. For the vertical coordinate, integrate over $$u$$ and $$v$$ first:
+
+$$
+z_{\mathrm{cm}}
+=\frac{\rho_0abc\,c}{M}\int_0^1 w\left(\frac54+w\right)\,dw
+=c\frac{5/8+1/3}{7/4}
+=\frac{23c}{42}.
+$$
+
+All three coordinates are above their geometric midpoints because density increases toward the positive faces.
+
+</div>
+
+<div class="theorem-box">
+
+**Example.** A firework of mass $$M$$ is launched and, at the top of its arc, is momentarily moving horizontally at $$v_0$$ when it explodes into two equal pieces. One piece is observed to fall straight down with zero horizontal velocity immediately after the burst. Where does the other piece go, and where is the center of mass?
+
+The explosion is internal, and over the brief burst gravity's impulse is negligible, so horizontal momentum is conserved across the explosion. Before:
+
+$$
+P_x = Mv_0.
+$$
+
+After, piece 1 (mass $$M/2$$) has horizontal velocity $$0$$, so piece 2 (mass $$M/2$$) must carry all the horizontal momentum:
+
+$$
+Mv_0 = \frac{M}{2}(0) + \frac{M}{2}v_{2x} \;\Rightarrow\; v_{2x} = 2v_0.
+$$
+
+The second piece moves forward at twice the original speed, while the **center of mass continues on the original parabolic trajectory** as if no explosion happened, because gravity remains the only external force. The pieces fan out around that path; their CM lands exactly where the unexploded firework would have landed.
+
+</div>
+
+// talk about velocity of CM (and acceleration of CM), add a proof for the formulas, as well as two example problems as well
+
+// talk about raft problems: if a person on a raft and they move calculate distance moved and other things
 
 ---
 
@@ -1045,11 +1068,13 @@ $$
 | Idea | Equation |
 | --- | --- |
 | Momentum | $$\vec{p} = m\vec{v}$$ |
-| Newton's second law (general) | $$\vec{F}_{\text{net}} = d\vec{p}/dt$$ |
+| Newton's second law (fixed matter) | $$\vec{F}_{\text{net}} = d\vec{p}/dt$$; include momentum flux for an open system |
 | Impulse | $$\vec{J} = \int \vec{F}\,dt = \Delta\vec{p}$$ |
 | Average force | $$\vec{F}_{\text{avg}} = \Delta\vec{p}/\Delta t$$ |
 | Variable-mass product rule | $$\dfrac{d}{dt}(m\vec v)=m\dfrac{d\vec v}{dt}+\vec v\dfrac{dm}{dt}$$ |
-| Ideal rocket equation | $$\Delta v=u\ln\left(\dfrac{m_0}{m_f}\right)$$ |
+| Ideal rocket equation | $$\Delta v=u\ln(m_0/m_f)$$, constant relative exhaust speed and no external force |
+| Vertical rocket with gravity | $$\Delta v=u\ln(m_0/m_f)-g\Delta t$$, upward positive, constant $$g$$, no drag |
+| Explosion energy | $$\Delta K=K_f-K_i>0$$; total momentum conserved only when external impulse is negligible |
 | Conservation of momentum | $$\vec{P}_i = \vec{P}_f$$ (no external impulse) |
 | Center of mass (discrete) | $$\vec{r}_{\text{cm}} = \tfrac{1}{M}\sum_i m_i\vec{r}_i$$ |
 | Center of mass (continuous) | $$\vec{r}_{\text{cm}} = \tfrac{1}{M}\int \vec{r}\,dm$$ |
@@ -1066,352 +1091,200 @@ $$
 ### Multiple Choice
 
 ::::problem
-1. A net force on a particle varies as $$F(t)=F_0(1-t/T)$$ from $$t=0$$ to $$t=T$$. The impulse is
+1. A particle of mass $$m$$ initially moves right at $$F_0T/(3m)$$. The force is $$F_0(1-2t/T)$$ for $$0\le t\le T$$, then $$-F_0$$ for $$T<t\le3T/2$$. Its final velocity is
 
-(A) $$F_0T$$
+(A) $$-F_0T/(6m)$$
 
-(B) $$F_0T/2$$
+(B) $$F_0T/(3m)$$
 
-(C) $$F_0/T$$
+(C) $$-F_0T/(2m)$$
 
-(D) zero
-
+(D) $$5F_0T/(6m)$$
 
 :::solution
-Impulse is the area under the force-time graph.
-
-
-The graph is a triangle with base $$T$$ and height $$F_0$$, so
-
-$$
-J=\frac12(F_0)(T)=\frac{F_0T}{2}.
-$$
-
-Equivalently, integrating $$F_0(1-t/T)$$ gives the same result. The answer is $$\boxed{\text{B}}$$.
+The first interval has equal positive and negative triangular impulses, so its net impulse is zero. The last interval contributes $$-F_0T/2$$. Thus $$mv_f=F_0T/3-F_0T/2=-F_0T/6$$. The answer is **A**.
 :::
 ::::
 
 ::::problem
-2. A ball of mass $$0.20\ \text{kg}$$ hits a wall moving to the right at $$15\ \text{m/s}$$ and rebounds to the left at $$10\ \text{m/s}$$. If the contact time is $$0.050\ \text{s}$$, the magnitude of the average force exerted by the wall is
+2. A $$0.20\ \mathrm{kg}$$ ball approaches a massive wall at $$+8\ \mathrm{m/s}$$. The wall moves at $$-2\ \mathrm{m/s}$$ and the collision is elastic in its rest frame. If contact lasts $$0.040\ \mathrm s$$, the magnitude of the wall's average force on the ball is
 
-(A) $$20\ \text{N}$$
+(A) $$30\ \mathrm N$$
 
-(B) $$60\ \text{N}$$
+(B) $$50\ \mathrm N$$
 
-(C) $$100\ \text{N}$$
+(C) $$80\ \mathrm N$$
 
-(D) $$250\ \text{N}$$
-
+(D) $$100\ \mathrm N$$
 
 :::solution
-Take right as positive. The ball changes from $$+15\ \text{m/s}$$ to $$-10\ \text{m/s}$$, so its momentum change is
-
-$$
-\Delta p=m(v_f-v_i)=0.20(-10-15)=-5.0\ \text{kg}\cdot\text{m/s}.
-$$
-
-The wall's average force magnitude is impulse divided by contact time:
-
-$$
-F_{\text{avg}}=\frac{\lvert\Delta p\rvert}{\Delta t}=\frac{5.0}{0.050}=100\ \text{N}.
-$$
-
-The answer is $$\boxed{\text{C}}$$.
+In the wall frame, the ball approaches at $$8-(-2)=10\ \mathrm{m/s}$$ and leaves at $$-10\ \mathrm{m/s}$$. Returning to the ground frame gives $$v_f=-12\ \mathrm{m/s}$$. Hence $$\lvert\Delta p\rvert=0.20\lvert-12-8\rvert=4.0\ \mathrm{N\,s}$$ and $$F_{\rm avg}=100\ \mathrm N$$. The answer is **D**.
 :::
 ::::
 
 ::::problem
-3. A system of particles has total mass $$M$$. Which equation remains true even if the particles collide inelastically with each other?
+3. Two carts of masses $$m$$ and $$3m$$ start at rest. An internal spring separates them while an external force $$F_0t/T$$ acts on the lighter cart for $$0\le t\le T$$. Regardless of the spring's energy release, the center-of-mass velocity at $$T$$ is
 
-(A) $$\sum\vec F_{\text{ext}}=M\vec a_{\text{cm}}$$
+(A) $$F_0T/(2m)$$
 
-(B) $$\sum\vec F_{\text{int}}=M\vec a_{\text{cm}}$$
+(B) $$F_0T/(8m)$$
 
-(C) $$K_i=K_f$$
+(C) $$F_0T/(4m)$$
 
-(D) $$\vec r_{\text{cm}}=\vec 0$$
-
+(D) $$0$$
 
 :::solution
-Internal forces can rearrange energy inside the system, but they cancel in pairs when finding the motion of the center of mass.
-
-
-For any system of total mass $$M$$,
-
-$$
-\sum \vec F_{\text{ext}}=M\vec a_{\text{cm}}.
-$$
-
-This remains true for elastic, inelastic, and messy internal collisions. The answer is $$\boxed{\text{A}}$$.
+The spring forces cancel for the two-cart system. External impulse is $$F_0T/2$$, so $$4m v_{\rm cm}=F_0T/2$$. The answer is **B**. Internal energy release changes relative motion, not the system's total momentum.
 :::
 ::::
 
 ::::problem
-4. A projectile explodes at the top of its path into two fragments of masses $$m$$ and $$3m$$. If the smaller fragment stops immediately after the explosion, the speed of the larger fragment immediately after is
+4. At the top of its flight, a projectile of mass $$4m$$ moves horizontally at speed $$v$$. It explodes into masses $$m$$ and $$3m$$. The smaller fragment leaves vertically downward at speed $$2v$$. The larger fragment's speed immediately afterward is
 
-(A) $$v/3$$
+(A) $$4v/3$$
 
-(B) $$v$$
+(B) $$2\sqrt5v/3$$
 
-(C) $$4v/3$$
-
-(D) $$3v$$
-
-
-:::solution
-At the top of the projectile's path, the velocity is horizontal with speed $$v$$. During the explosion, external impulse is negligible, so horizontal momentum is conserved.
-
-Before the explosion,
-
-$$
-p_i=(4m)v.
-$$
-
-Afterward, the smaller fragment has zero momentum, so
-
-$$
-3mV=4mv.
-$$
-
-Thus $$V=4v/3$$, and the answer is $$\boxed{\text{C}}$$.
-:::
-::::
-
-::::problem
-5. Two skaters push off from rest on frictionless ice. One has three times the mass of the other. If no external horizontal force acts, the heavier skater's kinetic energy is
-
-(A) one-ninth the lighter skater's kinetic energy
-
-(B) one-third the lighter skater's kinetic energy
-
-(C) equal to the lighter skater's kinetic energy
-
-(D) three times the lighter skater's kinetic energy
-
-
-:::solution
-The skaters start from rest, so total momentum is initially zero. With no external horizontal force, their final momenta must be equal in magnitude and opposite in direction.
-
-
-For a given momentum magnitude, we can modify kinetic energy:
-
-$$
-K=\frac{1}{2} m v^2=\frac{1}{2} \frac{{(mv)}^2}{m}=\frac{p^2}{2m}.
-$$
-
-The heavier skater has mass $$3m$$, so their kinetic energy is
-
-$$
-K_{\text{heavy}}=\frac{p^2}{2(3m)}=\frac13\frac{p^2}{2m}.
-$$
-
-Thus the heavier skater has one-third the lighter skater's kinetic energy. The answer is $$\boxed{\text{B}}$$.
-:::
-::::
-
-::::problem
-6. A force on a mass $$m$$ is $$F(t)=F_0t/T$$ from $$t=0$$ to $$T$$ and then $$F(t)=F_0(2-t/T)$$ from $$t=T$$ to $$2T$$. If the mass starts from rest, its speed at $$t=2T$$ is
-
-(A) $$F_0T/m$$
-
-(B) $$F_0T/(2m)$$
-
-(C) $$2F_0T/m$$
-
-(D) $$\sqrt{F_0T/m}$$
-
-
-:::solution
-Impulse equals the area under the force-time graph. Here the force rises linearly to $$F_0$$ and then falls linearly back to zero.
-
-
-The area is a triangle with base $$2T$$ and height $$F_0$$:
-
-$$
-J=\frac12(2T)(F_0)=F_0T.
-$$
-
-Starting from rest, $$J=\Delta p=mv$$, so
-
-$$
-v=\frac{F_0T}{m}.
-$$
-
-The answer is $$\boxed{\text{A}}$$.
-:::
-::::
-
-::::problem
-7. A stationary object explodes into three equal masses. Two pieces leave at speed $$v$$ with angle $$120^\circ$$ between their velocities. The third piece leaves with speed
-
-(A) $$0$$
-
-(B) $$v$$
-
-(C) $$\sqrt{3}v$$
+(C) $$\sqrt{13}v/3$$
 
 (D) $$2v$$
 
-
 :::solution
-The object was initially at rest, so the final vector sum of the three momenta must be zero.
-
-
-The first two pieces have equal momentum magnitude $$mv$$. The magnitude of their vector sum is
-
-$$
-\sqrt{(mv)^2+(mv)^2+2(mv)^2\cos120^\circ}=mv.
-$$
-
-The third fragment must have momentum $$mv$$ in the opposite direction. Since its mass is also $$m$$, its speed is $$v$$. The answer is $$\boxed{\text{B}}$$.
+Initial momentum is $$\langle4mv,0\rangle$$. The smaller fragment has momentum $$\langle0,-2mv\rangle$$, so the larger has velocity $$\langle4v/3,2v/3\rangle$$. Its magnitude is $$2\sqrt5v/3$$. The answer is **B**.
 :::
 ::::
 
 ::::problem
-8. A mass $$m$$ moving right with speed $$v$$ collides elastically in one dimension with an initially stationary mass $$3m$$. After the collision, the velocity of the mass $$m$$ is
+5. Skaters of masses $$m$$ and $$3m$$ initially coast together at speed $$V$$ on frictionless ice. A push adds total kinetic energy $$E$$. The increase in the lighter skater's kinetic energy measured in the original center-of-mass frame is
 
-(A) $$-v/2$$
+(A) $$E/4$$
 
-(B) $$-v/3$$
+(B) $$E/2$$
 
-(C) $$v/3$$
+(C) $$3E/4$$
 
-(D) $$v/2$$
-
+(D) $$E$$
 
 :::solution
-For a one-dimensional elastic collision with target initially at rest,
-
-$$
-v_{1f}=\frac{m_1-m_2}{m_1+m_2}v_{1i}.
-$$
-
-Here $$m_1=m$$ and $$m_2=3m$$, so
-
-$$
-v_{1f}=\frac{m-3m}{m+3m}v=-\frac{v}{2}.
-$$
-
-The negative sign means the smaller mass rebounds. The answer is $$\boxed{\text{A}}$$.
+In the original center-of-mass frame, the final momenta are $$\pm p$$. The energies are $$p^2/(2m)$$ and $$p^2/(6m)$$, in a $$3:1$$ ratio. The lighter skater receives $$3E/4$$. The answer is **C**. In the ground frame, each individual energy change would also depend on the direction of the push relative to $$V$$.
 :::
 ::::
 
 ::::problem
-9. A mass $$m$$ with speed $$5\ \text{m/s}$$ elastically collides head-on with a mass $$3m$$ initially moving toward it at $$1\ \text{m/s}$$. The final velocity of the mass $$m$$ is
+6. A particle of mass $$m$$ has initial velocity $$-F_0T/(2m)$$. For $$t\ge0$$ it experiences force $$F(t)=F_0t/T$$, with $$F_0,T>0$$. When does it first return to its initial position?
 
-(A) $$-4\ \text{m/s}$$
+(A) $$T$$
 
-(B) $$-2\ \text{m/s}$$
+(B) $$\sqrt2T$$
 
-(C) $$1\ \text{m/s}$$
+(C) $$\sqrt3T$$
 
-(D) $$5\ \text{m/s}$$
-
+(D) $$2T$$
 
 :::solution
-Take right as positive. The incoming velocities are $$v_{1i}=+5\ \text{m/s}$$ for mass $$m$$ and $$v_{2i}=-1\ \text{m/s}$$ for mass $$3m$$.
-
-For a one-dimensional elastic collision,
-
-$$
-v_{1f}=\frac{m_1-m_2}{m_1+m_2}v_{1i}+\frac{2m_2}{m_1+m_2}v_{2i}.
-$$
-
-Substitute $$m_1=m$$ and $$m_2=3m$$:
-
-$$
-v_{1f}=\frac{m-3m}{4m}(5)+\frac{2(3m)}{4m}(-1)=-\frac52-\frac32=-4\ \text{m/s}.
-$$
-
-The answer is $$\boxed{\text{A}}$$.
+Impulse gives $$v(t)=F_0(t^2-T^2)/(2mT)$$. Integrating once more, displacement is $$F_0[t^3/(3T)-Tt]/(2m)$$. Setting this to zero gives $$t=0$$ or $$t=\sqrt3T$$. The particle stops at $$T$$ but returns later. The answer is **C**.
 :::
 ::::
 
 ::::problem
-10. A cart moves to the right at $$4\ \text{m/s}$$ while sand leaks out vertically downward at rate $$2\ \text{kg/s}$$ relative to the ground. Ignoring external horizontal forces, the horizontal acceleration of the remaining cart-sand system is
+7. An object at rest explodes into masses $$m,m,2m$$. The two lighter pieces each have speed $$v$$ and their velocities are perpendicular. If external impulse is negligible, the fraction of the final kinetic energy carried by the heavier piece is
 
-(A) zero
+(A) $$1/4$$
 
-(B) $$2\ \text{m/s}^2$$ to the right
+(B) $$1/3$$
 
-(C) $$2\ \text{m/s}^2$$ to the left
+(C) $$1/2$$
 
-(D) impossible to determine without the cart mass
-
+(D) $$2/3$$
 
 :::solution
-The key is the direction of the relative motion of the leaking sand. It leaves vertically downward, so at the instant it separates it still has the same horizontal velocity as the cart.
-
-Because the leaving mass carries away exactly its share of horizontal momentum, the remaining cart-sand system is not pushed horizontally. With no external horizontal force and no horizontal relative exhaust speed,
-
-$$
-a_x=0.
-$$
-
-The answer is $$\boxed{\text{A}}$$.
+The light pieces have resultant momentum magnitude $$\sqrt2mv$$, so the heavy piece moves at $$v/\sqrt2$$ in the opposite direction. Its energy is $$mv^2/2$$, while the two light pieces together have energy $$mv^2$$. The fraction is $$1/3$$. The answer is **B**.
 :::
 ::::
 
 ::::problem
-11. A cart of initial mass $$M$$ and speed $$v_0$$ collects rain falling vertically at rate $$\lambda$$. Neglect horizontal external forces. Its speed after time $$t$$ is
+8. A mass $$m$$ moving right at speed $$v$$ hits a stationary mass $$2m$$ elastically on a line. The larger mass then hits a fixed wall to its right elastically and catches the smaller mass. After their second collision, the velocity of mass $$m$$ is
 
-(A) $$v_0$$
+(A) $$-v/3$$
 
-(B) $$\dfrac{Mv_0}{M+\lambda t}$$
+(B) $$-2v/3$$
 
-(C) $$v_0+\lambda t/M$$
+(C) $$-7v/9$$
 
-(D) $$\dfrac{(M+\lambda t)v_0}{M}$$
-
+(D) $$v/9$$
 
 :::solution
-The rain falls vertically, so it brings in mass with zero horizontal momentum before it joins the cart. There is no external horizontal force, so total horizontal momentum is conserved.
-
-Initially the cart's horizontal momentum is $$Mv_0$$. After time $$t$$, the combined moving mass is $$M+\lambda t$$, so
+The first collision gives velocities $$-v/3$$ and $$2v/3$$. After the wall bounce, the larger mass moves at $$-2v/3$$ and catches the smaller one. Apply the elastic formula again:
 
 $$
-Mv_0=(M+\lambda t)v.
+v_{1f}=-\frac13\left(-\frac v3\right)+\frac43\left(-\frac{2v}{3}\right)=-\frac{7v}{9}.
 $$
 
-Solving gives
-
-$$
-v=\frac{Mv_0}{M+\lambda t}.
-$$
-
-The answer is $$\boxed{\text{B}}$$.
+The answer is **C**. The smaller mass now moves left faster than the larger mass, so they separate.
 :::
 ::::
 
 ::::problem
-12. A rocket expels fuel backward at speed $$u$$ relative to the rocket. With no external force, the rocket's speed change as its mass decreases from $$M_i$$ to $$M_f$$ is
+9. A mass $$m$$ moving right at speed $$u$$ collides elastically with a stationary mass $$M$$. The first mass rebounds at speed $$u/3$$. What fraction of its initial kinetic energy is transferred to $$M$$?
 
-(A) $$u\ln(M_i/M_f)$$
+(A) $$1/3$$
 
-(B) $$u\ln(M_f/M_i)$$
+(B) $$2/3$$
 
-(C) $$u(M_i-M_f)$$
+(C) $$8/9$$
 
-(D) $$u(M_f/M_i)$$
-
+(D) $$4/9$$
 
 :::solution
-For a rocket, the fuel is expelled backward relative to the rocket, so the rocket gains forward speed as its mass decreases.
+The first mass retains $$[(-u/3)/u]^2=1/9$$ of its original energy. Elasticity gives the remainder, $$8/9$$, to the other mass. As a check, $$(m-M)/(m+M)=-1/3$$ gives $$M=2m$$. The answer is **C**.
+:::
+::::
 
-With no external force, the differential rocket equation is
+::::problem
+10. A cart of instantaneous mass $$M$$ and speed $$v>0$$ collects rain with zero horizontal velocity at rate $$\lambda$$, while water leaks vertically relative to the cart at the same rate. With no external horizontal force, its instantaneous acceleration is
 
-$$
-dv=-u\frac{dm}{m},
-$$
+(A) $$0$$
 
-where $$dm<0$$ for the rocket because its mass is decreasing. Integrate from $$M_i$$ to $$M_f$$:
+(B) $$-\lambda v/M$$
 
-$$
-\Delta v=-u\int_{M_i}^{M_f}\frac{dm}{m}
-=u\ln\left(\frac{M_i}{M_f}\right).
-$$
+(C) $$-2\lambda v/M$$
 
-The answer is $$\boxed{\text{A}}$$.
+(D) $$\lambda v/M$$
+
+:::solution
+The mass stays constant, but momentum crosses the boundary. Incoming water carries zero horizontal momentum; outgoing water carries $$\lambda v$$ per unit time. Thus $$M\,dv/dt=0-\lambda v$$. The answer is **B**. Constant mass does not make an open system closed.
+:::
+::::
+
+::::problem
+11. A cart of initial mass $$M$$ moves right at speed $$v_0$$. It captures sand at rate $$\lambda$$ whose horizontal velocity before capture is a constant $$u>v_0$$. Neglect horizontal external forces. The cart's speed at time $$t$$ is
+
+(A) $$Mv_0/(M+\lambda t)$$
+
+(B) $$v_0+\lambda ut/M$$
+
+(C) $$(Mv_0+\lambda tu)/(M+\lambda t)$$
+
+(D) $$u$$
+
+:::solution
+The captured sand initially brings horizontal momentum $$\lambda t u$$. Conservation for the cart and all sand captured by time $$t$$ gives $$(M+\lambda t)v=Mv_0+\lambda t u$$. The answer is **C**. The speed increases toward $$u$$ rather than falling toward zero.
+:::
+::::
+
+::::problem
+12. A rocket rises vertically with constant relative exhaust speed $$u$$ and constant fuel-loss rate $$\lambda$$. During a burn of duration $$\tau$$ its mass falls from $$M_0$$ to $$M_0/2$$. For constant gravitational acceleration $$g$$ and negligible drag, its change in upward velocity is
+
+(A) $$u\ln2$$
+
+(B) $$u\ln2-g\tau$$
+
+(C) $$2u-g\tau$$
+
+(D) $$u\ln2-g\tau/2$$
+
+:::solution
+The equation of motion is $$m\,dv/dt=u\lambda-mg$$, where $$m=M_0-\lambda t$$. Integrating gives $$\Delta v=u\ln(M_0/M_f)-g\tau=u\ln2-g\tau$$. The answer is **B**. Gravity acts throughout the burn, so the zero-external-force rocket formula alone is insufficient.
 :::
 ::::
 
@@ -1427,7 +1300,6 @@ The answer is $$\boxed{\text{A}}$$.
    $$(C)$$ Determine the rate at which mechanical energy is lost.
 
    $$(D)$$ Explain why horizontal momentum is conserved even though kinetic energy is not.
-
 
 :::solution
 $$(A)$$ The falling sand has no horizontal velocity before it lands in the cart. With no external horizontal force on the cart-plus-collected-sand system, horizontal momentum is conserved.
@@ -1489,7 +1361,6 @@ $$(D)$$ Momentum is conserved because there is no external horizontal impulse. K
 
    $$(D)$$ Describe how the answer changes if the collision is elastic instead.
 
-
 :::solution
 $$(A)$$ During the short collision, the spring's impulse is negligible, so use momentum conservation for the two blocks.
 
@@ -1548,7 +1419,6 @@ $$(D)$$ If the collision is elastic, the blocks do not stick and kinetic energy 
 
    $$(D)$$ Explain what supplied the change in kinetic energy.
 
-
 :::solution
 $$(A)$$ Use conservation of momentum in components. Initially the projectile has horizontal momentum $$3mv_0$$ and zero vertical momentum.
 
@@ -1604,5 +1474,39 @@ $$
 This is greater than $$K_i$$, so kinetic energy increased.
 
 $$(D)$$ The extra kinetic energy comes from internal energy released by the explosion. Momentum is still conserved because the explosion forces are internal, but kinetic energy can increase when stored internal energy is converted into motion.
+:::
+::::
+
+::::frq
+4. A rocket moves along a straight line. At an instant its mass and velocity are $$M$$ and $$v$$. It ejects a small positive mass $$\delta m$$ backward at speed $$u$$ relative to the rocket; the exhaust's inertial velocity is $$v-u$$ to first order.
+
+   $$(A)$$ With negligible external impulse, write the momentum equation before and after ejection and derive $$M\,dv=-u\,dM$$.
+
+   $$(B)$$ Integrate for constant $$u$$ to find the velocity change from mass $$M_0$$ to $$M_f$$.
+
+   $$(C)$$ For a vertical burn lasting $$\tau$$ with constant $$g$$ and no drag, derive the modified velocity change and state the condition for the rocket to accelerate upward at an instant when its positive fuel-loss rate is $$\lambda$$.
+
+:::solution
+$$(A)$$ The rocket and the newly ejected parcel form a fixed set of matter. Momentum conservation gives
+
+$$
+Mv=(M-\delta m)(v+dv)+\delta m(v-u).
+$$
+
+After canceling common terms and neglecting the second-order product $$\delta m\,dv$$, we get $$M\,dv=u\,\delta m$$. Since the rocket's mass change is $$dM=-\delta m$$, this becomes $$M\,dv=-u\,dM$$. The relative exhaust speed must first be converted to the inertial velocity $$v-u$$.
+
+$$(B)$$ Separate and integrate:
+
+$$
+\Delta v=-u\int_{M_0}^{M_f}\frac{dM}{M}=u\ln\left(\frac{M_0}{M_f}\right).
+$$
+
+$$(C)$$ Gravity contributes external impulse $$-Mg\,dt$$ over each short interval, giving
+
+$$
+M\,dv=-u\,dM-Mg\,dt.
+$$
+
+Hence $$\Delta v=u\ln(M_0/M_f)-g\tau$$. The instantaneous upward acceleration is $$a=u\lambda/M-g$$, so it is positive when $$u\lambda>Mg$$. Upward velocity and upward acceleration are different conditions.
 :::
 ::::

@@ -443,6 +443,20 @@ On the curved side, the outward normal is radial and perpendicular to $$\vec P$$
 
 ### Electric displacement
 
+<div class="theorem-box">
+
+**Example.** A sphere of radius $$R$$ has a prescribed uniform polarization $$\vec P=P\hat z$$ with no free charge. Find its bound charge and internal field.
+
+The bound volume charge vanishes because $$\vec P$$ is constant. The outward normal on the surface makes angle $$\theta$$ with $$\vec P$$, so $$\sigma_b=P\cos\theta$$. To find the field, model the polarization as overlapping spheres of densities $$+\rho$$ and $$-\rho$$, shifting the positive sphere by $$\vec d$$ and holding $$\rho\vec d=\vec P$$ fixed. The interior field of each sphere is proportional to displacement from its center. In the small-shift limit those position terms cancel:
+
+$$
+\vec E_{\rm in}=\frac{\rho}{3\varepsilon_0}[(\vec r-\vec d)-\vec r]=-\frac{\vec P}{3\varepsilon_0}.
+$$
+
+Outside, this limit gives the field of a centered dipole with moment $$\tfrac43\pi R^3\vec P$$. The uniform field inside opposes the polarization.
+
+</div>
+
 The **electric displacement field** packages the effect of polarization into an auxiliary field:
 
 $$
@@ -542,3 +556,16 @@ $$
 The energy decreases. The missing energy goes into mechanical work as the dielectric is pulled into the capacitor (and eventually heat if the motion is damped).
 
 </div>
+
+:::equations
+
+| Idea | Relation | Conditions |
+|---|---|---|
+| Capacitance | $$C=Q/\Delta V,\quad C=\varepsilon A/d$$ | Second relation for parallel plates with negligible fringing |
+| Stored energy | $$U=Q^2/(2C)=C(\Delta V)^2/2$$ | Linear capacitor |
+| Dipole | $$\vec p=q\vec d,\quad \vec\tau=\vec p\times\vec E,\quad U=-\vec p\cdot\vec E$$ | Separation from negative to positive charge |
+| Bound charge | $$\rho_b=-\nabla\cdot\vec P,\quad \sigma_b=\vec P\cdot\hat n$$ | Outward normal from the polarized material |
+| Polarized sphere | $$\vec E_{\rm in}=-\vec P/(3\varepsilon_0)$$ | Prescribed uniform polarization, no free charge or external field |
+| Electric displacement | $$\vec D=\varepsilon_0\vec E+\vec P,\quad\nabla\cdot\vec D=\rho_f$$ | $$\vec D=\varepsilon\vec E$$ in a linear isotropic medium |
+
+:::

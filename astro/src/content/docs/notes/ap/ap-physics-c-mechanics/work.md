@@ -19,15 +19,15 @@ sidebar:
 
 ---
 
-## Work
+## Work and energy
 
-**Work** measures energy transferred by a force acting through a displacement. For a constant force,
+Work is a way to quantify energy transferred into or out of a system by a force acting through a displacement. The key idea is that work connects a cause (a force) to an effect (a change in energy). If a force acts but nothing moves, then no mechanical work is done on the object, no matter how tired you feel. So, for example, holding a dumbbell motionless may make you feel tired, but since the dumbbell’s displacement is zero, the mechanical work done on the book is zero.
+
+For a constant force, we define work as
 
 $$
 W = \vec{F}\cdot \Delta \vec{r} = F\Delta r\cos\theta.
 $$
-
-Only the component of force parallel to displacement does work. A perpendicular force can change direction without changing speed, so it does no work at that instant. Due to this property, perpendicular forces like the normal force cannot exert any work.
 
 For a variable force, use the line integral (just the integral over the path of an object) to evaluate work:
 
@@ -41,25 +41,25 @@ $$
 W = \int_{x_i}^{x_f} F_x(x)\, dx,
 $$
 
-the signed area under the force-position graph.
-
+the signed area under a force-position graph.
 
 ```tikz
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.16}
 \begin{tikzpicture}
-\begin{axis}[axis lines=left,width=8cm,height=5cm,xmin=0,xmax=6,ymin=0,ymax=5,xlabel={$x$},ylabel={$F$},xtick=\empty,ytick=\empty]
+\begin{axis}[axis lines=left,width=8cm,height=5cm,xmin=0,xmax=6,ymin=0,ymax=5,xlabel={$x$},xtick=\empty,ytick=\empty]
 \addplot[fill=blue!18, draw=none, domain=0:5.4, samples=120] {1.1+1.7*exp(-0.25*(x-2.3)^2)+0.45*sin(deg(1.35*x))} \closedcycle;
 \addplot[blue,very thick,domain=0:5.4,samples=120] {1.1+1.7*exp(-0.25*(x-2.3)^2)+0.45*sin(deg(1.35*x))};
 \draw[dashed] (axis cs:5.4,0) -- (axis cs:5.4,1.95);
-\node at (axis cs:2.4,1.2) (12pt) {Work};
+\node at (axis cs:2.4,1.2) {Work};
+\node[anchor=north west] at (axis cs:0,5) {$F$};
 \end{axis}
 \end{tikzpicture}
 ```
 
 ### The geometry of the dot product
 
-Work is a scalar, so it has a sign but no direction. Since $$W = \vec{F}\cdot\Delta\vec{r} = F\,\Delta r\cos\theta$$, the sign of the work is set entirely by the angle $$\theta$$ between the force and the displacement:
+Work is defined using the **dot product**, meaning it is a scalar, so it has a sign but no direction. Since $$W = \vec{F}\cdot\Delta\vec{r} = F\,\Delta r\cos\theta$$, the sign of the work is set entirely by the angle $$\theta$$ between the force and the displacement:
 
 ```tikz
 \usepackage{tikz}
@@ -78,63 +78,74 @@ Work is a scalar, so it has a sign but no direction. Since $$W = \vec{F}\cdot\De
 - **Zero work** ($$\theta=90^\circ$$): a force perpendicular to the velocity does no work. The normal force on a block sliding along a floor, the tension on a ball in uniform circular motion, and the magnetic force on a charge all do zero work even though they are nonzero forces.
 
 :::tip
-Positive work will always speeds up the object, negative work always slows down the object, and zero work causes the speed to remain constant, even though the direction might change.
+Positive net work increases an object’s speed, and negative net work decreases it. Zero net work over an interval means the initial and final speeds agree. A force that stays perpendicular to the velocity, such as the net centripetal force in uniform circular motion, does no work and can still change the direction of motion.
 :::
 
 <div class="theorem-box">
 
-**Example.** A force directed along the $$x$$-axis varies with position as follows: it is constant at $$F=20\ \text{N}$$ from $$x=0$$ to $$x=3\ \text{m}$$, then ramps linearly down to $$0\ \text{N}$$ at $$x=5\ \text{m}$$. Find the work done from $$x=0$$ to $$x=5\ \text{m}$$.
+**Example.** A particle moves in the positive $$x$$ direction. Its force is $$F_x=10\ \mathrm N$$ from $$x=0$$ to $$2\ \mathrm m$$, then $$F_x=10\cos(\pi(x-2)/2)\ \mathrm N$$ from $$x=2$$ to $$5\ \mathrm m$$, with $$x$$ measured in meters. Find the net work.
 
 ```tikz
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.16}
 \begin{tikzpicture}
-\begin{axis}[axis lines=left,width=7.5cm,height=4.5cm,xmin=0,xmax=5.5,ymin=0,ymax=24,xlabel={$x\ (\text{m})$},ylabel={$F\ (\text{N})$},xtick={0,3,5},ytick={0,20}]
-\addplot[fill=blue!18, draw=none] coordinates {(0,0) (0,20) (3,20) (5,0)} -- cycle;
-\addplot[blue,very thick] coordinates {(0,20) (3,20) (5,0)};
-\draw[dashed] (axis cs:3,0) -- (axis cs:3,20);
+\begin{axis}[axis lines=middle,width=8cm,height=5cm,xmin=0,xmax=5.5,ymin=-13,ymax=13,xlabel={$x\ (\mathrm m)$},xtick={0,2,3,4,5},ytick={-10,10}]
+\addplot[fill=blue!18,draw=none] coordinates {(0,0) (0,10) (2,10) (2,0)} -- cycle;
+\path[fill=blue!18] (axis cs:2,0) -- plot[domain=2:3,samples=40] (axis cs:\x,{10*cos(90*(\x-2))}) -- cycle;
+\path[fill=red!25] (axis cs:3,0) -- plot[domain=3:5,samples=60] (axis cs:\x,{10*cos(90*(\x-2))}) -- cycle;
+\addplot[blue,very thick] coordinates {(0,10) (2,10)};
+\addplot[blue,very thick,domain=2:5,samples=80] {10*cos(90*(x-2))};
+\node[anchor=north west] at (axis cs:0,13) {$F_x\ (\mathrm N)$};
 \end{axis}
 \end{tikzpicture}
 ```
 
-The work is the area under the graph. Split it into a rectangle and a triangle:
+The rectangle contributes $$20\ \mathrm J$$. The curve is above the axis from $$2$$ to $$3$$ and below it from $$3$$ to $$5$$, so those areas have opposite signs. Integrate the curved part to combine them:
 
 $$
-W = \underbrace{(20\ \text{N})(3\ \text{m})}_{\text{rectangle}} + \underbrace{\tfrac{1}{2}(2\ \text{m})(20\ \text{N})}_{\text{triangle}}
-= 60\ \text{J} + 20\ \text{J} = 80\ \text{J}.
+\begin{aligned}
+W &= 20+\int_2^5 10\cos\left(\frac{\pi(x-2)}2\right)\,dx\\
+  &=20+\left[\frac{20}{\pi}\sin\left(\frac{\pi(x-2)}2\right)\right]_2^5\\
+  &=20-\frac{20}{\pi}\approx13.6\ \mathrm J.
+\end{aligned}
 $$
-
-If the force had pointed in the $$-x$$ direction over some interval, that area would count as negative. The graph method and the integral $$\int F_x\,dx$$ are the same calculation; the graph just makes the geometry visible.
 
 </div>
 
 <div class="theorem-box">
 
-**Example.** A position-dependent force $$F(x)=\alpha x^2-\beta x$$ acts along the $$x$$-axis, where $$\alpha=6.0\ \text{N/m}^2$$ and $$\beta=10\ \text{N/m}$$. Find the work it does on a particle moving from $$x_i=0.50\ \text{m}$$ to $$x_f=3.0\ \text{m}$$, and state whether the force adds or removes mechanical energy overall.
+**Example.** A force $$\vec F(x)=(6x^2-10x)(\cos30^\circ\,\hat{\imath}+\sin30^\circ\,\hat{\jmath})$$ acts on a particle constrained to move along the $$x$$-axis from $$x=0.50\ \mathrm m$$ to $$x=3.0\ \mathrm m$$. The force components are in newtons when $$x$$ is in meters. Find the work done by this force.
 
-Use $$W = \int_{x_i}^{x_f} F(x)\,dx$$:
-
-$$
-W=\int_{0.50}^{3.0}(\alpha x^2-\beta x)\,dx
-=\left[\frac{\alpha x^3}{3}-\frac{\beta x^2}{2}\right]_{0.50}^{3.0}.
-$$
-
-Substitute values:
+Because $$d\vec r=dx\,\hat{\imath}$$, the vertical component does no work. The scalar factor $$6x^2-10x$$ changes sign, so the horizontal component points backward before $$x=5/3$$ and forward afterward.
 
 $$
-W=\left[2x^3-5x^2\right]_{0.50}^{3.0}
-=(54-45)-\left(0.25-1.25\right)=10\ \text{J}.
+\begin{aligned}
+W&=\cos30^\circ\int_{0.50}^{3.0}(6x^2-10x)\,dx\\
+ &=\cos30^\circ[2x^3-5x^2]_{0.50}^{3.0}\\
+ &=10\cos30^\circ\approx8.7\ \mathrm J.
+\end{aligned}
 $$
-
-Even though the force is negative over part of the interval and positive later, the net work is positive, so it adds $$10\ \text{J}$$ of kinetic energy. Whenever the force is not constant, you cannot use $$W = Fd$$; you must integrate.
 
 </div>
+
+### Defining energy
+
+Energy is a quantity we use to track changes in a system. When you push a cart and it speeds up, the work you do transfers energy to the cart. Energy can also change form within a system. If the cart brakes, its kinetic energy decreases while the brakes and their surroundings warm up.
+
+An isolated system has constant total energy. For a system that exchanges energy with its surroundings, the change in total energy equals the net energy transferred in. The forms you count depend on the system you choose:
+
+- **Mechanical energy** is kinetic energy plus potential energy, $$E_{\text{mech}}=K+U$$. Kinetic energy depends on motion, while potential energy depends on configuration, such as a spring's compression.
+- **Thermal energy** is associated with microscopic motion and interactions. Friction often transfers organized mechanical energy into thermal energy.
+- **Chemical and nuclear energy** depend on the arrangement of atoms and nuclei, respectively.
+- **Electromagnetic energy** is carried by electric and magnetic fields, including light.
+
+Mechanical energy can decrease even when total energy is conserved. If you include both a sliding block and the floor in your system, friction converts some of their mechanical energy into thermal energy within that system.
 
 ---
 
 ## Kinetic Energy and the Work-Energy Theorem
 
-Kinetic energy is defined as the energy of motion. Translational kinetic energy of a particle is defined as
+Kinetic energy is defined as the energy of motion. The translational kinetic energy (we will refer to this as "kinetic energy" until later units when we introduce rotational kinetic energy) of a particle is defined as
 
 $$
 K = \frac{1}{2}mv^2.
@@ -169,27 +180,19 @@ $$
 
 <div class="theorem-box">
 
-**Example.** A block of mass $$m = 2.0\ \text{kg}$$ slides across a level floor with initial speed $$v_0 = 6.0\ \text{m/s}$$. The coefficient of kinetic friction is $$\mu_k = 0.30$$. How far does it slide before stopping? Use $$g = 9.8\ \text{m/s}^2$$.
+**Example.** A block slides onto a level surface at $$6.0\ \mathrm{m/s}$$. At position $$x$$ measured from where it enters, the coefficient of kinetic friction is $$\mu_k(x)=0.20+(0.10\ \mathrm{m^{-1}})x$$. How far does it travel before stopping? Use $$g=9.8\ \mathrm{m/s^2}$$.
 
-The only horizontal force is kinetic friction, $$f_k = \mu_k F_N = \mu_k mg$$, directed opposite the motion. Over a distance $$d$$ it does negative work
-
-$$
-W_{\text{net}} = -f_k d = -\mu_k mg\, d.
-$$
-
-By the work-energy theorem, $$W_{\text{net}} = \Delta K = 0 - \tfrac{1}{2}mv_0^2$$:
+The normal force stays equal to $$mg$$, but friction grows with $$x$$, so the acceleration is not constant. Use the work-energy theorem with $$x$$ and the stopping distance $$d$$ measured in meters:
 
 $$
--\mu_k mg\, d = -\tfrac{1}{2}mv_0^2.
+\begin{aligned}
+-\frac12 mv_0^2
+ &= \int_0^d -mg(0.20+0.10x)\,dx\\
+ &= -mg(0.20d+0.050d^2).
+\end{aligned}
 $$
 
-The mass cancels, so the stopping distance does not depend on $$m$$:
-
-$$
-d = \frac{v_0^2}{2\mu_k g} = \frac{(6.0)^2}{2(0.30)(9.8)} = \frac{36}{5.88} \approx 6.1\ \text{m}.
-$$
-
-Notice that the stopping distance scales with $$v_0^2$$: doubling the speed quadruples the distance.
+Cancel the mass and solve $$0.050d^2+0.20d=36/19.6$$. The positive root is $$d\approx4.4\ \mathrm m$$. The negative root is outside the part of the surface the block travels across.
 
 </div>
 
@@ -205,17 +208,17 @@ $$
 \oint \vec{F}\cdot d\vec{r} = 0
 $$
 
-around any closed path. The integral (known as a surface integral) represents the integral around a path, and thus represents the fact that in a closed loop the work done is $$0$$.
+around any closed path. This is a line integral. The symbol $$\oint$$ indicates that the path ends where it started.
 
 </div>
 
-For a conservative force, define potential energy $$U$$ by
+Sometimes energy is stored in a certain configuration (height, compression, configuration of charges, etc.) and later recovered as kinetic energy. This is known as potential energy, which is defined for conservative forces. Define potential energy $$U$$ by
 
 $$
 W_{\text{cons}} = -\Delta U.
 $$
 
-In one dimension,
+In one dimension, we find that
 
 $$
 F_x = -\frac{dU}{dx}.
@@ -251,9 +254,35 @@ $$
 \vec{F} = -\nabla U.
 $$
 
-The $$\nabla$$ symbol is just an extension of a derivative to all three dimensions. Potential energy is not an absolute property; it requires a reference level, which is usually set at some point at infinity or zero. Only changes in potential energy affect mechanics.
+The $$\nabla$$ symbol is just an extension of a derivative to all three dimensions. Potential energy is not an absolute propert, meaning it requires a reference level, which is usually set at some point at infinity or zero. Only changes in potential energy affect mechanics.
 
 ### Gravitational Potential Energy
+
+Near Earth, the gravitational force is a conservative force
+
+<div class="theorem-box">
+
+**Proof (gravity near Earth is path-independent).** Near Earth's surface $$\vec{F}_g = -mg\,\hat{y}$$, a constant vector. For *any* path from point $$A$$ to point $$B$$,
+
+$$
+W_g=\int_A^B \vec{F}_g\cdot d\vec{r}.
+$$
+
+Since $$\vec{F}_g=-mg\hat{y}$$ and $$d\vec{r}=dx\hat{x}+dy\hat{y}$$,
+
+$$
+W_g=\int_A^B (-mg\hat{y})\cdot(dx\hat{x}+dy\hat{y}).
+$$
+
+The $$x$$ part vanishes because $$\hat{y}\cdot\hat{x}=0$$, leaving
+
+$$
+W_g=-mg\int_{y_A}^{y_B}dy=-mg(y_B-y_A).
+$$
+
+The $$x$$-displacement drops out because $$\hat{y}\cdot\hat{x}=0$$, so only the change in height matters. A box carried straight up, or up a long ramp, or along a wiggling staircase to the same final height, all involve the same gravitational work. Around any closed loop ($$y_B = y_A$$), $$W_g = 0$$, which is the defining property of a conservative force.
+
+</div>
 
 Near Earth's surface, where $$g$$ is approximately constant, the gravitational potential energy of an object is
 
@@ -267,7 +296,7 @@ $$
 \Delta U_g = mg\Delta y.
 $$
 
-For universal gravitation, the usual zero point is defined at infinity, resulting in:
+For universal gravitation (e.g. two objects orbiting each other), the usual zero point is defined at infinity, resulting in:
 
 $$
 U_g(r) = -\frac{GMm}{r}.
@@ -321,32 +350,6 @@ $$
 
 </div>
 
-The fact that we could even *define* a potential energy depends on gravity being conservative: the work it does between two points does not depend on the route taken.
-
-<div class="theorem-box">
-
-**Proof (gravity near Earth is path-independent).** Near Earth's surface $$\vec{F}_g = -mg\,\hat{y}$$, a constant vector. For *any* path from point $$A$$ to point $$B$$,
-
-$$
-W_g=\int_A^B \vec{F}_g\cdot d\vec{r}.
-$$
-
-Since $$\vec{F}_g=-mg\hat{y}$$ and $$d\vec{r}=dx\hat{x}+dy\hat{y}$$,
-
-$$
-W_g=\int_A^B (-mg\hat{y})\cdot(dx\hat{x}+dy\hat{y}).
-$$
-
-The $$x$$ part vanishes because $$\hat{y}\cdot\hat{x}=0$$, leaving
-
-$$
-W_g=-mg\int_{y_A}^{y_B}dy=-mg(y_B-y_A).
-$$
-
-The $$x$$-displacement drops out because $$\hat{y}\cdot\hat{x}=0$$, so only the change in height matters. A box carried straight up, or up a long ramp, or along a wiggling staircase to the same final height, all involve the same gravitational work. Around any closed loop ($$y_B = y_A$$), $$W_g = 0$$, which is the defining property of a conservative force.
-
-</div>
-
 <div class="theorem-box">
 
 **Example.** With what speed $$v_{\text{esc}}$$ must a projectile leave a planet's surface (mass $$M$$, radius $$R$$, no air) so that it just barely reaches infinity (aka escapes the gravitational pull of the planet)? Use $$U_g(r) = -GMm/r$$.
@@ -368,6 +371,18 @@ The mass of the projectile cancels, so escape speed is the same for a pebble or 
 </div>
 
 ### Spring Potential Energy
+
+<div class="theorem-box">
+
+**Proof (The ideal spring force is conservative).** Hooke's law gives $$F_s=-kx$$. The work between two spring positions is
+
+$$
+W_s=\int_{x_i}^{x_f}(-kx)\,dx=-\frac{k}{2}(x_f^2-x_i^2).
+$$
+
+This depends only on $$x_i$$ and $$x_f$$. If the spring stretches and then returns to its starting position, the work on the return trip cancels the work on the outgoing trip. A closed trip therefore gives zero net spring work.
+
+</div>
 
 For an ideal, massless spring, the potential energy stored in the spring is
 
@@ -453,13 +468,13 @@ Stretching the second $$10\ \text{cm}$$ takes three times the work of the first,
 
 ## Conservation of Mechanical Energy
 
-Defined **mechanical energy** as
+We define **mechanical energy** as the sum of kinetic and potential energy (at least in the case of AP Physics C Mechanics):
 
 $$
 E_{\text{mech}} = K + U.
 $$
 
-If only conservative forces do work (e.g. no friction), mechanical energy is conserved:
+If only conservative forces do work (e.g. no friction), then we know that mechanical energy is conserved:
 
 $$
 K_i + U_i = K_f + U_f.
@@ -531,7 +546,7 @@ The same $$v = \sqrt{2gh}$$ result holds for a block sliding down any *frictionl
 
 </div>
 
-If nonconservative forces such as kinetic friction, air drag, or applied pushes do work, then
+However, if nonconservative forces such as kinetic friction, air drag, or applied pushes do work, then we have to consider that work into the equation:
 
 $$
 K_i + U_i + W_{\text{nc}} = K_f + U_f.
@@ -548,8 +563,6 @@ Friction usually decreases mechanical energy and converts it into thermal energy
 :::tip
 If you forgot the sign of a non-conservative force, just think about whether the force would add energy or remove energy from the system (e.g. friction releases heat, meaning it removes energy).
 :::
-
-### Mechanical energy versus total energy
 
 It is worth being careful about two different "totals." **Total mechanical energy** $$E_{\text{mech}} = K + U$$ counts only kinetic and potential energy, and it is *not* conserved when nonconservative forces act — friction, drag, and inelastic deformation all lessen it away. **Total energy**, however, *is* always conserved: the mechanical energy lost to friction does not vanish, it reappears as thermal energy (and a little sound). If we write
 
@@ -643,22 +656,16 @@ The clean strategy: spring energy in, friction and gravitational potential out, 
 
 ## Energy Diagrams and Equilibrium
 
-In one-dimensional systems, a graph of $$U(x)$$ contains lots of useful information about force and an object's current state. As a reminder, $$F_x = -\frac{dU}{dx}.$$ Equilibrium occurs where 
-
-$$
-\frac{dU}{dx}=0,
-$$
-
-and at that point, the object has zero acceleration (since force is zero). The equilibrium is **stable** if $$U(x)$$ has a local minimum ($$\frac{d^2 U}{dx^2} > 0$$), **unstable** if it has a local maximum ($$\frac{d^2 U}{dx^2} < 0$$), and **neutral** if small displacements do not change $$U$$ to second order ($$\frac{d^2 U}{dx^2} = 0$$). A **metastable** (neutral) equilibrium is a local minimum that is stable for small disturbances but can escape if the total energy is high enough to cross a nearby barrier.
+In one-dimensional systems, a graph of $$U(x)$$ contains lots of useful information about force and an object's current state. As a reminder, $$F_x = -\frac{dU}{dx}.$$ A particle at rest is in equilibrium where the net force is zero, so $$U'(x)=0$$. A local minimum is **stable** because nearby forces point back toward it. A local maximum is **unstable** because nearby forces point away. The second derivative test gives a minimum when $$U''>0$$ and a maximum when $$U''<0$$ at a stationary point. If $$U''=0$$, examine $$U$$ nearby. For example, a flat stretch gives **neutral** equilibrium, while $$U=x^4$$ still has a stable minimum at zero. A **metastable** equilibrium is a local minimum separated from a lower energy region by a barrier. To visualize the force near each equilibrium, imagine nudging a ball resting on the curve.
 
 ```tikz
 \usepackage{tikz}
 \begin{tikzpicture}[font=\small]
 \draw[thick] (-3.6,0) parabola bend (-2.6,-0.7) (-1.6,0);
-\fill[gray!60] (-2.6,-0.45) circle (0.13);
+\fill[gray!60] (-2.6,-0.57) circle (0.13);
 \node at (-2.6,-1.15) {stable};
 \draw[thick] (-0.9,-0.7) parabola bend (0.1,0.15) (1.1,-0.7);
-\fill[gray!60] (0.1,0.32) circle (0.13);
+\fill[gray!60] (0.1,0.28) circle (0.13);
 \node at (0.1,-1.15) {unstable};
 \draw[thick] (1.8,-0.25) -- (3.8,-0.25);
 \fill[gray!60] (2.8,-0.12) circle (0.13);
@@ -702,6 +709,36 @@ $$
 $$
 
 The particle is trapped in the well as long as $$E$$ is below the barrier height $$U(\pm 1) = 2 - 1 = 1\ \text{J}$$; its turning points are where $$U(x) = E$$. With $$E = 0.5\ \text{J} < 1\ \text{J}$$, it oscillates back and forth inside the well.
+
+</div>
+
+<div class="theorem-box">
+
+**Example.** A $$5.0\ \mathrm{kg}$$ lamp hangs from a junction held by two cables. The left cable is $$30^\circ$$ above horizontal and the right cable is $$60^\circ$$ above horizontal. Find the two cable tensions.
+
+```tikz
+\usepackage{tikz}
+\begin{tikzpicture}[>=stealth]
+\fill (0,0) circle (2pt);
+\draw[dashed,gray] (-2.4,0) -- (1.7,0);
+\draw[->,thick] (0,0) -- (150:2.1) node[above left] {$T_L$};
+\draw[->,thick] (0,0) -- (60:2.1) node[above right] {$T_R$};
+\draw[->,thick] (0,0) -- (0,-1.5) node[below] {$mg$};
+\draw (0.7,0) arc (0:60:0.7) node[pos=0.48,right] {$60^\circ$};
+\draw (-0.7,0) arc (180:150:0.7) node[pos=0.5,left] {$30^\circ$};
+\end{tikzpicture}
+```
+
+The horizontal components cancel, and the vertical components support the weight:
+
+$$
+\begin{aligned}
+-T_L\cos30^\circ+T_R\cos60^\circ&=0,\\
+T_L\sin30^\circ+T_R\sin60^\circ-mg&=0.
+\end{aligned}
+$$
+
+The first equation gives $$T_R=\sqrt3\,T_L$$. Substituting into the second gives $$2T_L=mg=49\ \mathrm N$$. Thus $$T_L=24.5\ \mathrm N$$ and $$T_R\approx42.4\ \mathrm N$$.
 
 </div>
 
@@ -759,11 +796,12 @@ Equivalently, the engine supplies gravitational potential energy at the rate $$P
 | Work, variable force | $$W = \int_{x_i}^{x_f} F_x\,dx$$ |
 | Kinetic energy | $$K = \tfrac{1}{2}mv^2$$ |
 | Work-energy theorem | $$W_{\text{net}} = \Delta K$$ |
+| Conservative work | $$W_{\text{cons}}=-\Delta U$$ and $$\oint\vec F_{\text{cons}}\cdot d\vec r=0$$ |
 | Conservative force / potential | $$F_x = -\dfrac{dU}{dx}$$ |
 | Gravity near Earth | $$U_g = mgy$$ |
 | Universal gravitation | $$U_g = -\dfrac{GMm}{r}$$ |
 | Spring potential energy | $$U_s = \tfrac{1}{2}kx^2$$ |
-| Mechanical energy conservation | $$K_i + U_i = K_f + U_f$$ |
+| Mechanical energy conservation | $$K_i + U_i = K_f + U_f$$ when $$W_{\text{nc}}=0$$ |
 | With nonconservative work | $$K_i + U_i + W_{\text{nc}} = K_f + U_f$$ |
 | Escape speed | $$v_{\text{esc}} = \sqrt{\dfrac{2GM}{R}}$$ |
 | Power | $$P = \dfrac{dW}{dt} = \vec{F}\cdot\vec{v}$$ |

@@ -522,7 +522,7 @@ $$
 \mathbf u=\frac{\mathbf v}{\lvert \mathbf v \rvert}.
 $$
 
-// talk a little bit about why we use unit vectors (to decompose vectors)
+Unit vectors separate direction from size. In $$a\mathbf i+b\mathbf j$$, each basis vector supplies one direction and its coefficient supplies the signed amount in that direction. This lets us decompose a vector into horizontal and vertical parts, calculate with each part independently, and combine them again. Normalizing another nonzero vector gives a unit direction along any chosen line, which is useful when the desired axes are tilted.
 
 <div class="theorem-box">
 
@@ -611,7 +611,26 @@ $$
 
 </div>
 
-// add a hard example problem
+<div class="theorem-box">
+
+**Example.** Let $$\mathbf u=\langle k,2\rangle$$ and $$\mathbf v=\langle3,-1\rangle$$. Find all real $$k$$ for which the angle between them is $$45^\circ$$.
+
+Use the dot product with both magnitude factors:
+
+$$
+\frac{3k-2}{\sqrt{k^2+4}\sqrt{10}}=\frac1{\sqrt2}.
+$$
+
+Because the cosine is positive, require $$3k-2>0$$ before squaring. Squaring gives
+
+$$
+(3k-2)^2=5(k^2+4)
+\quad\Longrightarrow\quad(k-4)(k+1)=0.
+$$
+
+Only $$k=4$$ satisfies the sign condition. At $$k=-1$$ the cosine is $$-1/\sqrt2$$, giving $$135^\circ$$ rather than $$45^\circ$$. Therefore the only answer is $$k=4$$.
+
+</div>
 
 ### Components and projections along a vector
 
@@ -659,33 +678,17 @@ These projection formulas require $$\mathbf B\ne\mathbf0$$. The scalar projectio
 
 <div class="theorem-box">
 
-**Example.** Find the angle between $$\mathbf A=\langle 3,4\rangle$$ and $$\mathbf B=\langle 5,0\rangle$$.
+**Example.** For $$\mathbf A=\langle3,4\rangle$$ and $$\mathbf B=\langle5,0\rangle$$, find the scalar projection, vector projection, and perpendicular remainder of $$\mathbf A$$ along $$\mathbf B$$. Then find the angle between them.
 
-First,
-
-$$
-\mathbf A\cdot \mathbf B=3(5)+4(0)=15.
-$$
-
-Also,
+Since $$\mathbf A\cdot\mathbf B=15$$ and $$\lvert\mathbf B\rvert=5$$,
 
 $$
-\lvert\mathbf A\rvert=5,\qquad \lvert\mathbf B\rvert=5.
+\operatorname{comp}_{\mathbf B}\mathbf A=\frac{15}{5}=3,
+\qquad
+\operatorname{proj}_{\mathbf B}\mathbf A=\frac{15}{25}\langle5,0\rangle=\langle3,0\rangle.
 $$
 
-So
-
-$$
-\cos\theta=\frac{15}{5\cdot5}=\frac35.
-$$
-
-Therefore,
-
-$$
-\theta=\cos^{-1}\left(\frac35\right)\approx 53.1^\circ.
-$$
-
-// have this problem use the formulas you defined above
+The perpendicular remainder is $$\langle0,4\rangle$$, whose dot product with $$\mathbf B$$ is zero. Finally, $$\lvert\mathbf A\rvert=5$$, so $$\cos\theta=15/(5\cdot5)=3/5$$ and $$\theta\approx53.1^\circ$$.
 
 </div>
 
@@ -758,7 +761,24 @@ However, this equation alone includes points the parameter never reaches. The po
 
 As $$t$$ increases, the curve moves from $$(3,-6)$$ through $$(0,0)$$ at $$t=-1$$, then to $$(-1,0)$$ at $$t=0$$, and back to $$(0,0)$$ at $$t=1$$. Squaring preserved the equation but lost both the branch restriction and the repeated visit to the origin.
 
-// make this harder and add a diagram for the problem
+To distinguish the two visits to the origin, compare nearby parameter values. Near $$t=-1$$, $$y/x=t\to-1$$; near $$t=1$$, $$y/x=t\to1$$. These give different limiting branch slopes at the crossing. The rectangular equation alone cannot tell us which branch is followed first.
+
+```tikz The allowed parametric branch and its direction
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\begin{tikzpicture}[>=Stealth,xscale=1.5,yscale=0.65]
+\draw[->,gray!70] (-1.6,0)--(3.7,0) node[right] {$x$};
+\draw[->,gray!70] (0,-6.8)--(0,1.6) node[above] {$y$};
+\draw[gray!50,dashed,domain=1:2,samples=80] plot ({\x*\x-1},{\x*\x*\x-\x});
+\draw[blue,thick,domain=-2:1,samples=201] plot ({\x*\x-1},{\x*\x*\x-\x});
+\draw[blue,thick,->,domain=-1.7:-1.5,samples=20] plot ({\x*\x-1},{\x*\x*\x-\x});
+\draw[blue,thick,->,domain=-0.7:-0.3,samples=20] plot ({\x*\x-1},{\x*\x*\x-\x});
+\draw[blue,thick,->,domain=0.3:0.65,samples=20] plot ({\x*\x-1},{\x*\x*\x-\x});
+\fill (3,-6) circle (1.5pt) node[right] {start: $t=-2$};
+\fill (-1,0) circle (1.5pt) node[above left] {$t=0$};
+\fill (0,0) circle (1.5pt) node[above right] {$t=-1,1$};
+\end{tikzpicture}
+```
 
 </div>
 
@@ -786,7 +806,20 @@ The full equation is an ellipse, but $$\cos t\ge0$$ on the allowed interval, so 
 
 The motion starts at $$(2,-3)$$, passes through $$(5,-1)$$, and ends at $$(7/2,\sqrt3-1)$$. It follows the ellipse counterclockwise, even though $$x$$ first increases and then decreases.
 
-// add the diagram
+```tikz The ellipse arc traced counterclockwise
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+\draw[->,gray!70] (-1.7,0)--(6,0) node[right] {$x$};
+\draw[->,gray!70] (0,-3.8)--(0,1.8) node[above] {$y$};
+\draw[gray!50,dashed] (2,-1) ellipse (3 and 2);
+\draw[blue,very thick,domain=-90:60,samples=121] plot ({2+3*cos(\x)},{-1+2*sin(\x)});
+\draw[blue,thick,->,domain=-35:-15,samples=20] plot ({2+3*cos(\x)},{-1+2*sin(\x)});
+\fill (2,-3) circle (1.5pt) node[below] {$(2,-3)$};
+\fill (5,-1) circle (1.5pt) node[right] {$(5,-1)$};
+\fill (3.5,0.73205) circle (1.5pt) node[above right] {$(7/2,\sqrt3-1)$};
+\end{tikzpicture}
+```
 
 </div>
 
@@ -800,10 +833,10 @@ The motion starts at $$(2,-3)$$, passes through $$(5,-1)$$, and ends at $$(7/2,\
 5. An alternative is to solve for the combined equation and then graph that equation on the **allowed domain** and then draw the direction arrows.
 :::
 
-::::problem
-**Parametric practice A.** For $$x=2t/(1+t^2)$$ and $$y=(1-t^2)/(1+t^2)$$, $$-1\le t\le2$$, eliminate the parameter. Identify the exact arc, endpoints, and direction, and sketch the graph.
+<div class="theorem-box">
 
-:::solution
+**Example.** For $$x=2t/(1+t^2)$$ and $$y=(1-t^2)/(1+t^2)$$, $$-1\le t\le2$$, eliminate the parameter. Identify the exact arc, endpoints, and direction, and sketch the graph.
+
 Combining squares gives $$x^2+y^2=1$$. Write $$\phi=2\tan^{-1}t$$; then $$x=\sin\phi$$ and $$y=\cos\phi$$. As $$t$$ increases, $$\phi$$ increases from $$-\pi/2$$ to $$2\tan^{-1}2$$. Because the coordinates are $$\sin\phi,\cos\phi$$ in that order, the curve moves clockwise from $$(-1,0)$$ through $$(0,1)$$ and $$(1,0)$$ to $$(4/5,-3/5)$$. The remainder of the unit circle is not traced.
 
 ```tikz
@@ -819,13 +852,13 @@ Combining squares gives $$x^2+y^2=1$$. Write $$\phi=2\tan^{-1}t$$; then $$x=\sin
 \fill (0.8,-0.6) circle (0.9pt) node[below right] {$(4/5,-3/5)$};
 \end{tikzpicture}
 ```
-:::
-::::
 
-::::problem
-**Parametric practice B.** Sketch $$x=2\cos t$$, $$y=\sin(2t)$$ for $$0\le t\le2\pi$$. Eliminate the parameter, find every visit to the origin, and explain why the rectangular equation alone cannot specify the direction.
+</div>
 
-:::solution
+<div class="theorem-box">
+
+**Example.** Sketch $$x=2\cos t$$, $$y=\sin(2t)$$ for $$0\le t\le2\pi$$. Eliminate the parameter, find every visit to the origin, and explain why the rectangular equation alone cannot specify the direction.
+
 Since $$y=2\sin t\cos t=x\sin t$$,
 
 $$
@@ -846,10 +879,8 @@ The origin occurs at $$t=\pi/2$$ and $$3\pi/2$$. The route is $$(2,0)\to(\sqrt2,
 \fill (2,0) circle (1.5pt) node[below right] {start};
 \end{tikzpicture}
 ```
-:::
-::::
 
-// have these as examples and not like practice problems
+</div>
 
 ---
 
@@ -857,7 +888,7 @@ The origin occurs at $$t=\pi/2$$ and $$3\pi/2$$. The route is $$(2,0)\to(\sqrt2,
 
 ### Introduction to polar coordinates
 
-In rectangular coordinates, we write points as $$(x,y).$$ However, often times we describe problems with curves or rotations, which can be hard with rectangular coordinaets. When dealing with rotation, we often think of circles, which we can utilize.  
+In rectangular coordinates, we write points as $$(x,y).$$ However, often times we describe problems with curves or rotations, which can be hard with rectangular coordinaets. When dealing with rotation, we often think of circles, which we can utilize.
 
 In polar coordinates, a point is written as $$(r,\theta),$$
 
@@ -866,30 +897,29 @@ where:
 - $$r$$ is the directed distance from the pole (the origin),
 - $$\theta$$ is the angle from the polar axis (the positive $$x$$-axis)
 
-// talk about polar coordinates, the polar plane, and circles
+The **polar plane** uses concentric circles and rays in place of a rectangular grid. A circle $$r=c>0$$ contains points at distance $$c$$ from the pole, and a ray $$\theta=\alpha$$ fixes a direction. Their intersection locates $$(c,\alpha)$$. Positive angles turn counterclockwise from the polar axis, and negative angles turn clockwise.
+
+For example, $$(3,\pi/6)$$ lies on the radius-three circle and the $$30^\circ$$ ray. The equation $$r=3$$ allows every angle and traces that entire circle. If signed radii are allowed, fixing $$\theta$$ while letting $$r$$ range over all real values describes a full line through the pole.
 
 A negative radius means that you are going in the *opposite* direction of the angle.
 
-```tikz
+```tikz A polar grid with positive and negative radius
 \usepackage{tikz}
-\usetikzlibrary{angles,arrows.meta,quotes}
-\begin{tikzpicture}[>=Stealth, scale=0.95]
-\draw[->, gray!70] (-3.8,0) -- (4.4,0) node[right] {polar axis};
-\draw[->, gray!70] (0,-2.2) -- (0,3.2) node[above] {$y$};
-\coordinate (O) at (0,0);
-\coordinate (X) at (1,0);
-\coordinate (P) at (3,2);
-\coordinate (Q) at (-3,-2);
-\draw[very thick, blue, ->] (O) -- (P) node[midway, above left] {$r$};
-\draw[dashed, red!75!black, ->] (O) -- (Q) node[midway, below right] {$-r$};
-\draw pic[draw, "$\theta$", angle radius=0.65cm] {angle=X--O--P};
-\fill (O) circle (2pt) node[below right] {pole};
-\fill[blue] (P) circle (2pt) node[above right] {$(r,\theta)$};
-\fill[red!75!black] (Q) circle (2pt) node[below left] {$(-r,\theta)$};
+\usetikzlibrary{arrows.meta}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+\foreach \r in {1,2,3} {\draw[gray!25] (0,0) circle (\r); \node[below right,font=\small] at (\r,0) {$\r$};}
+\foreach \a in {0,30,...,330} {\draw[gray!25] (0,0)--(\a:3.3);}
+\draw[->,gray!70] (-3.7,0)--(4.5,0) node[right] {polar axis};
+\draw[->,gray!70] (0,-3.6)--(0,3.8);
+\draw[blue,very thick,->] (0,0)--(30:3) node[midway,above left] {$r$};
+\draw[red!75!black,dashed,->] (0,0)--(210:3) node[midway,below right] {$-r$};
+\draw[->] (0.75,0) arc (0:30:0.75);
+\node at (15:1.2) {$\theta$};
+\fill (0,0) circle (1.8pt) node[below left] {pole};
+\fill[blue] (30:3) circle (2pt) node[above right] {$(r,\theta)$};
+\fill[red!75!black] (210:3) circle (2pt) node[below left] {$(-r,\theta)$};
 \end{tikzpicture}
 ```
-
-// draw the polar plane and make sure theta is outside the angle not inside the angle
 
 ### Converting between polar and rectangular form
 
@@ -1094,7 +1124,6 @@ Its center is $$\sqrt5$$ units from the pole at angle $$-\alpha$$, matching $$(2
 
 </div>
 
-
 ### Rotating points and curves
 
 One of the main reasons to use polar coordinates is the ease of rotation. To rotate a point counterclockwise through angle $$\alpha$$ about the pole, keep its radius and add the angle:
@@ -1118,7 +1147,32 @@ For example, rotating $$(2,-1)$$ counterclockwise by $$\pi/2$$ gives $$(1,2)$$. 
 Rotating a point adds $$\alpha$$ to its angle, while rotating a curve's equation replaces $$\theta$$ with $$\theta-\alpha$$. These are two descriptions of the same motion.
 :::
 
-// add a hard problem (e.g. have a rectangular formula and rotating it or smth)
+<div class="theorem-box">
+
+**Example.** Rotate the ellipse $$x^2/9+y^2=1$$ counterclockwise by $$\pi/4$$ about the origin. Find both a polar equation and a rectangular equation for the rotated curve, and identify its major-axis endpoints.
+
+Substitute $$x=r\cos\theta$$ and $$y=r\sin\theta$$ in the original ellipse. Rotating the curve replaces $$\theta$$ by $$\theta-\pi/4$$, giving
+
+$$
+r^2\left[\frac{\cos^2(\theta-\pi/4)}9+\sin^2(\theta-\pi/4)\right]=1.
+$$
+
+To convert back, use the old coordinates in terms of the new ones:
+
+$$
+x_{\rm old}=\frac{x+y}{\sqrt2},\qquad y_{\rm old}=\frac{y-x}{\sqrt2}.
+$$
+
+Therefore
+
+$$
+\frac{(x+y)^2}{18}+\frac{(y-x)^2}{2}=1
+\quad\Longrightarrow\quad5x^2-8xy+5y^2=9.
+$$
+
+The original major-axis endpoints $$(\pm3,0)$$ rotate to $$\pm(3/\sqrt2,3/\sqrt2)$$. They lie along $$y=x$$, which checks the rotation's direction.
+
+</div>
 
 ### Distance in polar coordinates
 
@@ -1268,8 +1322,6 @@ You can also begin with the tangent $$x=6$$ at $$(6,0)$$. Its polar equation is 
 
 ## Curves in Polar Coordinates
 
-// for the examples the helper tables should be horizontal and not vertical, and you should only have theta vs r and not 3theta vs r or smth like that
-
 When writing curves in polar form, we don't write it as $$y=f(x)$$. Instead, we use $$r=f(\theta)$$ (Sometimes functions are defined implicitly so $$r$$ and $$\theta$$ are correlated on the same side).
 
 :::strategy
@@ -1321,7 +1373,7 @@ A graph of the function is shown below:
   width=9cm, height=9cm,
   xlabel=$x$, ylabel=$y$,
 ]
-\addplot[blue, very thick, samples=260, domain=0:720]
+\addplot[blue, very thick, samples=260, domain=0:360]
   ({(x/180)*cos(x)}, {(x/180)*sin(x)});
 \end{axis}
 \end{tikzpicture}
@@ -1375,17 +1427,11 @@ Since the equation uses cosine, the graph has symmetry across the polar axis.
 
 The helper graph is the ordinary cosine graph $$r=2+4\cos\theta$$. Include the zeros as well as its maximum and minimum:
 
-| $$\theta$$ | $$r$$ | Polar-graph feature |
-|---|---|---|
-| $$0$$ | $$6$$ | Outer tip $$(6,0)$$ |
-| $$\pi/2$$ | $$2$$ | Point $$(0,2)$$ |
-| $$2\pi/3$$ | $$0$$ | First passage through the pole |
-| $$\pi$$ | $$-2$$ | Inner-loop tip $$(2,0)$$ |
-| $$4\pi/3$$ | $$0$$ | Second passage through the pole |
-| $$3\pi/2$$ | $$2$$ | Point $$(0,-2)$$ |
-| $$2\pi$$ | $$6$$ | Return to the outer tip |
+| $$\theta$$ | $$0$$ | $$\pi/2$$ | $$2\pi/3$$ | $$\pi$$ | $$4\pi/3$$ | $$3\pi/2$$ | $$2\pi$$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $$r$$ | $$6$$ | $$2$$ | $$0$$ | $$-2$$ | $$0$$ | $$2$$ | $$6$$ |
 
-The interval $$2\pi/3<\theta<4\pi/3$$ has negative radius and traces the inner loop on the right of the pole.
+The outer tip is $$(6,0)$$, the vertical-axis points are $$(0,\pm2)$$, and the inner-loop tip is $$(2,0)$$ at $$\theta=\pi$$. The two zero radii mark passages through the pole. The interval $$2\pi/3<\theta<4\pi/3$$ has negative radius and traces the inner loop on the right of the pole.
 
 A graph of the function is shown below:
 
@@ -1462,17 +1508,11 @@ For this curve, the value of $$n$$ is $$3$$, which is odd. Therefore, the rose c
 
 The helper graph $$r=4\sin(3\theta)$$ has period $$2\pi/3$$. These points track one complete positive petal and the beginning of a negative-radius petal:
 
-| $$\theta$$ | $$3\theta$$ | $$r$$ | What happens |
-|---|---|---|---|
-| $$0$$ | $$0$$ | $$0$$ | Start at the pole |
-| $$\pi/12$$ | $$\pi/4$$ | $$2\sqrt2$$ | Move outward |
-| $$\pi/6$$ | $$\pi/2$$ | $$4$$ | First petal tip |
-| $$\pi/4$$ | $$3\pi/4$$ | $$2\sqrt2$$ | Move inward |
-| $$\pi/3$$ | $$\pi$$ | $$0$$ | Complete the first petal |
-| $$\pi/2$$ | $$3\pi/2$$ | $$-4$$ | Tip on the ray $$\theta=3\pi/2$$ |
-| $$2\pi/3$$ | $$2\pi$$ | $$0$$ | Return to the pole |
+| $$\theta$$ | $$0$$ | $$\pi/12$$ | $$\pi/6$$ | $$\pi/4$$ | $$\pi/3$$ | $$\pi/2$$ | $$2\pi/3$$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $$r$$ | $$0$$ | $$2\sqrt2$$ | $$4$$ | $$2\sqrt2$$ | $$0$$ | $$-4$$ | $$0$$ |
 
-The remaining positive petal has its tip at $$\theta=5\pi/6$$. The interval $$0\le\theta\le\pi$$ traces all three petals once; continuing to $$2\pi$$ retraces them.
+The first petal runs from $$\theta=0$$ to $$\pi/3$$, with its tip at $$\pi/6$$. At $$\theta=\pi/2$$, the negative radius places the tip on the ray $$3\pi/2$$. The remaining positive petal has its tip at $$\theta=5\pi/6$$. The interval $$0\le\theta\le\pi$$ traces all three petals once; continuing to $$2\pi$$ retraces them.
 
 To draw the rose, start at $$\theta=0$$ (point $$0,0$$) and start plotting points along a polar graph. Once you draw one petal, repeat for the other two petals and make sure they are evenly spread out.
 
@@ -1522,19 +1562,15 @@ What if we use $$-a^2$$ instead of $$a^2$$? This will rotate the graph $$\frac{\
 
 For this graph, the maximum value of $$r^2$$ is $$9$$, so the maximum value of $$r$$ is $$3$$.
 
-Use $$r=\sqrt{9\sin(2\theta)}$$ when the right side is nonnegative. The helper graph is $$r^2=9\sin(2\theta)$$, so remember to take a square root before plotting the radius:
+Use $$r=\sqrt{9\sin(2\theta)}$$ when the right side is nonnegative. The helper table lists the nonnegative radius itself; when $$\sin(2\theta)<0$$, there is no real radius:
 
-| $$\theta$$ | $$r^2$$ | Nonnegative $$r$$ |
-|---|---|---|
-| $$0$$ | $$0$$ | $$0$$ |
-| $$\pi/12$$ | $$9/2$$ | $$3/\sqrt2$$ |
-| $$\pi/4$$ | $$9$$ | $$3$$ |
-| $$5\pi/12$$ | $$9/2$$ | $$3/\sqrt2$$ |
-| $$\pi/2$$ | $$0$$ | $$0$$ |
-| $$3\pi/4$$ | $$-9$$ | No real point |
-| $$\pi$$ | $$0$$ | $$0$$ |
-| $$5\pi/4$$ | $$9$$ | $$3$$ |
-| $$3\pi/2$$ | $$0$$ | $$0$$ |
+| $$\theta$$ | $$0$$ | $$\pi/12$$ | $$\pi/4$$ | $$5\pi/12$$ | $$\pi/2$$ |
+| --- | --- | --- | --- | --- | --- |
+| $$r\ge0$$ | $$0$$ | $$3/\sqrt2$$ | $$3$$ | $$3/\sqrt2$$ | $$0$$ |
+
+| $$\theta$$ | $$3\pi/4$$ | $$\pi$$ | $$5\pi/4$$ | $$3\pi/2$$ |
+| --- | --- | --- | --- | --- |
+| $$r\ge0$$ | No real radius | $$0$$ | $$3$$ | $$0$$ |
 
 Nonnegative radii on $$[0,\pi/2]$$ trace the first loop, and those on $$[\pi,3\pi/2]$$ trace the opposite loop. Choosing the negative square root places each point on the opposite loop and adds no new points to the full graph.
 
@@ -1802,7 +1838,6 @@ z_1z_2=r_1r_2\left(\cos(\alpha+\beta)+i\sin(\alpha+\beta)\right).
 $$
 
 For example, multiplying $$z_1=2\operatorname{cis}(\pi/6)$$ by $$z_2=\frac32\operatorname{cis}(\pi/3)$$ stretches its vector by $$3/2$$ and rotates it by $$\pi/3$$. The product is $$3\operatorname{cis}(\pi/2)=3i$$. These are position vectors in the complex plane; the multiplication is complex multiplication, not a dot product.
-
 
 </div>
 
@@ -2333,6 +2368,7 @@ Therefore, there are **two possible triangles**.
 2. A plane is flying above the ocean. The angle of depression to a submarine's periscope at the ocean surface is $$24^\circ$$, and the angle of depression to a ship is $$17^\circ$$. The distance from the plane to the ship is $$5120$$ feet. The periscope and ship are in the same vertical plane and on the same side of the point directly below the airplane. Find their horizontal separation.
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -2386,6 +2422,7 @@ $$
 3. Two towns $$A$$ and $$B$$ are $$1.4$$ miles apart, with $$B$$ due east of $$A$$. A signal is detected on a bearing of $$S22^\circ E$$ from $$A$$ and $$S43^\circ W$$ from $$B$$. Draw a labeled diagram and find the distance from each town to the signal.
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -2529,6 +2566,7 @@ $$
 6. A plane is heading $$40^\circ$$ east of north at $$120$$ mph. A wind blows directly from the east at $$10$$ mph. Find the ground-speed vector, the ground speed, and the drift angle from the plane's intended heading.
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -2739,6 +2777,7 @@ $$
 10. The curve $$x=4\cos t$$, $$y=-2\sin t$$ is traced for $$0\le t\le 2\pi$$. Eliminate the parameter, state where the curve starts, and determine the direction (clockwise or counterclockwise) the curve is traced in.
 
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -2902,6 +2941,7 @@ is a lemniscate. Since $$\sin(2\theta)\ge0$$ in Quadrants I and III, its two loo
 \end{axis}
 \end{tikzpicture}
 ```
+
 :::
 ::::
 
@@ -2982,6 +3022,7 @@ intersection points.
   plane with the weather balloon, what is the distance between Martina and
   Carl, to the nearest tenth of a meter?
 :::solution
+
 ```tikz
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}

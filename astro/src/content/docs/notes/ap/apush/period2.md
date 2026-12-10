@@ -5,31 +5,15 @@ sidebar:
   order: 2
 ---
 
-## Timeline and turning points
-
-| Date | Development | Why it matters |
-| --- | --- | --- |
-| 1607 | Jamestown is founded | England establishes a permanent Chesapeake colony |
-| 1619 | Virginia's representative assembly meets; Africans arrive in Virginia | Colonial self-government and coerced labor develop together |
-| 1620 / 1630 | Plymouth / Massachusetts Bay are established | Religious migration shapes New England |
-| 1675–1676 | Metacom's War | War devastates Native and colonial communities in New England |
-| 1676 | Bacon's Rebellion | Frontier conflict exposes tensions within Virginia |
-| 1680 | Pueblo Revolt | Pueblo peoples temporarily expel Spanish colonizers from New Mexico |
-| 1730s–1740s | First Great Awakening | Religious revivals challenge established church authority |
-| 1754 | Fighting begins in the Ohio Valley | Imperial competition develops into the French and Indian War |
-
----
-
 ## European colonies and Native relationships
+
+The settlements that survived the early seventeenth century depended on relationships with the people already living around them. A trading post on a river could receive supplies and collect furs only if Native hunters and traders chose to travel there. Its European backers had reason to cultivate interpreters, negotiate with local leaders, and honor obligations that mattered to their trading partners. A settlement designed to support growing numbers of farm families placed a different demand on the surrounding country. As its fields and fences spread, an agreement that had made room for a few newcomers could become a dispute over who controlled hunting grounds, planting sites, and access to rivers.
+
+Even within one empire, officials could face different choices on different frontiers. French trading posts around the Great Lakes depended heavily on commercial alliances, while Spanish mission settlements in New Mexico brought conversion and labor demands into daily contact with Pueblo life. In 1680 Pueblo communities coordinated an uprising that drove Spanish authorities out of Santa Fe. When Spain reestablished control beginning in 1692, it returned to communities that had demonstrated both the capacity to organize across settlements and the costs of trying to suppress their religious practices.
 
 European empires pursued different colonial strategies, depending on their resources, goals, and the Native societies they encountered.
 
-| Empire | Main activities | Common patterns of interaction |
-| --- | --- | --- |
-| Spain | Missions, mining, ranching, and settlements | Conversion and coerced labor; Native resistance and cultural adaptation |
-| France | Fur trade and settlements along waterways | Commercial and military alliances with Native nations; missionary activity |
-| Netherlands | Atlantic commerce and the fur trade | Trading relationships alongside conflict over land |
-| England | Agricultural settlement and Atlantic trade | Growing settler populations placed sustained pressure on Native land |
+Spanish settlers established mines, ranches, missions, and towns, using Native labor and seeking religious conversion. French traders built settlements along rivers and lakes that connected them with inland fur suppliers. Commercial relationships could become military alliances, and missionaries traveled through some of the same networks. Dutch merchants entered the fur trade through the Hudson River and tied New Netherland to Atlantic commerce. The growth of their farms brought them into conflict over land with some of the same peoples on whom trade depended. England's mainland colonies also participated in trade, but the arrival of more agricultural settlers made possession of land an increasingly persistent source of conflict.
 
 These are broad patterns, not absolute rules. French and Dutch colonization also involved violence, and English colonists also depended on diplomacy and trade. Native nations used European rivalries to pursue their own interests.
 
@@ -62,6 +46,10 @@ An alliance with a European empire was usually a means to pursue Native goals, i
 ---
 
 ## The Chesapeake and the southern colonies
+
+Jamestown came close to collapsing before it found a crop buyers in England would purchase in large quantities. The colonists relied on an unreliable supply line across the Atlantic and had to secure food in a region where the Powhatan already controlled access to land and provisions. Tobacco gave investors a reason to keep the colony going, but the growth of the trade deepened its appetite for acreage and labor. A planter could expand production by bringing in more workers and acquiring additional land. The headright system reinforced that incentive by rewarding the people who financed arrivals, allowing large employers to increase both the size of their workforces and the land under their control.
+
+Those arrangements shaped relations within Virginia as well as relations with its Native neighbors. When servants finished their terms, they might seek land farther from established plantations. **Bacon's Rebellion** in 1676 drew on resentment of Governor William Berkeley, but its supporters also demanded violence against Native communities, including communities that had tried to remain at peace. The rebels turned their weapons against the colonial government and burned Jamestown. The uprising helps explain why planters worried about political instability, though the laws that made racial slavery hereditary and the commercial forces that made it profitable had begun to take shape before Bacon mobilized his followers.
 
 ### Tobacco, land, and labor
 
@@ -115,6 +103,10 @@ The mainland colonies did not develop separately from Caribbean plantation socie
 
 Caribbean sugar islands created demand for mainland food, lumber, livestock, and ships. A New England merchant or middle-colony farmer could profit from plantation slavery without personally growing sugar. This connection explains why slavery's economic reach extended far beyond the areas where enslaved people formed the largest share of the population.
 
+Barbados developed a sugar economy that required costly mills and access to credit. Large planters were able to acquire both land and labor, and smaller holdings became harder to sustain as the most profitable districts filled. Some migrants carried knowledge of plantation management and connections to Caribbean investors into Carolina. Those connections influenced the colony's early politics and helped link Charles Town to a commercial world in which sugar, enslaved people, food, and timber circulated between ports.
+
+Rice cultivation on the mainland depended on a different landscape. Planters sought lowlands where they could control water, and they drew on knowledge held by enslaved workers from African rice-growing regions. The coastal plantation economy created large concentrations of enslaved people and opportunities to maintain and develop cultural practices across households. That concentration also made planters fear collective resistance and seek harsher forms of surveillance. Carolina thus borrowed from a Caribbean model while developing labor arrangements and communities shaped by its own crop and geography.
+
 ---
 
 ## New England and the middle colonies
@@ -125,9 +117,7 @@ Caribbean sugar islands created demand for mainland food, lumber, livestock, and
 
 New England's economy combined small farms, fishing, shipbuilding, and commerce. Town meetings provided local participation for eligible men, while religious and political leaders enforced social conformity.
 
-- **Roger Williams** criticized religious coercion and challenged colonial claims to Native land. He established Rhode Island after banishment from Massachusetts.
-- **Anne Hutchinson** challenged religious authorities and was also banished.
-- The **Half-Way Covenant** relaxed some church membership requirements as ministers worried about declining participation.
+Religious dissent also raised questions about the reach of colonial government. **Roger Williams** criticized religious coercion and questioned colonists' right to occupy land on the strength of royal grants. After Massachusetts banished him, he established Providence, which became part of Rhode Island. **Anne Hutchinson** gathered people to discuss sermons and challenged the authority of Massachusetts ministers. The colony banished her, demonstrating the political consequences of religious disagreement. Later, as ministers worried that fewer descendants of early settlers would qualify for full church membership, the **Half-Way Covenant** offered a way to extend some privileges, such as baptism for their children, without abandoning the requirements for full membership.
 
 :::warning
 Seeking religious freedom for one's own community did not necessarily mean supporting religious freedom for everyone. Puritan Massachusetts punished dissent, while Rhode Island allowed broader religious liberty.
@@ -153,12 +143,13 @@ New York, Pennsylvania, New Jersey, and Delaware had comparatively diverse popul
 
 **William Penn's Pennsylvania**, shaped by Quaker beliefs, offered broad religious toleration for its time. Early relations with Native peoples were often more cooperative than in neighboring colonies, although later population growth and land disputes produced conflict.
 
-| Region | Economic base | Settlement and society |
-| --- | --- | --- |
-| New England | Small farms, fishing, shipping, and commerce | Towns, family migration, strong Congregational influence |
-| Middle colonies | Grain, commerce, and crafts | Religious and ethnic diversity; important port cities |
-| Chesapeake | Tobacco | Dispersed plantations, land inequality, growing slavery |
-| Lower South | Rice and indigo | Plantation agriculture with a large enslaved population |
+The regional economies took shape around different combinations of crops, labor, and trade. New England's smaller farms were connected to fishing, shipbuilding, and commerce. Family migration and settlement in towns helped Congregational institutions retain influence over public life. The middle colonies combined grain exports, crafts, and trade through ports whose inhabitants came from varied religious and ethnic backgrounds. In the Chesapeake, tobacco and the demand for land encouraged dispersed plantations and a concentration of property. Rice and indigo in the Lower South supported a plantation system in which enslaved people formed a large share of the population. Atlantic markets tied these regions together, bringing goods and income from slave economies into ports and households far from the plantations themselves.
+
+### Founding colonies through trade and investment
+
+**Samuel de Champlain** established Quebec in 1608 as a durable base for French settlement and commerce. Dutch exploration under **Henry Hudson** helped establish claims around the Hudson River, and **New Amsterdam** became a commercial center before English conquest turned it into New York. These settlements sought access to waterways and trade networks rather than merely occupying arbitrary points on a map.
+
+The English **enclosure movement**, which concentrated control of formerly shared land, contributed to rural displacement and the search for new livelihoods. Together with commercial investment and religious conflict, it helps explain why people were willing to migrate. Family migration was especially important in New England; it should not be assumed to describe the early Chesapeake's much more heavily male servant migration.
 
 ### Toleration had different meanings
 
@@ -200,9 +191,13 @@ Stono's participants moved toward Spanish Florida, where Spanish policy offered 
 Recognizing resistance does not mean enslaved people had free choices. It means they pursued goals and shaped events within a system that used law and violence to limit their options.
 :::
 
+Imperial borders created another opening for people who escaped. Spanish authorities in Florida offered freedom under specified terms to people fleeing English slavery, and in 1738 they established **Fort Mose** near St. Augustine. The residents gained a place to live outside English control while serving Spain's interest in defending the settlement. That relationship gave freedom seekers a reason to consider Spanish territory even when it took them far from family and familiar places. During the **Stono Rebellion** the following year, the movement of rebels southward made Spanish Florida especially threatening to Carolina slaveholders. South Carolina subsequently tightened restrictions on enslaved people's movement and assembly.
+
 ---
 
 ## Britain and colonial government
+
+The distance between London and a colonial capital gave local officials room to make decisions, but an ocean crossing did not dissolve imperial power. Parliament could direct trade into approved shipping channels and reserve important goods for markets within the empire. Colonial assemblies, meanwhile, decided how to raise and spend much local revenue. A governor with instructions from the Crown still had to work with an assembly that could control the money required to carry them out. The habits of bargaining that developed around these powers made later efforts at tighter supervision feel to colonists like a change in how government worked.
 
 **Mercantilism** treated colonies as resources for increasing the wealth and power of the empire. The **Navigation Acts** regulated shipping and trade to benefit England. Colonial merchants sometimes complied and sometimes smuggled goods to avoid restrictions.
 
@@ -232,6 +227,12 @@ The relationship therefore combined benefits and restrictions. A merchant could 
 An empire can become more culturally connected while remaining politically decentralized. British fashions and consumer goods spread even as colonial assemblies gained experience governing local affairs.
 :::
 
+### Consumption and the limits of imperial loyalty
+
+A **consumer revolution** made imported tea, ceramics, textiles, and household goods increasingly important markers of comfort and status. Purchases tied colonists to British merchants and styles, while debt and access to credit linked colonial households to Atlantic finance. Later boycotts carried force partly because they asked people to surrender goods already woven into ordinary life.
+
+Colonial resistance to imperial demands also predated the Revolution. The **Knowles impressment riot in Boston in 1747**, during King George's War, challenged the seizure of men for naval service. Such episodes did not establish a widespread desire for independence, but they exposed tension between imperial military priorities and local expectations of liberty.
+
 ---
 
 ## Cultural change and conflict
@@ -247,6 +248,10 @@ The Enlightenment and Great Awakening differed in method: one emphasized reason,
 :::
 
 British goods, newspapers, and social customs spread through the colonies in a process often called **Anglicization**. Colonists could develop local institutions while still identifying strongly as British.
+
+In the **Enlightenment**, writers and readers asked whether inherited institutions could justify themselves through reason, observation, and experience. John Locke's arguments about natural rights and consent later gave colonists a vocabulary for asking where government derived its authority. In colonial cities, newspapers, booksellers, and voluntary associations allowed readers to debate ideas that had once circulated more narrowly among ministers and officials. Access still depended on literacy, time, and money, and elite participation remained disproportionately important.
+
+The **First Great Awakening** offered a different basis for questioning established authority. Itinerant preachers crossed parish and colonial boundaries, drawing people to hear sermons outside their regular churches. An individual who took conversion to be an experience of spiritual rebirth might question whether a respected local minister possessed genuine religious authority. Supporters and critics organized congregations, split churches, and defended different standards for choosing ministers. Both movements broadened debate across colonial boundaries, though religious revivals and Enlightenment arguments pursued distinct purposes.
 
 ### Revival, print, and a wider public
 
@@ -289,8 +294,17 @@ The **Albany Plan of Union** in 1754 proposed colonial cooperation under a commo
 British colonies developed distinct regional economies but remained connected through trade and imperial rule. Representative government expanded for some colonists while racial slavery became more entrenched. Native nations continued to shape diplomacy and warfare as European settlement spread inland.
 :::
 
-## Sources and further reading
+---
 
-- [College Board: AP U.S. History course framework, Unit 2](https://apcentral.collegeboard.org/media/pdf/ap-us-history-course-and-exam-description.pdf)
-- [The American Yawp: Colliding Cultures](https://www.americanyawp.com/text/02-colliding-cultures/)
-- [The American Yawp: British North America](https://www.americanyawp.com/text/03-british-north-america/)
+## Timeline and turning points
+
+| Date | Development | Why it matters |
+| --- | --- | --- |
+| 1607 | Jamestown is founded | England establishes a permanent Chesapeake colony |
+| 1619 | Virginia's representative assembly meets; Africans arrive in Virginia | Colonial self-government and coerced labor develop together |
+| 1620 / 1630 | Plymouth / Massachusetts Bay are established | Religious migration shapes New England |
+| 1675–1676 | Metacom's War | War devastates Native and colonial communities in New England |
+| 1676 | Bacon's Rebellion | Frontier conflict exposes tensions within Virginia |
+| 1680 | Pueblo Revolt | Pueblo peoples temporarily expel Spanish colonizers from New Mexico |
+| 1730s–1740s | First Great Awakening | Religious revivals challenge established church authority |
+| 1754 | Fighting begins in the Ohio Valley | Imperial competition develops into the French and Indian War |

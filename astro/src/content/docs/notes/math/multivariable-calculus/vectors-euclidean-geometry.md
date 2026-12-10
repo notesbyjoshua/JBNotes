@@ -117,7 +117,39 @@ $$
 
 Two nonzero vectors are parallel exactly when one is a scalar multiple of the other. A negative multiple reverses direction. The zero vector has magnitude zero and no direction.
 
-// add lots more introduction to vectors
+### Points, components, and vector arithmetic
+
+A point tells us **where** something is, while a vector tells us a displacement from one point to another. For example, $$P=(1,-2,3)$$ and $$Q=(4,2,1)$$ are locations, and $$\overrightarrow{PQ}=\langle3,4,-2\rangle$$ means move three units in the positive $$x$$ direction, four in the positive $$y$$ direction, and two in the negative $$z$$ direction. The same vector also describes the displacement from the origin to $$(3,4,-2)$$. Equal vectors have equal corresponding components even when their arrows begin at different points.
+
+Reversing a displacement negates every component: $$\overrightarrow{QP}=-\overrightarrow{PQ}$$. Vector subtraction therefore measures the displacement between two tips when the vectors share a tail. In particular, $$\mathbf u-\mathbf v$$ points from the tip of $$\mathbf v$$ to the tip of $$\mathbf u$$. Addition follows the head-to-tail rule, or equivalently the diagonal of the parallelogram formed by the two arrows.
+
+Multiplying by a positive scalar changes the length while preserving direction. A negative scalar also reverses direction, and multiplying by zero gives $$\mathbf0$$. These facts are summarized by
+
+$$
+\lVert c\mathbf v\rVert=\lvert c\rvert\lVert\mathbf v\rVert.
+$$
+
+Components are signed amounts along coordinate directions; they are not all lengths and need not be positive. A vector's magnitude is always nonnegative. The basis vectors separate the three coordinate contributions, so the coefficient of $$\mathbf i$$ records only the $$x$$ component, regardless of what happens along the other axes.
+
+<div class="theorem-box">
+
+**Example.** Starting at $$P=(1,-2,3)$$, move by $$\mathbf u=\langle3,4,-2\rangle$$ and then by $$\mathbf v=\langle-1,2,5\rangle$$. Find the endpoint, the net displacement, and the total length traveled along these two straight segments.
+
+The net displacement is
+
+$$
+\mathbf u+\mathbf v=\langle2,6,3\rangle,
+$$
+
+so the endpoint is $$P+(\mathbf u+\mathbf v)=(3,4,6)$$. Its distance from $$P$$ is $$\sqrt{2^2+6^2+3^2}=7$$. The actual path length is
+
+$$
+\lVert\mathbf u\rVert+\lVert\mathbf v\rVert=\sqrt{29}+\sqrt{30}>7.
+$$
+
+The displacement records only the endpoints, while the path length includes both segments.
+
+</div>
 
 ### Direction and magnitude as separate steps
 
@@ -634,6 +666,7 @@ The radial upper bound depends on angle because this sphere is not centered at t
 :::equations
 | Idea | Equation or condition |
 | --- | --- |
+| Vector scaling | $$\lVert c\mathbf v\rVert=\lvert c\rvert\lVert\mathbf v\rVert$$ |
 | Sphere | $$(x-a)^2+(y-b)^2+(z-c)^2=R^2$$ |
 | Unit direction | $$\widehat{\mathbf v}=\mathbf v/\lVert\mathbf v\rVert,\quad\mathbf v\ne\mathbf0$$ |
 | Dot product | $$\mathbf u\cdot\mathbf v=\lVert\mathbf u\rVert\lVert\mathbf v\rVert\cos\theta$$ |

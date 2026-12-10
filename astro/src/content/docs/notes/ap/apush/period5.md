@@ -5,71 +5,47 @@ sidebar:
   order: 5
 ---
 
-## Timeline and turning points
-
-| Date | Development | Why it matters |
-| --- | --- | --- |
-| 1845–1848 | Texas annexation and the Mexican-American War | Territorial gains intensify conflict over slavery |
-| 1850 | Compromise of 1850 | Temporarily settles territorial disputes while strengthening fugitive-slave enforcement |
-| 1854 | Kansas-Nebraska Act | Reopens the slavery question in territory covered by the Missouri Compromise |
-| 1857 | Dred Scott decision | The Supreme Court denies Black citizenship and congressional power to bar slavery in territories |
-| 1860–1861 | Lincoln elected; southern states secede | Sectional conflict becomes civil war |
-| 1863 | Emancipation Proclamation; Gettysburg and Vicksburg | Union war aims and military prospects change |
-| 1865 | Confederate defeat; Thirteenth Amendment | Slavery is abolished, and Reconstruction becomes the central issue |
-| 1868 / 1870 | Fourteenth / Fifteenth Amendments | Citizenship, equal protection, and voting protections expand |
-| 1877 | Federal retreat from southern Reconstruction | White southern Democrats consolidate political control |
-
----
-
 ## Manifest Destiny and westward expansion
 
-**Manifest Destiny** was the belief that the United States was destined to expand across the continent. Supporters connected expansion to opportunity, republican government, and national power. The idea also drew on racial assumptions that justified taking land from Native peoples and Mexicans.
+> “our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions”
 
-Expansion had several causes: demand for farmland, commercial opportunities in the Pacific, population movement, and political ambitions. It was contested because new territory raised questions about slavery and the use of federal power.
+John L. O’Sullivan used those words in his 1845 essay “Annexation” to defend the incorporation of Texas. He presented a contested decision by Congress and the people of Texas as the fulfillment of a divine purpose. Expansionists saw farms, Pacific ports, and new markets ahead of them. Native nations and Mexicans already lived on much of the land they claimed, and the question of whether slavery would follow the settlers divided Americans themselves.
 
-### Texas, Oregon, and war with Mexico
+### Settlement and revolution in Mexican Texas
 
-American settlers in Mexican Texas resisted Mexican authority, including restrictions affecting slavery. Texas won independence in 1836, but annexation remained controversial. The United States annexed Texas in 1845, and a boundary dispute between the Nueces River and Rio Grande contributed to war with Mexico.
+The Spanish government had approved a colony proposed by Moses Austin shortly before Mexico won independence in 1821. Mexico confirmed the grant under his son, Stephen F. Austin. Under the **empresario** system, contractors recruited families to settle and develop the northern frontier. Austin drew many settlers from the southern United States, and some brought enslaved people to work on cotton plantations. Mexico’s government placed varying restrictions on slavery and exempted Texas from its 1829 abolition decree. Settlers also used nominal labor contracts to evade restrictions. Their investment in cotton and slavery gave them a strong reason to resist stricter enforcement.
 
-President **James K. Polk** also pursued Oregon. A treaty with Britain in 1846 established the boundary at the 49th parallel across most of the disputed region, avoiding another war.
+An 1830 law restricted immigration from the United States, adding to disputes over customs and local authority. The conflict became a revolution in 1835 as President **Antonio López de Santa Anna** centralized power and displaced the federal system that had given Mexican states more autonomy. Anglo settlers and some **Tejanos**, including Juan Seguín, fought on the Texan side. Their motives included local self-government, independence, and the protection of interests such as slavery. In March 1836, delegates declared independence and Santa Anna’s army took the Alamo. The following month, **Sam Houston** defeated and captured Santa Anna at **San Jacinto**. The agreements Santa Anna signed as a prisoner secured the withdrawal of Mexican troops, but Mexico continued to dispute the republic’s independence.
 
-The **Treaty of Guadalupe Hidalgo** ended the Mexican-American War in 1848. Mexico recognized the Rio Grande boundary and ceded a vast western territory. The later **Gadsden Purchase** acquired land useful for a possible southern railroad route.
+### Annexation and the path to war
 
-The **California gold rush** drew migrants from across the United States and abroad. It accelerated statehood, commercial growth, and violence against Native peoples. Mexican residents often faced dispossession despite treaty protections, while Chinese migrants encountered discrimination and exclusionary taxes.
+The Texas Republic sought admission to the Union, where it could obtain greater security against Mexico. U.S. leaders hesitated because annexation could bring war and add another slave state. President **John Tyler** negotiated an annexation treaty that the Senate rejected in 1844. Expansion returned to the center of national politics that fall, when **James K. Polk** won the presidency on a platform supporting Texas annexation and U.S. claims to Oregon. Tyler obtained congressional approval through a joint resolution before Polk took office. Texans accepted the offer, and Texas entered the Union in December 1845.
 
-:::warning
-Manifest Destiny describes an ideology used to support expansion. It does not mean expansion was inevitable, peaceful, or accepted by the people already living in the territory.
-:::
+Mexico regarded the **Nueces River** as the southern boundary of Texas. Texas and the United States claimed the **Rio Grande**, farther south. Polk sent **John Slidell** to seek a settlement and purchase California and New Mexico, but the Mexican government refused to receive him. Polk ordered General **Zachary Taylor** south from Corpus Christi into the disputed strip. When Mexican and U.S. troops clashed there in April 1846, Polk treated the fighting as an attack on U.S. soil. Congress declared war in May. Illinois congressman **Abraham Lincoln’s Spot Resolutions** later asked Polk to identify the exact site of the fighting and substantiate his claim to the territory. The controversy joined opposition to the spread of slavery with a dispute about presidential power to bring the country to war.
 
-### Expansion as policy rather than destiny
+### Oregon and the war with Mexico
 
-Polk's election in 1844 gave expansionists a president committed to territorial growth, but Americans disagreed about the purposes and limits of that growth. Northern critics suspected that annexing Texas would strengthen slaveholding interests. Others supported expansion because they wanted access to Pacific commerce or new farms without necessarily supporting the spread of slavery.
+The United States and Britain had agreed in 1818 to joint occupation of the Oregon Country west of the Rockies. British fur traders operated throughout the region, while migration along the **Oregon Trail** increased the American settler population in the 1840s. Settlers relied on reports from earlier migrants, guides, traders, and supply points along the trail. Even with those networks, transporting a household overland demanded money and exposed families to disease and uncertain supplies. These migrations strengthened U.S. claims in a territory that both governments negotiated over without the consent of the Native nations living there.
 
-The war with Mexico raised constitutional questions about executive authority. Polk claimed that Mexico had attacked Americans on American soil, but the fighting occurred in disputed territory. **Abraham Lincoln's Spot Resolutions** challenged the administration to identify the exact location and justify its claim. Opposition to the war could therefore combine antislavery concerns with criticism of presidential power.
+Some expansionists demanded the full American claim as far north as 54°40′. Polk accepted a compromise while the United States faced war with Mexico. The **Oregon Treaty of 1846** extended the boundary along the 49th parallel west of the Rockies, with an adjustment that left all of Vancouver Island to Britain. The arrangement made space for commercial and strategic goals without opening another war.
 
-Settlers' movement also depended on infrastructure, information, and public policy. Although overland trails connected migrants to western destinations, travel was dangerous and expensive, and migrants relied on traders, military posts, guides, and prior migrants to help make the journey possible. The image of completely self-sufficient pioneers obscures these supporting networks.
+On the northern front, Taylor won early victories at **Palo Alto** and **Resaca de la Palma**, later took Monterrey, and held his ground against Santa Anna at **Buena Vista** in 1847. Farther west, **Stephen Watts Kearny** occupied Santa Fe, and U.S. forces secured California. Taylor’s northern victories had yet to secure a peace settlement, so General **Winfield Scott** landed at Veracruz and marched inland, taking Mexico City in September 1847. U.S. negotiator Nicholas Trist stayed in Mexico despite Polk’s order recalling him and continued the talks that produced a treaty.
 
-### Who bore the costs of expansion?
-
-The Treaty of Guadalupe Hidalgo changed national boundaries without moving every person who lived within them. Mexican residents of ceded territory became a minority within an expanding state, and formal promises of property protection often failed to prevent land loss. Legal costs, disputed titles, discrimination, and settler pressure weakened their position.
-
-In California, miners and settlers disrupted Native access to food and land, while forced labor and violence devastated communities. The gold rush was therefore a source of commercial opportunity for some and catastrophe for others. Chinese migrants worked in mining and other occupations while facing discriminatory restrictions and attacks.
-
-These developments also changed the national political timetable. California's rapid population growth and application for statehood forced Congress to confront slavery before a stable territorial arrangement had developed. Migration turned an abstract disagreement about future territory into an immediate question about representation.
-
-:::key{name="Expansion and sectionalism"}
-Territorial acquisition did not automatically cause civil war. It created repeated decisions about slavery, citizenship, and political power that existing institutions became less able to settle.
-:::
+Under the **Treaty of Guadalupe Hidalgo** in 1848, Mexico relinquished its claim to Texas, recognized the Rio Grande boundary, and ceded California and much of the present-day Southwest. The United States agreed to pay Mexico 15 million dollars and assume certain claims by U.S. citizens against Mexico. The treaty addressed the property and citizenship of Mexican residents in the ceded territory, but costly legal proceedings, disputed titles, and discrimination left many vulnerable to dispossession. The **Gadsden Purchase** added land south of the original boundary a few years later, in part to make a southern railroad route possible.
 
 ---
 
-## Why western land destabilized national politics
+## The destabilization of the Union
 
-The central dispute was whether slavery would expand into new territories. Expansion affected not only labor systems but also the future balance of power in Congress.
+The annexation of Texas and the acquisition of western land forced Congress to consider whether slavery could expand into federal territories. Oregon had been divided by a separate treaty with Britain. California and the land that would become the Utah and New Mexico territories came from Mexico. Decisions about all these places would shape the balance of free and slave states in the Senate, where each state had two votes.
 
-**Free-soil** supporters opposed the spread of slavery into western territories, often because they wanted opportunities for free white labor. Some were abolitionists, but opposition to slavery's expansion did not necessarily include support for racial equality or immediate abolition where slavery already existed.
+### The Wilmot Proviso
 
-The **Wilmot Proviso** proposed banning slavery in land acquired from Mexico. It did not become law, but the debate exposed sectional divisions that cut across existing parties.
+In August 1846, while the war was still underway, Pennsylvania Democrat **David Wilmot** proposed barring slavery in any territory acquired from Mexico. He attached his proviso to a bill providing money for negotiations. It passed the House in that Congress but did not clear the Senate, and renewed efforts also failed. The vote exposed a problem for both major parties. Northern Democrats and Whigs could favor excluding slavery from the West, while southern members of both parties resisted a restriction they believed would deny slaveholders equal access to federal territory. The argument continued after the peace treaty because the proviso had established no rule for governing the land the United States acquired.
+
+### Gold and California statehood
+
+Gold found at **Sutter’s Mill** in 1848 drew migrants from the United States, Latin America, Asia, and elsewhere. The **California gold rush** expanded trade and settlement and caused devastating violence and displacement for California’s Native peoples. Chinese migrants encountered discrimination and later faced taxes aimed at foreign miners. In 1849, Californians drafted a constitution prohibiting slavery and sought admission directly as a state. Rapid migration turned the abstract dispute over slavery’s expansion into a decision Congress could no longer postpone. California’s entry as a free state would give the free states a Senate majority, and southern lawmakers sought concessions elsewhere for accepting it.
 
 ### Four positions on territorial slavery
 
@@ -83,13 +59,7 @@ The **Free Soil Party** brought some antislavery Democrats, former Whigs, and ab
 
 ### The Compromise of 1850
 
-| Provision | Political significance |
-| --- | --- |
-| California enters as a free state | Free states gain an advantage in the Senate |
-| Utah and New Mexico organize without an immediate federal slavery ban | Leaves the issue to later territorial and state decisions |
-| A stronger Fugitive Slave Act | Requires greater cooperation in capturing people accused of escaping slavery |
-| Slave trade ends in Washington, D.C. | Ends the trade there, but not slavery itself |
-| Texas boundary and debt settlement | Resolves a territorial dispute |
+Congress settled the dispute through several laws whose benefits fell to different groups. **California entered as a free state**, giving free states a Senate majority. Congress organized **Utah and New Mexico** without imposing an immediate federal ban on slavery, leaving the issue to later decisions. A boundary settlement reduced Texas's claims in return for federal financial compensation, and Congress ended the slave trade in Washington, D.C., while slavery itself remained legal in the capital. To secure southern support, Congress also enacted a stronger **Fugitive Slave Act**, which extended federal enforcement into communities far from slaveholding states. The arrangement could be accepted by lawmakers who disagreed profoundly because each law changed a different part of the existing system.
 
 The **Fugitive Slave Act** denied alleged fugitives basic procedural protections and threatened free Black people with kidnapping. Northern resistance, personal liberty laws, and escape networks increased southern complaints that the North would not honor constitutional obligations. **Harriet Beecher Stowe's Uncle Tom's Cabin** brought antislavery arguments to a large audience.
 
@@ -131,7 +101,7 @@ The Whigs had previously joined people across sections around economic developme
 
 ### Dred Scott, John Brown, and the election of 1860
 
-In **Dred Scott v. Sandford** in 1857, the Supreme Court held that Black people of African descent were not citizens for purposes of federal citizenship and that Congress could not prohibit slavery in the territories. The decision undermined both the Missouri Compromise and the idea that Congress could contain slavery.
+In **Dred Scott v. Sandford** in 1857, the Supreme Court held that people descended from Africans brought to the United States and enslaved could not be federal citizens, whether enslaved or free and that Congress could not prohibit slavery in the territories. The decision undermined both the Missouri Compromise and the idea that Congress could contain slavery.
 
 The **Lincoln-Douglas debates** in 1858 centered on slavery's expansion. Lincoln opposed expansion but did not yet advocate immediate federal abolition in the states. Douglas defended popular sovereignty, angering some southerners by suggesting local authorities could effectively exclude slavery by withholding protective laws.
 
@@ -142,6 +112,10 @@ Lincoln won the **1860 election** with a divided opposition and without carrying
 :::warning
 “States' rights” is incomplete as an explanation of secession unless you identify the right being defended. Secessionist leaders sought to preserve slavery and its political protection.
 :::
+
+In 1860, **Stephen Douglas** represented northern Democrats, **John C. Breckinridge** represented southern Democrats, and **John Bell** ran for the Constitutional Union Party, emphasizing preservation of the Union. Lincoln won an electoral majority with less than a majority of the national popular vote. The divided field reveals the collapse of an effective national coalition over slavery.
+
+Confederate vice president **Alexander Stephens's Cornerstone Speech** explicitly defended racial inequality and slavery. It is useful evidence alongside secession declarations when evaluating later claims that slavery was incidental to secession.
 
 ### Secession and the failure of last-minute settlement
 
@@ -159,19 +133,19 @@ The Union and the free states were not identical. Delaware, Maryland, Kentucky, 
 
 ## The Civil War
 
+When Confederate forces opened fire on Fort Sumter in April 1861, the immediate issue was whether the United States could maintain authority over a federal installation in a state that claimed to have left the Union. Lincoln's call for troops after its surrender forced slave states that had remained in the Union to choose how to respond. Virginia joined the Confederacy, shifting the military and political balance near Washington. Other slave states remained loyal, making it possible for the Union to hold vital territory and routes while still facing a political constraint on early emancipation policy.
+
+Few people in 1861 could foresee the duration of the war or the extent to which it would transform the society that fought it. Occupation brought Union armies into direct contact with enslaved people who sought freedom behind their lines. Their decisions created immediate military and legal questions. Returning freedom seekers could restore labor to people aiding the rebellion, while refusing to return them chipped away at enslavers' authority. As those local choices became matters of congressional and presidential policy, the Union's conduct of the war began to change the terms on which it could end.
+
 ### Resources and strategy
 
 The Union had a larger population, more industry, a stronger railroad network, and greater naval capacity. The Confederacy hoped to defend its territory long enough to exhaust northern support and gain foreign recognition.
 
 Union strategy combined a naval blockade, control of the Mississippi River, and attacks on Confederate armies. Confederate hopes for European intervention rested partly on cotton demand, but foreign governments never formally recognized Confederate independence.
 
-| Turning point | Significance |
-| --- | --- |
-| Antietam, 1862 | Checked a Confederate invasion and gave Lincoln an opportunity to announce emancipation |
-| Gettysburg, 1863 | Ended Lee's major invasion of Pennsylvania |
-| Vicksburg, 1863 | Gave the Union control of the Mississippi and divided the Confederacy |
-| Sherman's campaigns, 1864 | Attacked infrastructure and resources supporting the Confederate war effort |
-| Appomattox, 1865 | Lee surrendered his army; other Confederate forces surrendered afterward |
+The fortunes of the armies turned at different times in different theaters. At **Antietam** in September 1862, Union forces checked Lee's invasion of Maryland. Lincoln used the occasion to announce the preliminary Emancipation Proclamation, tying a military development to a change in Union policy. In July 1863, the defeat of Lee's army at **Gettysburg** ended his invasion of Pennsylvania. Almost simultaneously, Grant took **Vicksburg**, placing a crucial stretch of the Mississippi under Union control and dividing the Confederacy after the Confederate garrison at Port Hudson surrendered a few days later.
+
+By 1864, Union campaigns increasingly attacked the infrastructure and resources that kept Confederate forces in the field. **Sherman's** operations damaged railroads and supplies, while Grant kept pressure on Lee in Virginia. When Lee surrendered at **Appomattox Court House** in April 1865, he surrendered his army. Other Confederate forces laid down their arms afterward. The sequence helps explain why the end came through the collapse of several military positions and supply systems, rather than a single battle closing the war everywhere at once.
 
 ### Turning resources into victory
 
@@ -211,6 +185,8 @@ Freedom still depended on military reach and information. An order issued in Was
 
 Black military service strengthened arguments for equal citizenship: people who fought to preserve the nation could demand recognition within it. Yet unequal pay, discrimination, and Confederate threats against captured Black soldiers revealed how far military participation remained from full equality. The war created powerful claims to rights that Reconstruction would have to address.
 
+Lincoln's **Gettysburg Address of November 1863** connected the war to the Declaration's equality principle and described Union survival as a test of popular government. It gave the struggle a meaning extending beyond restoration of the prewar boundaries: preserving the nation should bring a new birth of freedom. Read alongside emancipation, the speech reveals the development of Union war aims.
+
 ### Government and the home front
 
 Both sides used conscription and expanded government power. Draft resistance exposed class and racial tensions, including the New York City draft riots. Lincoln's suspension of habeas corpus raised questions about civil liberties during emergencies.
@@ -221,13 +197,15 @@ Republicans also passed the **Homestead Act**, **Morrill Land-Grant Act**, and r
 
 ## Reconstruction: rebuilding the Union and defining freedom
 
+Defeat destroyed the Confederate government and emancipation ended the legal ownership of people. Neither development supplied a family with farmland, identified relatives sold away years earlier, or provided a safe place to vote. Those were the problems through which freedpeople experienced Reconstruction. Families reunited where they could, built churches and schools, and pressed officials for a say in the government that set the terms of their freedom. The change was visible in ordinary decisions about work, residence, and family life as well as in constitutional amendments.
+
+The fight over southern government determined whether those choices would be protected. Under Johnson, former Confederate states could establish governments quickly, and legislatures used that authority to pass **Black Codes**. Some laws punished people who lacked recognized employment or restricted the work they could take, giving landowners ways to regain control over labor. Congressional Republicans concluded that restoring state government without federal protections would leave much of the defeated social order intact. Their response put citizenship and its enforcement at the heart of the conflict between Congress and the president.
+
 After Lincoln's assassination, **Andrew Johnson** favored rapid restoration of southern states with limited protections for formerly enslaved people. Southern **Black Codes** restricted Black mobility, labor choices, and legal rights. Congressional Republicans responded by taking a larger role in Reconstruction.
 
-| Amendment | Main change | Limits in practice |
-| --- | --- | --- |
-| Thirteenth, 1865 | Abolishes slavery, with a punishment-for-crime exception | Coercive labor systems continue through discriminatory criminal enforcement |
-| Fourteenth, 1868 | Establishes birthright citizenship and equal protection; protects due process | Enforcement depends on courts and federal action |
-| Fifteenth, 1870 | Prohibits voting discrimination based on race, color, or previous servitude | Does not prohibit every voting restriction or establish women's suffrage |
+The Reconstruction amendments addressed successive problems that emancipation brought before Congress. The **Thirteenth Amendment**, ratified in 1865, abolished slavery and involuntary servitude except as punishment for crime after conviction. That exception left an opening for coercive labor systems supported by discriminatory policing and prosecution. The **Fourteenth Amendment**, ratified in 1868, defined national citizenship for persons born or naturalized in the United States and subject to its jurisdiction. It also barred states from denying due process or equal protection. Those guarantees gave citizens claims against their states, and their practical force depended on federal enforcement and court interpretation.
+
+The **Fifteenth Amendment**, ratified in 1870, prohibited the federal and state governments from denying or abridging the vote on account of race, color, or previous condition of servitude. It gave Black men a constitutional protection against racial exclusion while leaving other voting qualifications in place. It did not establish women's suffrage. White supremacist violence and later restrictions on voting showed how much the exercise of a constitutional right could depend on who administered elections and whether federal officials intervened.
 
 The **Reconstruction Acts** placed much of the former Confederacy under military administration and required new constitutions and political changes for readmission. Johnson resisted congressional policy and was impeached, but the Senate fell one vote short of removing him.
 
@@ -242,6 +220,8 @@ The **Civil Rights Act of 1866** asserted citizenship and basic legal rights. Co
 **Radical Republicans** favored stronger protections and a more thorough transformation of southern society. Other Republicans supported measures they considered necessary to secure the Union victory without endorsing every radical proposal. Congressional Reconstruction emerged through bargaining within the Republican Party as well as conflict with Johnson.
 
 Johnson's impeachment centered formally on his removal of Secretary of War Edwin Stanton in defiance of the Tenure of Office Act, but the deeper conflict concerned control of Reconstruction. His acquittal did not restore his ability to direct the process as he had earlier.
+
+Lincoln's **Ten Percent Plan** proposed restoration once a relatively small share of a state's 1860 electorate took loyalty oaths and a loyal government accepted emancipation. The congressional **Wade-Davis Bill of 1864** demanded a more stringent loyalty process; Lincoln prevented it from becoming law through a pocket veto. Their disagreement began before the war ended and concerned who could reconstruct a state and under what conditions.
 
 ### What freedom meant to formerly enslaved people
 
@@ -258,6 +238,16 @@ Most freedpeople did not receive land. Under **sharecropping**, families farmed 
 :::warning
 Sharecropping was not legally identical to slavery: freedpeople could marry, build institutions, and negotiate in ways slavery had denied. But debt and violence sharply limited the freedom promised by emancipation.
 :::
+
+Sharecropping offered families a measure of control over daily work, including the chance to work together on a plot. Landowners could obtain labor without paying wages in cash. Both sides expected to receive part of the harvest, but their ability to endure a poor year differed. A family with little money needed food and tools before the crop came in, and a merchant who advanced supplies on credit could insist on a lien. If prices fell or the crop failed, a household might finish the year owing more than it had earned. The next year's credit then came with even fewer choices about where to work and what to plant.
+
+In the final months of the war, Sherman's **Special Field Orders No. 15** reserved parts of the southern coast for settlement by formerly enslaved families. President Johnson's restoration of property to many former Confederates reversed much of that redistribution. The change narrowed the prospects for independent Black landownership precisely when freedpeople were negotiating the terms of their work. Constitutional freedom altered legal status immediately, but control of land and access to credit continued to shape how freely people could move, bargain, and build savings.
+
+### Reconstruction and the split over women's suffrage
+
+Debate over the Fifteenth Amendment divided women's rights advocates. **Elizabeth Cady Stanton and Susan B. Anthony's National Woman Suffrage Association** opposed accepting an amendment that excluded sex-based protection and sought broader national change. **Lucy Stone and Henry Blackwell's American Woman Suffrage Association** supported the amendment as a necessary advance while pursuing women's voting rights, especially through state campaigns.
+
+The split exposed disagreements over whether reform should proceed in stages and whose exclusion should receive immediate priority. Some suffragists also used racist arguments, while Black women confronted exclusion within both racial and gender hierarchies. The organizations reunited in 1890 as the **National American Woman Suffrage Association (NAWSA)**.
 
 ---
 
@@ -294,9 +284,18 @@ The period's central sequence is territorial expansion, sectional breakdown, war
 Western expansion turned slavery's future into a crisis that existing parties and compromises could not contain. Union victory ended slavery and created a new constitutional definition of citizenship. Reconstruction's achievements were substantial, but land inequality, violent resistance, and federal retreat prevented equal freedom from becoming secure.
 :::
 
-## Sources and further reading
+---
 
-- [College Board: AP U.S. History course framework, Unit 5](https://apcentral.collegeboard.org/media/pdf/ap-us-history-course-and-exam-description.pdf)
-- [The American Yawp: The Sectional Crisis](https://www.americanyawp.com/text/13-the-sectional-crisis/)
-- [The American Yawp: The Civil War](https://www.americanyawp.com/text/14-the-civil-war/)
-- [The American Yawp: Reconstruction](https://www.americanyawp.com/text/15-reconstruction/)
+## Timeline and turning points
+
+| Date | Development | Why it matters |
+| --- | --- | --- |
+| 1845–1848 | Texas annexation and the Mexican-American War | Territorial gains intensify conflict over slavery |
+| 1850 | Compromise of 1850 | Temporarily settles territorial disputes while strengthening fugitive-slave enforcement |
+| 1854 | Kansas-Nebraska Act | Reopens the slavery question in territory covered by the Missouri Compromise |
+| 1857 | Dred Scott decision | The Supreme Court denies federal citizenship to descendants of enslaved Africans and rejects congressional restrictions on territorial slavery |
+| 1860–1861 | Lincoln elected; southern states secede | Sectional conflict becomes civil war |
+| 1863 | Emancipation Proclamation; Gettysburg and Vicksburg | Union war aims and military prospects change |
+| 1865 | Confederate defeat; Thirteenth Amendment | Slavery is abolished, and Reconstruction becomes the central issue |
+| 1868 / 1870 | Fourteenth / Fifteenth Amendments | Citizenship, equal protection, and voting protections expand |
+| 1877 | Federal retreat from southern Reconstruction | White southern Democrats consolidate political control |

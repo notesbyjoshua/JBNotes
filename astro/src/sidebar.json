@@ -640,6 +640,26 @@
             "link": "/notes/physics/advanced-mechanics-fluids/advmech/"
           },
           {
+            "label": "Lagrangian Mechanics",
+            "link": "/notes/physics/advanced-mechanics-fluids/lagrangian-mechanics/"
+          },
+          {
+            "label": "Central-Force Motion and Orbits",
+            "link": "/notes/physics/advanced-mechanics-fluids/central-force-motion/"
+          },
+          {
+            "label": "Small Oscillations",
+            "link": "/notes/physics/advanced-mechanics-fluids/small-oscillations/"
+          },
+          {
+            "label": "Rigid-Body Dynamics",
+            "link": "/notes/physics/advanced-mechanics-fluids/rigid-body-dynamics/"
+          },
+          {
+            "label": "Non-Inertial Frames and Relative Motion",
+            "link": "/notes/physics/advanced-mechanics-fluids/non-inertial-frames/"
+          },
+          {
             "label": "Fluid Dynamics",
             "link": "/notes/physics/advanced-mechanics-fluids/fluiddynamics/"
           }

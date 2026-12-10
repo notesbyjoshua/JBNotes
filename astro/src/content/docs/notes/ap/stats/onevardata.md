@@ -52,7 +52,6 @@ A **frequency distribution** lists possible values (or classes) of the variable 
 | Category/bin 2 | $$f_2$$ | $$f_2/n$$ | $$f_1+f_2$$ |
 | Category/bin 3 | $$f_3$$ | $$f_3/n$$ | $$f_1+f_2+f_3$$ |
 
-
 | Display | Best use |
 | --- | --- |
 | Frequency table | exact counts by category or interval |
@@ -67,15 +66,35 @@ A **frequency distribution** lists possible values (or classes) of the variable 
 
 For **categorical** data, we want displays that compare category sizes.
 
-// draw diagrams for each type of graphical method (qualitative and quantitative)
-
 ### Bar charts
 
 In a **bar chart**, each category gets a bar and the length or height of the bar (depending on orientation) shows frequency (count) or relative frequency (percent). Categories on an axis are usually separated with a little space between bars, which signals that the order of categories is not necessarily numeric.
 
+```tikz A bar chart for a sample of 20 students
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\begin{tikzpicture}
+\begin{axis}[ybar,bar width=22pt,axis lines=left,symbolic x coords={Walk,Bus,Car},xtick=data,ymin=0,ymax=11,enlarge x limits=0.3,ylabel={Students},xlabel={Travel to school},width=9cm,height=5.5cm]
+\addplot[fill=blue!30,draw=blue] coordinates {(Walk,6) (Bus,10) (Car,4)};
+\end{axis}
+\end{tikzpicture}
+```
+
 ### Pie charts
 
 A **pie chart** represents the whole as a circle and divides it into slices whose central angles (or areas) match relative frequencies. For example, a category with relative frequency 0.36 gets about 36% of the circle. Pie charts work best with a small number of categories and when you want to emphasize parts of a whole. Usually, the pies will be different colors to have better contrast. They become hard to read when there are many thin slices or when differences are subtle.
+
+```tikz The same sample shown as proportions of a whole
+\usepackage{tikz}
+\begin{tikzpicture}[scale=1.6]
+\filldraw[fill=blue!30] (0,0)--(0:1) arc (0:108:1)--cycle;
+\filldraw[fill=orange!35] (0,0)--(108:1) arc (108:288:1)--cycle;
+\filldraw[fill=green!30] (0,0)--(288:1) arc (288:360:1)--cycle;
+\node[align=center,font=\small] at (54:0.63) {Walk\\30\%};
+\node[align=center,font=\small] at (198:0.57) {Bus\\50\%};
+\node[align=center,font=\small] at (324:0.65) {Car\\20\%};
+\end{tikzpicture}
+```
 
 ---
 
@@ -91,46 +110,77 @@ Use CUSS in context: **Center**, **Unusual features**, **Shape**, and **Spread**
 
 A **dotplot** stacks a dot above a number line for each occurrence of a value (or stacks dots in equal-width bins if values are rounded). Dotplots are best with small-to-moderate datasets: you see every value, clusters, gaps, and outliers without losing detail. Dotplots can also illustrate the shape of a distribution.
 
+```tikz A dotplot preserves repeated observations
+\usepackage{tikz}
+\begin{tikzpicture}[xscale=1.1]
+\draw[->] (0.5,0)--(7.8,0) node[right] {Books read};
+\foreach \x in {1,...,7} {\draw (\x,0.06)--(\x,-0.06) node[below] {$\x$};}
+\foreach \x/\y in {1/1,2/1,2/2,3/1,3/2,3/3,4/1,5/1,5/2,7/1} {\fill[blue] (\x,0.32*\y) circle (2.5pt);}
+\end{tikzpicture}
+```
+
 ### Stemplots (stem-and-leaf displays)
 
 A **stemplot** splits each number into a **stem** (leading digit or digits) and a **leaf** (usually the last digit). Stems are listed in order; leaves are often ordered on each stem. The split between stem and leaf is a choice: you might split tens vs. ones, or group stems (e.g., 2\*, 2•) when a plot is too sparse or too crowded. Stemplots preserve the actual values and work well for small datasets. The stems are listed on the left and the leaves are listed on the right.
+
+For example, the values $$12,14,14,18,21,23,25,31$$ produce this stemplot:
+
+```text
+Stem | Leaves
+  1  | 2 4 4 8
+  2  | 1 3 5
+  3  | 1
+Key: 1 | 2 means 12 minutes.
+```
 
 ### Histograms
 
 A **histogram** groups quantitative data into intervals (bins), then draws bars whose heights show frequency or relative frequency (or density, in more advanced courses). Bars touch to show that the horizontal axis is a continuous scale (even though data are binned). The shape of a histogram (symmetric, skewed, unimodal, bimodal) can tell you a lot about the data (talked about later).
 
-
-```tikz
+```tikz Histograms with adjacent equal-width bins
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.16}
 \begin{tikzpicture}
-\pgfplotsset{hs/.style={ybar,width=4cm,height=3.2cm,axis lines=left,xtick=\empty,ytick=\empty}}
-\begin{axis}[hs,title={symmetric}] \addplot[fill=blue!30] coordinates{(1,1)(2,3)(3,5)(4,3)(5,1)}; \end{axis}
-\begin{axis}[hs,at={(4.6cm,0)},title={right skew}] \addplot[fill=red!30] coordinates{(1,5)(2,3)(3,2)(4,1)(5,0.5)}; \end{axis}
+\pgfplotsset{hs/.style={ybar interval,width=6cm,height=4.5cm,axis lines=left,xmin=0,xmax=6,ymin=0,ymax=6,xtick={1,2,3,4,5,6},ytick={0,2,4,6},xlabel={Value},ylabel={Frequency},clip=false}}
+\begin{axis}[hs,title={Symmetric}]
+\addplot[fill=blue!30,draw=blue] coordinates {(1,1) (2,3) (3,5) (4,3) (5,1) (6,0)};
+\end{axis}
+\begin{axis}[hs,at={(7.2cm,0)},title={Right skew}]
+\addplot[fill=orange!30,draw=orange!85!black] coordinates {(1,5) (2,3) (3,2) (4,1) (5,1) (6,0)};
+\end{axis}
 \end{tikzpicture}
 ```
-// the vertical axis cuts off a bit and the vertical bars should not be intersecting with the vertical axis
 
 ### Cumulative relative frequency graphs (ogives)
 
 An **ogive** plots **cumulative relative frequency** (from 0 to 1, or 0% to 100%) against values or upper class boundaries. Place a point above each boundary at the cumulative percent up to that boundary, then connect points with line segments. The curve rises; its height at a value tells you what fraction of data falls at or below that point.
 
+```tikz An ogive records accumulation at upper class boundaries
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\begin{tikzpicture}
+\begin{axis}[axis lines=left,xmin=0,xmax=42,ymin=0,ymax=105,xtick={0,10,20,30,40},ytick={0,25,50,75,100},xlabel={Time (min)},ylabel={Cumulative percent},width=9cm,height=5.5cm,grid=major,grid style={gray!15}]
+\addplot[blue,thick,mark=*] coordinates {(0,0) (10,10) (20,40) (30,80) (40,100)};
+\end{axis}
+\end{tikzpicture}
+```
+
 ### Boxplots
 
 A **boxplot** (box-and-whisker plot) summarizes a quantitative variable using quartiles and the median. Draw a box from the first quartile $$Q_1$$ to the **third quartile** $$Q_3$$; draw a line inside the box at the **median**. The **interquartile range** is $$IQR = Q_3 - Q_1$$. “Whiskers” typically extend to the most extreme values within **1.5 × IQR** of the quartiles; points beyond that range are plotted individually as outliers. Boxplots are ideal for comparing several groups on the same scale.
 
-
-```tikz
+```tikz Quartiles and whisker endpoints use distinct marks
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta,calc,positioning,patterns,decorations.pathmorphing,angles,quotes}
-\begin{tikzpicture}[>=Stealth, font=\small]
-\draw[->] (0,-0.35)--(8,-0.35) node[right] {value};
-\draw[thick] (1.0,0.65)--(2.5,0.65); \draw[thick] (5.5,0.65)--(7.0,0.65);
-\draw[thick, fill=blue!10] (2.5,0.3) rectangle (5.5,1.0); \draw[very thick] (4.0,0.3)--(4.0,1.0);
-\foreach \x/\lab in {1/min,2.5/Q1,4/median,5.5/Q3,7/max}{\draw (\x,0.2)--(\x,1.1); \node[below] at (\x,-0.35) {\lab};}
+\usetikzlibrary{arrows.meta}
+\begin{tikzpicture}[>=Stealth,font=\small]
+\draw[->] (0,-0.35)--(8,-0.35) node[right] {Value};
+\draw[thick] (1,0.65)--(2.5,0.65) (5.5,0.65)--(7,0.65);
+\draw[thick] (1,0.4)--(1,0.9) (7,0.4)--(7,0.9);
+\draw[thick,fill=blue!10] (2.5,0.3) rectangle (5.5,1);
+\draw[very thick] (4,0.3)--(4,1);
+\foreach \x/\lab in {1/min,2.5/$Q_1$,4/median,5.5/$Q_3$,7/max} {\draw (\x,-0.3)--(\x,-0.4); \node[below] at (\x,-0.45) {\lab};}
 \end{tikzpicture}
 ```
-// remove the overlapping lines on Q1, median, and Q3
 
 ---
 
@@ -259,9 +309,9 @@ If $$l$$ is not an integer, interpolate between adjacent ordered values. Calcula
 
 **Quartiles** are special percentiles:
 
-- $$Q_1$$: **25**th percentile  
-- $$Q_2$$: **50**th percentile (the median)  
-- $$Q_3$$: **75**th percentile  
+- $$Q_1$$: **25**th percentile
+- $$Q_2$$: **50**th percentile (the median)
+- $$Q_3$$: **75**th percentile
 
 **Standardized scores (z-scores)** compare a value to the distribution’s center and spread:
 
@@ -286,7 +336,6 @@ Multiplying by a constant $$b$$ (for example, feet to inches): $$y_i = b \times 
 
 - Mean, median, and quartiles multiply by $$b$$.
 - Range, IQR, and standard deviation multiply by $$\lvert b \rvert$$
-
 
 | Summary Measure | $$y_i = x_i + a$$ | $$y_i = b \times x_i$$ |
 |----------------|-------------------|------------------|

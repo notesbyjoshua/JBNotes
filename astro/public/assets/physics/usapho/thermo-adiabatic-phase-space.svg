@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" role="img" aria-label="Phase-space regions widen in position and narrow in momentum during reversible adiabatic expansion">
+  <rect width="560" height="230" rx="10" fill="#fff"/>
+  <g fill="none" stroke="#34485d" stroke-width="2">
+    <path d="M48 45v135m0-64h195M310 45v135m0-64h215"/>
+    <path d="M247 110h34l-9-7m9 7-9 7"/>
+  </g>
+  <rect x="60" y="63" width="72" height="105" fill="#d8ebfb" stroke="#2072a5" stroke-width="2"/>
+  <rect x="322" y="90" width="144" height="52.5" fill="#d8ebfb" stroke="#2072a5" stroke-width="2"/>
+  <g fill="#172b40" font-family="system-ui, sans-serif" font-size="15">
+    <text x="71" y="28">Smaller volume, hotter gas</text><text x="329" y="28">Larger volume, cooler gas</text>
+    <text x="10" y="56">pₓ</text><text x="286" y="56">pₓ</text>
+    <text x="233" y="138">x</text><text x="515" y="138">x</text>
+    <text x="147" y="223">Schematic projection, equal area in this illustration</text>
+  </g>
+</svg>

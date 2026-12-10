@@ -5,22 +5,11 @@ sidebar:
   order: 6
 ---
 
-## Timeline and turning points
-
-| Date | Development | Why it matters |
-| --- | --- | --- |
-| 1869 | Transcontinental railroad completed | National markets expand across the continent |
-| 1876–1877 | Little Bighorn; Great Railroad Strike | Western conquest and industrial conflict expose the costs of expansion |
-| 1882 | Chinese Exclusion Act | Federal law restricts immigration on explicitly racial and national grounds |
-| 1886 | Haymarket affair | Violence damages organized labor's public reputation |
-| 1887 | Dawes Act; Interstate Commerce Act | Federal policy promotes Native allotment and begins railroad regulation |
-| 1890 | Wounded Knee; Sherman Antitrust Act | Native resistance faces violent suppression while corporate power faces new legal scrutiny |
-| 1892–1894 | Populist campaign; Homestead and Pullman strikes | Farmers and workers challenge concentrated economic power |
-| 1896 | Plessy v. Ferguson; McKinley elected | Segregation gains judicial support, and free-silver politics suffers defeat |
-
----
-
 ## Industrial growth and corporate power
+
+A railroad made distant exchange routine only when its managers solved problems that no individual shopkeeper could face. Tracks and rolling stock demanded large investments years before some routes could pay for themselves. Managers had to coordinate freight, repairs, schedules, and accounts across several states. The firms that could raise enough money and organize those operations became models for large corporations elsewhere. They also controlled an essential link between a local producer and a national market, giving their decisions about routes and rates consequences well beyond the company itself.
+
+Greater output brought lower prices for some goods and opened paid work to millions, but those gains tell only part of the story. The owner of a steel mill could widen a market by reducing production costs. A skilled worker might lose bargaining power when a machine or a new division of labor made an apprenticeship less valuable. To see how industrialization redistributed opportunity, it helps to follow a product through the businesses that supplied its raw materials, moved it, and sold it, and to ask who could change the terms at each stage.
 
 After the Civil War, the United States became a major industrial economy. Natural resources, immigration, technological innovation, investment, and government support all contributed. Railroads linked mines, farms, factories, and consumers into larger markets.
 
@@ -42,14 +31,13 @@ Electricity made factories less dependent on a single mechanical power arrangeme
 
 Invention was often a collective and commercial process. Laboratories, assistants, patents, financing, and distribution systems helped turn technical ideas into widely used products. **Thomas Edison** is useful evidence of innovation, but a story focused only on a lone inventor misses the organization needed to bring an electrical system into ordinary use.
 
+Cheap steel changed the scale of construction because rails, bridges, and machinery could carry heavier loads and withstand repeated use. A railroad could use that additional capacity to move larger quantities of coal or ore, which in turn supplied steelworks and factories. A change at one stage of production thus reduced costs and expanded demand at another. Electricity opened a different set of possibilities. In cities, lights extended the hours businesses could operate, while electric streetcars increased the distance some workers could travel between home and work. Each improvement depended on networks such as tracks, power lines, or exchanges, and the firms that owned those networks could shape which areas received service and on what terms.
+
 ### How businesses grew
 
-| Business method | Meaning | Example |
-| --- | --- | --- |
-| Vertical integration | Control several stages of production and distribution | Carnegie's steel operations linked raw materials, transport, and manufacturing |
-| Horizontal integration | Combine or eliminate competitors in the same industry | Rockefeller's Standard Oil consolidated refining |
-| Trust | Place firms under coordinated control through a legal arrangement | Standard Oil used a trust to organize its holdings |
-| Holding company | Own stock in other companies | Allows control across multiple enterprises |
+**Andrew Carnegie's** steel operations illustrate **vertical integration**, in which a firm controlled several stages of producing and delivering its goods. Access to raw materials, transportation, and mills reduced dependence on outside suppliers and gave managers more control over costs. **John D. Rockefeller's Standard Oil** expanded through **horizontal integration**, bringing competitors in the same stage of production, especially refining, under its control. Consolidation reduced the number of businesses that could offer buyers or suppliers an alternative.
+
+The ownership structure mattered as much as the means of expansion. A **trust** placed the shares of multiple firms under coordinated control, as Standard Oil did through its trust arrangement. A **holding company** could exert similar control by owning stock in other companies. Customers might still see the names of separate firms, but decisions about where to invest, what to produce, and how to compete could be made by the same group. This concentration made it possible to operate at lower costs in some markets and also gave dominant firms more power to set terms.
 
 Large firms could lower costs and expand output, but consolidation also reduced competition and increased the power of owners over workers, suppliers, and consumers. Describing industrialists only as either “captains of industry” or “robber barons” misses these competing effects.
 
@@ -81,11 +69,7 @@ Factory work often involved long hours, dangerous conditions, low wages, and lit
 
 Workers organized in different ways:
 
-| Organization | Approach | Important limitation |
-| --- | --- | --- |
-| Knights of Labor | Broad organization of skilled and unskilled workers; sought major reforms | Internal divisions and public suspicion weakened the movement |
-| American Federation of Labor | Craft unions emphasized wages, hours, and working conditions | Focused on skilled workers and often excluded or marginalized others |
-| Industrial labor movements | Tried to organize across occupations or entire industries | Faced employer resistance, court orders, and government force |
+The **Knights of Labor** tried to unite skilled and unskilled workers to pursue broad changes in industrial society. That breadth gave the organization access to people left out of many craft unions, but it made agreement and coordination difficult. The public association of labor radicalism with the Haymarket bombing also damaged the Knights, even though the identity of the bomber was never established. The **American Federation of Labor** concentrated on unions organized by skilled trade and sought bargaining gains such as better wages, shorter hours, and improved conditions. A craft organization could use a scarce skill to press an employer, but its focus left many other workers with little support. The effort to organize whole industries promised to reduce divisions between jobs and trades. It also exposed organizers to coordinated resistance from employers and government authorities.
 
 The **Great Railroad Strike of 1877** spread across multiple states after wage cuts. Federal troops helped restore railroad operations. At **Haymarket** in 1886, a bombing during a labor-related gathering intensified public fears of radicalism, although most workers had no connection to the attack.
 
@@ -107,13 +91,15 @@ The **Knights of Labor** envisioned a broad reform of the relationship between l
 
 The Great Railroad Strike began during an extended depression, when wage reductions came on top of earlier insecurity. Its spread showed how connected the railroad economy had become: conflict in one location could disrupt commerce elsewhere. Government intervention established that officials often gave restoring transportation priority over workers' grievances.
 
-At Homestead, the use of private guards and the eventual arrival of state forces helped break resistance. At Pullman, the dispute involved both wages and conditions in a company town, where the employer also exercised influence over housing. The federal government's use of an injunction and troops showed how legal authority could transform a labor dispute into a question of national order.
-
-**Eugene V. Debs**, associated with the Pullman strike, became more critical of capitalism after federal intervention and imprisonment. His experience illustrates how failed collective action could radicalize participants rather than simply end their organizing.
+At **Homestead**, the use of private guards and the eventual arrival of state forces helped break resistance.
 
 :::warning
 A strike's defeat does not mean the underlying complaints disappeared. Failed strikes could weaken a union immediately while influencing later organizing, political movements, and debates about government's role.
 :::
+
+The **Pullman Strike** started in a company town where the employer shaped workers' expenses as well as their wages. During the depression that followed the **Panic of 1893**, Pullman cut pay while keeping rents in company housing largely unchanged. A worker's falling income therefore provided little relief from the largest regular expense. When employees struck, the **American Railway Union** extended the dispute through a boycott of trains carrying Pullman cars. A conflict that had started over wages and rent consequently interrupted traffic well outside the town.
+
+The federal government obtained a court injunction and sent troops, citing interference with interstate commerce and movement of the mail. The intervention helped defeat the boycott and led to the imprisonment of union leader **Eugene V. Debs** for defying the injunction. The experience helped turn Debs toward a more radical critique of industrial capitalism. A union could gain power by organizing along the same rail connections that companies used to move goods. Those connections also gave federal authorities a jurisdictional reason to intervene. The outcome illustrates why a strike's success depended as much on law and public power as on the workers' ability to organize.
 
 ---
 
@@ -143,7 +129,7 @@ Political machines gained support because they addressed immediate needs such as
 
 ### Nativism and reform
 
-Nativists blamed immigrants for unemployment, low wages, and cultural change. Anti-Chinese agitation helped produce the **Chinese Exclusion Act of 1882**, which barred most Chinese labor immigration and reinforced barriers to citizenship.
+Nativists blamed immigrants for unemployment, low wages, and cultural change. Anti-Chinese agitation helped produce the **Chinese Exclusion Act of 1882**, which suspended immigration of Chinese laborers for ten years and barred Chinese naturalization. Later laws renewed and tightened exclusion; the law did not ban every category of Chinese traveler or immigrant.
 
 Reformers responded to urban problems through **settlement houses**. **Jane Addams's Hull House** offered services such as education and childcare while gathering information about neighborhood conditions. The **Social Gospel** encouraged Christians to address poverty and injustice through social reform.
 
@@ -193,6 +179,10 @@ Commercial agriculture encouraged specialization and production for distant mark
 
 Mining and ranching also moved toward larger-scale investment. Easily accessible deposits could attract individual prospectors, but deeper extraction often required costly equipment and corporate organization. Open-range ranching depended on access to land and transport, and conflicts over fencing, water, and property intensified as settlement increased.
 
+**Frederick Jackson Turner's 1893 frontier thesis**, presented in *The Significance of the Frontier in American History*, argued that westward settlement had shaped American democracy and individualism. It is an interpretation to evaluate, not a neutral description: its emphasis on opportunity obscured Native dispossession, racial exclusion, corporate investment, and government support.
+
+The **Indian Appropriations Act of 1871** ended making new treaties with Native nations through the prior treaty process. It did **not** cancel obligations under existing treaties. Allotment later attacked collective landholding, but did not simply abolish every reservation.
+
 ### Assimilation and sovereignty
 
 Allotment policy rested on the claim that individual landownership would make Native peoples conform to white American society. Breaking communal holdings also weakened political relationships organized around collective land and opened land to outsiders. Its economic effects cannot be separated from its attack on sovereignty and cultural institutions.
@@ -233,21 +223,27 @@ The **Civil Rights Cases of 1883** narrowed the federal government's ability to 
 
 Wells challenged lynching by investigating specific accusations and exposing the economic, political, and racial motives behind mob violence. Her work matters as evidence of organized Black resistance and of journalism used to contest claims that perpetrators presented as obvious truth.
 
+### Different strategies for Black advancement
+
+**Henry McNeal Turner** advocated emigration to Africa and helped promote the International Migration Society in the 1890s. His position illustrates the range of responses to white supremacist violence: some activists pursued rights within the United States, while others questioned whether safety and self-determination could be secured there.
+
+**Booker T. Washington** built the Tuskegee Institute around education and industrial training. In his Atlanta address of 1895, he asked white employers to recognize the value of Black labor and urged Black southerners to build economic security under the conditions they faced. His influence among philanthropists brought resources to institutions that had few other dependable sources of support. The address accommodated segregation, though Washington supported some legal challenges to discrimination less publicly.
+
+**W. E. B. Du Bois** argued that education and wealth offered limited protection when governments could deny political rights and tolerate racial violence. He defended higher education and direct demands for equal citizenship, taking those arguments into national organizations in the next period. Both men took education seriously, but they differed over what kinds of education should be available and whether securing political rights could be postponed. The disagreement unfolded alongside the organizing of Black women, journalists, churches, and local associations, whose work continued regardless of which national leader attracted the most attention.
+
 ---
 
 ## Farmers, Populism, and the money debate
+
+The farmer who shipped a crop on a single available railroad occupied a very different position from the company setting freight rates. A harvest had to move before it spoiled or before debts came due, and a local lender could charge for credit that the farmer needed simply to plant again. Setting up a cooperative offered a practical response. Farmers could purchase supplies together or bargain over the sale of a crop as a group. When private cooperation failed to change the terms on which banks, merchants, and railroads operated, organizers carried the dispute into elections. Populism grew out of that passage from local economic organization to national demands about who ought to control markets.
 
 Farmers faced falling crop prices, debt, railroad charges, and dependence on merchants and banks. Producing more crops could worsen oversupply and push prices lower, making it harder to repay fixed debts.
 
 The **Grange** and **Farmers' Alliances** promoted cooperation and regulation. The **People's Party**, or **Populists**, brought many demands into national politics through the **Omaha Platform of 1892**.
 
-| Populist demand | Problem it was meant to address |
-| --- | --- |
-| Expanded currency, including free silver | Deflation and the burden of debt |
-| Graduated income tax | Unequal tax burdens and concentrated wealth |
-| Public control of railroads | High rates and discrimination against small shippers |
-| Direct election of senators | The influence of political and business elites |
-| Farm credit reforms | Dependence on private lenders and crop-lien merchants |
+Populists linked the price a farmer received to the terms on which the crop had been financed and shipped. **Free silver** and other forms of currency expansion promised relief from falling prices and the rising real burden of debt. Public control of railroads was meant to prevent companies from using high or discriminatory rates against small shippers. Proposals to improve farm credit addressed dependence on private lenders and merchants who held claims against future harvests.
+
+The demands reached beyond agriculture. A **graduated income tax** would place more of the tax burden on people with higher incomes, while the **direct election of senators** would give voters more control over an office then filled by state legislatures. Both proposals grew out of the belief that concentrated wealth gave a few people disproportionate influence over lawmaking. Farmers who began by organizing over freight charges had arrived at a program for changing the institutions that decided whose interests counted.
 
 **Free silver** meant allowing expanded coinage of silver. Supporters hoped inflation would raise crop prices and make debts easier to repay. Gold-standard supporters feared instability and a decline in the value of money.
 
@@ -271,7 +267,15 @@ Close elections and patronage marked national politics. After President Garfield
 
 The **Interstate Commerce Act of 1887** created a federal commission to regulate railroads. The **Sherman Antitrust Act of 1890** targeted restraints of trade, but early enforcement was inconsistent and sometimes used against unions. Government regulation had begun, but it did not yet reliably check corporate power.
 
+Federal employment was part of the machinery through which parties turned victory into durable support. A local party worker might canvass or organize rallies expecting an appointment if the party won. Officeholders could in turn be pressured to contribute money or campaign work. The arrangement gave organizations a dependable source of effort and funds, while making continuity in public service depend on election outcomes. The **Pendleton Act** moved some positions into a competitive civil service and restricted political assessments on federal employees. Its initial reach was limited, but subsequent expansion of the classified service reduced the number of jobs presidents could distribute. Parties still needed resources and increasingly depended on other sources of campaign support.
+
+Political competition remained intense even when legislation moved slowly. The tariff paid much of the federal government's revenue and affected producers differently. Manufacturers facing foreign competition could demand protection, while farmers selling into world markets had to consider both the prices they paid for industrial goods and retaliation against exports. A close election could therefore change policy in ways that mattered to employers and households. The period's corruption and patronage coexisted with sustained conflict over how the federal government should use its economic power.
+
 ---
+
+The **Granger Laws** attempted state regulation of railroad and warehouse practices. In **Munn v. Illinois (1877)**, the Court accepted regulation of businesses affected with a public interest; **Wabash v. Illinois (1886)** limited state regulation of interstate railroad traffic. This sequence helped produce demand for the federal Interstate Commerce Act of 1887.
+
+Tariffs were another major political issue. Republicans generally defended protection for industry, while many Democrats advocated lower duties. Tariffs supplied substantial federal revenue before the income tax, but raised costs for consumers and could invite retaliation against farm exports. These disputes involved real policy choices even when patronage and close elections dominated the political atmosphere.
 
 ### Regulation and the limits of reform before 1900
 
@@ -296,9 +300,17 @@ The same distinction applies to antitrust legislation. A broad prohibition on re
 Industrialization created national markets and great fortunes while increasing conflict over labor, land, and political influence. Farmers, workers, and reformers organized to challenge concentrated power. Native dispossession, immigration restrictions, and Jim Crow exposed the unequal terms of economic and political growth.
 :::
 
-## Sources and further reading
+---
 
-- [College Board: AP U.S. History course framework, Unit 6](https://apcentral.collegeboard.org/media/pdf/ap-us-history-course-and-exam-description.pdf)
-- [The American Yawp: Capital and Labor](https://www.americanyawp.com/text/16-capital-and-labor/)
-- [The American Yawp: The West](https://www.americanyawp.com/text/17-conquering-the-west/)
-- [The American Yawp: Life in Industrial America](https://www.americanyawp.com/text/18-industrial-america/)
+## Timeline and turning points
+
+| Date | Development | Why it matters |
+| --- | --- | --- |
+| 1869 | Transcontinental railroad completed | National markets expand across the continent |
+| 1876–1877 | Little Bighorn; Great Railroad Strike | Western conquest and industrial conflict expose the costs of expansion |
+| 1882 | Chinese Exclusion Act | Federal law restricts immigration on explicitly racial and national grounds |
+| 1886 | Haymarket affair | Violence damages organized labor's public reputation |
+| 1887 | Dawes Act; Interstate Commerce Act | Federal policy promotes Native allotment and begins railroad regulation |
+| 1890 | Wounded Knee; Sherman Antitrust Act | Native resistance faces violent suppression while corporate power faces new legal scrutiny |
+| 1892–1894 | Populist campaign; Homestead and Pullman strikes | Farmers and workers challenge concentrated economic power |
+| 1896 | Plessy v. Ferguson; McKinley elected | Segregation gains judicial support, and free-silver politics suffers defeat |

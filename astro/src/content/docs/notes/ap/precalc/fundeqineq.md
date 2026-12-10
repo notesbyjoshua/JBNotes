@@ -5,11 +5,21 @@ sidebar:
   order: 1
 ---
 
----
-
 ## Definitions
 
-Before we solve anything, we need a shared language for the kinds of numbers that can show up. These sets are nested: every natural number is an integer, every integer is rational, and every rational number is real.
+Before we solve anything, we need a shared language for the kinds of numbers that can show up. First, we will define set notation, which can help us see what is included in what we are talking about:
+
+- $$x\in A$$ means "$$x$$ is in set $$A$$."
+- $$A\cup B$$ means "$$A$$ or $$B$$" (the **union**).
+- $$A\cap B$$ means "$$A$$ and $$B$$" (the **intersection**).
+- $$A\setminus B$$ means "in $$A$$ but not in $$B$$."
+- $$\exists$$ means "there exists."
+- $$\forall$$ means "for all."
+
+// add the | notation and stuff
+
+
+We will define and use a few types of numbers for precalculus:
 
 - **Natural numbers**: $$\mathbb{N}=\{1,2,3,\ldots\}$$. These are the counting numbers.
 - **Whole numbers**: $$\{0,1,2,3,\ldots\}$$. This is the natural numbers plus $$0$$.
@@ -21,26 +31,25 @@ Before we solve anything, we need a shared language for the kinds of numbers tha
 
 Decimal form is often a good way to tell rational and irrational numbers apart. Rational decimals either terminate, like $$\frac{1}{2}=0.5$$, or repeat, like $$\frac{1}{3}=0.333\ldots$$. Irrational decimals do not terminate and do not repeat.
 
-We also use set notation to describe groups of numbers:
-
-- $$x\in A$$ means "$$x$$ is in set $$A$$."
-- $$A\cup B$$ means "$$A$$ or $$B$$" (the **union**).
-- $$A\cap B$$ means "$$A$$ and $$B$$" (the **intersection**).
-- $$A\setminus B$$ means "in $$A$$ but not in $$B$$."
-- $$\exists$$ means "there exists."
-- $$\forall$$ means "for all."
-
 **Interval notation** is another way to describe parts of the number line. Parentheses mean an endpoint is *not* included; brackets mean it is included:
 
 $$
 (3,5)=\{x\mid 3<x<5\},\qquad [3,5]=\{x\mid 3\le x\le 5\}.
 $$
 
-Infinity is never included, so it always uses a parenthesis:
+Infinity is never included (since it technically isn't a real value), so it always uses a parenthesis:
 
 $$
 (-\infty,4]\quad\text{or}\quad (2,\infty).
 $$
+
+<div class="theorem-box">
+
+**Example.** Let $$A=(-\infty,2]\cap\mathbb Z$$ and $$B=\{x\in\mathbb R\mid x^2=2\}$$. Interpret $$\forall x\in B,\ \exists y\in A\text{ such that }y<x$$, and decide whether it is true.
+
+The statement says that for every real square root of $$2$$, there is an integer no greater than $$2$$ that is smaller than that root. Here $$B=\{-\sqrt2,\sqrt2\}$$. The integer $$y=-2$$ belongs to $$A$$ and is smaller than both roots, so the statement is true. In general, the choice of $$y$$ is allowed to depend on $$x$$; this example happens to have one choice that works for both.
+
+</div>
 
 ---
 
@@ -53,7 +62,7 @@ The **rectangular (Cartesian) coordinate plane** lets us turn algebra into geome
 - Quadrant III: $$(-,-)$$
 - Quadrant IV: $$(+,-)$$
 
-The distance formula comes from the Pythagorean Theorem. For points $$A(x_1,y_1)$$ and $$B(x_2,y_2)$$,
+The distance formula comes from the Pythagorean Theorem. For points $$A(x_1,y_1)$$ and $$B(x_2,y_2)$$, the straight line distance between them is
 
 $$
 d(A,B)=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}.
@@ -65,7 +74,7 @@ $$
 M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right).
 $$
 
-These formulas are very useful later on for analytic geometry.
+// add an example problem
 
 ### Graphing lines
 
@@ -95,13 +104,33 @@ $$
 m_1m_2=-1.
 $$
 
+<div class="theorem-box">
+
+**Example.** Find the point on the line $$x+2y=8$$ that is equidistant from $$A=(-1,2)$$ and $$B=(5,4)$$.
+
+Equal distances give
+
+$$
+(x+1)^2+(y-2)^2=(x-5)^2+(y-4)^2.
+$$
+
+The squared terms cancel, leaving $$3x+y=9$$. This is the perpendicular bisector of $$AB$$: its slope is $$-3$$, the negative reciprocal of the slope $$1/3$$ of $$AB$$. Solve with the given line:
+
+$$
+y=9-3x,\qquad x+2(9-3x)=8.
+$$
+
+Thus $$x=2$$ and $$y=3$$. Both squared distances are $$10$$, so the required point is $$(2,3)$$.
+
+</div>
+
 ---
 
 ## Solving Equations
 
 ### Linear equations
 
-Solving a **linear equation** is usually a matter of undoing operations until the variable is alone. The main danger is not algebraic difficulty; it is losing track of what operation you applied to both sides.
+A **linear equation** is any equation of the form $$ax+b=c$$, where $$a,b,c$$ are constants. Solving a linear equation is usually a matter of undoing operations until the variable is alone.
 
 For example, $$3x-7=11$$ becomes
 
@@ -116,7 +145,19 @@ Linear equations usually have one solution, but there are two special cases:
 - If the variables disappear and you get a *true* statement, such as $$0=0$$, the equation is true for all real $$x$$ in the original domain.
 - If the variables disappear and you get a *false* statement, such as $$0=5$$, there is no solution.
 
----
+<div class="theorem-box">
+
+**Example.** For real $$k$$, classify the solutions of $$k(x-2)=3x-6$$.
+
+Collect the variable and constant terms:
+
+$$
+(k-3)x=2(k-3).
+$$
+
+If $$k\ne3$$, divide by $$k-3$$ to obtain $$x=2$$. If $$k=3$$, the equation reduces to $$0=0$$, so every real number is a solution. Dividing before checking $$k=3$$ would lose this case.
+
+</div>
 
 ### Quadratic equations
 
@@ -126,57 +167,31 @@ $$
 ax^2+bx+c=0,\qquad a\ne 0.
 $$
 
-The basic idea is to get the equation into a form where the zero-product property, square roots, or the quadratic formula can finish the job.
+As you may have learned from Algebra II, we can solve these by either completing the square, factorizing, or using the quadratic formula.
 
-<div class="theorem-box">
-
-**Examples of problem solving techniques (Quadratics).**
-
-Factoring is the fastest method when it works:
-
-$$
-(x-3)(x+2)=0
-\quad\Longrightarrow\quad
-x=3\quad\text{or}\quad x=-2.
-$$
-
-Be careful not to divide by a variable expression unless you know it is nonzero. For example, dividing $$x^2=3x$$ by $$x$$ loses the solution $$x=0$$. Instead, move everything to one side:
-
-$$
-x^2-3x=0
-\quad\Longrightarrow\quad
-x(x-3)=0.
-$$
-
-Completing the square rewrites a quadratic as a perfect square:
-
-$$
-x^2+6x+5=0
-\quad\Longrightarrow\quad
-(x+3)^2=4.
-$$
-
-Then $$x+3=\pm 2$$, so $$x=-1$$ or $$x=-5$$.
-
-</div>
-
-The quadratic formula works for every quadratic, but often times it is very inefficient to use compared to the techniques shown above. The solutions to any quadratic come in the form of:
+As a reminder, the quadratic formula works for every quadratic, but often times it is very inefficient and time-consuming without a calculator. The solutions to any quadratic come in the form of:
 
 $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
-The discriminant $$b^2-4ac$$ tells you how many real roots the equation has:
+The **discriminant** $$b^2-4ac$$ tells you how many real roots the equation has:
 
 - $$b^2-4ac>0$$: two distinct real solutions.
 - $$b^2-4ac=0$$: one repeated real solution.
 - $$b^2-4ac<0$$: no real solutions, but two complex solutions.
 
-Vieta's formulas are also useful. If $$r_1$$ and $$r_2$$ are the roots of $$ax^2+bx+c=0$$, then
+We can also establish a relationship between the roots and the coeffiecients, known as Vieta's formulas. If $$r_1$$ and $$r_2$$ are the roots of $$ax^2+bx+c=0$$, then
 
 $$
 r_1+r_2=-\frac{b}{a},\qquad r_1r_2=\frac{c}{a}.
 $$
+
+<div class="theorem-box">
+
+**Extension.** Prove Vieta's formulas for a quadratic.
+
+</div>
 
 <div class="theorem-box">
 
@@ -220,11 +235,80 @@ $$
 
 </div>
 
----
+<div class="theorem-box">
+
+**Example.** Solve $$\left(x+\frac1x\right)^2-5\left(x+\frac1x\right)+6=0$$ over the reals.
+
+The original domain requires $$x\ne0$$. Set $$u=x+1/x$$. Then
+
+$$
+(u-2)(u-3)=0.
+$$
+
+For $$u=2$$, multiply $$x+1/x=2$$ by $$x$$ to get $$(x-1)^2=0$$, so $$x=1$$. For $$u=3$$, the equation becomes $$x^2-3x+1=0$$. Therefore
+
+$$
+x\in\left\{1,\frac{3-\sqrt5}{2},\frac{3+\sqrt5}{2}\right\}.
+$$
+
+All three values are nonzero and give either $$u=2$$ or $$u=3$$, so each satisfies the original equation.
+
+</div>
+
+### Polynomial equations
+
+A polynomial equation uses whole-number powers of the variable:
+
+$$
+a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0=0.
+$$
+
+You may have noticed that the previous two types of equations are polynomial equations with $$n=1$$ and $$n=2$$, respectively. To solve a polynomial, the usual first move is to put everything on one side and make the other side $$0$$. Then factor if possible. Every nonconstant polynomial with real coefficients factors over the reals into linear and irreducible quadratic factors, although those factors may be difficult to find and need not have rational coefficients.
+
+Common factoring patterns include:
+
+- Greatest common factor: $$x^3-4x=x(x^2-4)$$.
+- Difference of squares: $$x^2-9=(x-3)(x+3)$$.
+- Quadratic in form: $$x^4-5x^2+4=0$$.
+
+For a quadratic-in-form equation, substitute. If $$x^4-5x^2+4=0$$, let $$u=x^2$$. Then
+
+$$
+u^2-5u+4=0.
+$$
+
+After solving for $$u$$, substitute back and solve for $$x$$. Make sure to substitute $$x$$ back in to get the desired solution.
+
+:::key{name="Common factorization patterns"}
+- Common factor: $$ab+ac=a(b+c)$$.
+- Difference of squares: $$a^2-b^2=(a-b)(a+b)$$.
+- Perfect squares: $$a^2\pm2ab+b^2=(a\pm b)^2$$.
+- Difference of cubes: $$a^3-b^3=(a-b)(a^2+ab+b^2)$$.
+- Sum of cubes: $$a^3+b^3=(a+b)(a^2-ab+b^2)$$.
+- Sophie Germain's identity: $$a^4+4b^4=(a^2-2ab+2b^2)(a^2+2ab+2b^2)$$.
+:::
+
+If a degree-$$n$$ polynomial has roots $$r_1,\ldots,r_n$$, counted with multiplicity, its factorization over the complex numbers is
+
+$$
+a_n\prod_{i=1}^n(x-r_i)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_0.
+$$
+
+Matching coefficients gives **Vieta's formulas**:
+
+$$
+\sum_{i=1}^n r_i=-\frac{a_{n-1}}{a_n},\qquad
+\sum_{i<j}r_ir_j=\frac{a_{n-2}}{a_n},\qquad
+\prod_{i=1}^n r_i=(-1)^n\frac{a_0}{a_n}.
+$$
+
+In general, the sum of all products of roots with $$k$$ different indices is $$(-1)^k a_{n-k}/a_n$$. The alternating signs come from choosing $$-r_i$$ from exactly $$k$$ factors.
+
+// add an example problem
 
 ### Rational equations
 
-Rational equations contain variables in denominators. The first step is always domain restrictions: denominators cannot be $$0$$.
+Rational equations consist of two polynomials: one in the numerator, and one in the denominator. The first step is always domain restrictions: denominators cannot be $$0$$.
 
 For example, in $$\frac{x+2}{x-3}=\frac{5}{x-3}$$, we must have $$x\ne 3$$ before doing anything else.
 
@@ -239,43 +323,41 @@ For example, in $$\frac{x+2}{x-3}=\frac{5}{x-3}$$, we must have $$x\ne 3$$ befor
 Do not multiply by something like $$x-3$$ without remembering that $$x=3$$ was never allowed. That is how extraneous answers sneak in.
 :::
 
-### Polynomial equations
+<div class="theorem-box">
 
-A polynomial equation uses whole-number powers of the variable:
+**Example.** For every real parameter $$k$$, solve $$\dfrac{x^2-5x+6}{x^2-4}=k$$ over the reals.
 
-$$
-a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0=0.
-$$
-
-The usual first move is to put everything on one side and make the other side $$0$$. Then factor if possible.
-
-Common factoring patterns include:
-
-- Greatest common factor: $$x^3-4x=x(x^2-4)$$.
-- Difference of squares: $$x^2-9=(x-3)(x+3)$$.
-- Quadratic in form: $$x^4-5x^2+4=0$$.
-
-For a quadratic-in-form equation, substitute. If $$x^4-5x^2+4=0$$, let $$u=x^2$$. Then
+The original domain excludes $$x=-2,2$$. Factoring and canceling on that domain gives
 
 $$
-u^2-5u+4=0.
+\frac{x-3}{x+2}=k
+\quad\Longrightarrow\quad(1-k)x=3+2k.
 $$
 
-After solving for $$u$$, substitute back and solve for $$x$$. Do not stop at the substitution variable; the original question asked for $$x$$.
+If $$k=1$$, the last equation says $$0=5$$, so there is no solution. Otherwise, the candidate is $$x=(3+2k)/(1-k)$$. It can never equal $$-2$$, but it equals the excluded value $$2$$ when $$k=-1/4$$. Thus
 
----
+$$
+\begin{cases}
+x=(3+2k)/(1-k),&k\notin\{1,-1/4\},\\
+\text{no solution},&k\in\{1,-1/4\}.
+\end{cases}
+$$
+
+Canceling a factor simplifies the equation without restoring the hole in its original domain.
+
+</div>
 
 ### Absolute value equations
 
-Absolute value measures distance from $$0$$:
+The absolute value function is defined as the distance on the number line from $$0$$:
 
 $$
 \lvert x \rvert =\text{the distance between }x\text{ and }0.
 $$
 
-More generally, $$\lvert x-a \rvert$$ is the distance between $$x$$ and $$a$$. This distance interpretation is usually easier than memorizing cases.
+More generally, $$\lvert x-a \rvert$$ is the distance between $$x$$ and $$a$$.
 
-For $$a > 0$$:
+In general, for $$a > 0$$:
 
 $$
 \lvert u\rvert = a \quad \Longrightarrow \quad u = a \ \text{ or }\ u = -a
@@ -303,59 +385,29 @@ $$
 
 When an equation has several absolute values, break the number line at the values where the inside expressions equal $$0$$, solve on each interval, and check that each answer belongs to the interval where you found it.
 
----
+<div class="theorem-box">
 
-### Exponential equations
+**Example.** Solve $$\lvert3x-4\rvert=2x+1$$ over the reals.
 
-When the bases can be made the same, rewrite first:
-
-$$
-2^{x-3}=8^{x}
-\quad\Longrightarrow\quad
-2^{x-3}=(2^3)^x=2^{3x}.
-$$
-
-Since $$2^u$$ is one-to-one,
+First require $$2x+1\ge0$$, so $$x\ge-1/2$$. The two possible signs give
 
 $$
-x-3=3x.
+3x-4=2x+1\quad\text{or}\quad3x-4=-2x-1.
 $$
 
-In general, if $$a>0$$ and $$a\ne 1$$, then
+The candidates are $$x=5$$ and $$x=3/5$$. Both meet the sign condition and satisfy the original equation, so both are solutions.
 
-$$
-a^m=a^n\quad\Longrightarrow\quad m=n.
-$$
+</div>
 
-If the bases cannot be matched cleanly, isolate the exponential expression and use logarithms. Keep an eye on the domain: logarithms only accept positive inputs, and exponential bases must be positive and not equal to $$1$$ in the usual real-valued setting.
+<div class="theorem-box">
 
----
+**Example.** Solve $$\bigl\lvert\lvert x-1\rvert-2\bigr\rvert=x$$ over the reals.
 
-### Fractional exponents
+The right side must be nonnegative. For $$0\le x\le1$$, the left side is $$1+x$$, which cannot equal $$x$$. For $$1\le x\le3$$, it is $$3-x$$, giving $$x=3/2$$. For $$x\ge3$$, it is $$x-3$$, again impossible. Therefore the only solution is $$x=3/2$$.
 
-Fractional exponents are another way to write radicals:
+The breakpoints come from both levels of absolute value: $$x=1$$ for the inner expression and $$x=-1,3$$ for the outer expression. The restriction $$x\ge0$$ removes the negative breakpoint from the case analysis.
 
-$$
-x^{p/q}=\sqrt[q]{x^p}.
-$$
-
-For example,
-
-$$
-x^{1/2}=\sqrt{x},\qquad x^{2/3}=\sqrt[3]{x^2}.
-$$
-
-Even roots require nonnegative radicands in the real numbers. Odd roots allow negative radicands. This is why $$\sqrt{x-4}$$ requires $$x\ge 4$$, but $$\sqrt[3]{x-4}$$ does not.
-
-One important simplification is
-
-$$
-\sqrt{x^2}=\lvert x \rvert,
-$$
-
-not just $$x$$. The square root symbol means the nonnegative square root.
-
----
+</div>
 
 ### Radical equations
 
@@ -366,9 +418,7 @@ $$
 $$
 
 :::strategy
-The process is careful, not mysterious:
-
-1. Write the domain restrictions.
+1. Write the domain restrictions (e.g. square roots cannot have negative inputs).
 2. Isolate one radical.
 3. Raise both sides to the needed power.
 4. Repeat if another radical remains.
@@ -376,10 +426,44 @@ The process is careful, not mysterious:
 :::
 
 :::warning
-The check is not optional. Squaring both sides can create answers that solve the squared equation but not the original equation.
+The check is not optional. Squaring both sides can create answers that solve the squared equation but not the original equation, known as extraneous solutions.
 :::
 
-For example, if a step gives $$x-\sqrt{x}=20$$, then isolating and squaring may produce candidates. Each candidate must still be substituted back into the original radical equation.
+<div class="theorem-box">
+
+**Example.** Solve $$\sqrt{2x+7}-\sqrt{x-2}=3$$ over the reals.
+
+The domain is $$x\ge2$$. Isolate the first radical and square:
+
+$$
+2x+7=9+x-2+6\sqrt{x-2}
+\quad\Longrightarrow\quad x=6\sqrt{x-2}.
+$$
+
+Both sides are nonnegative on the domain, so squaring again is reversible there:
+
+$$
+x^2=36x-72
+\quad\Longrightarrow\quad x=18\pm6\sqrt7.
+$$
+
+Both candidates are at least $$2$$ and satisfy $$x=6\sqrt{x-2}$$. The preceding squared equation gives $$2x+7=(3+\sqrt{x-2})^2$$; both sides of the unsquared equality are nonnegative, so both candidates also satisfy the original equation. The solutions are $$18-6\sqrt7$$ and $$18+6\sqrt7$$.
+
+</div>
+
+<div class="theorem-box">
+
+**Example.** Solve $$\sqrt{x+2\sqrt{x-1}}+\sqrt{x-2\sqrt{x-1}}=4$$ over the reals.
+
+Set $$t=\sqrt{x-1}\ge0$$, so $$x=t^2+1$$. The outer radicands become $$(t+1)^2$$ and $$(t-1)^2$$. Therefore
+
+$$
+t+1+\lvert t-1\rvert=4.
+$$
+
+For $$0\le t\le1$$, the left side is $$2$$, so there is no solution. For $$t\ge1$$, it is $$2t$$, giving $$t=2$$ and $$x=5$$. Checking the original radicals gives $$3+1=4$$, so $$x=5$$ is the only solution.
+
+</div>
 
 ---
 
@@ -389,7 +473,7 @@ For example, if a step gives $$x-\sqrt{x}=20$$, then isolating and squaring may 
 
 Solving inequalities feels like solving equations, but the answer is usually an interval or a union of intervals instead of a single number.
 
-The key rule: multiplying or dividing by a negative number reverses the inequality sign:
+When multiplying or dividing by a negative number, we will always reverse the inequality sign. For example,
 
 $$
 -2x<8
@@ -403,8 +487,6 @@ Compound inequalities describe overlaps or unions:
 - $$x<-2$$ or $$x>4$$ means either interval works.
 
 Graphing on a number line is often the cleanest way to avoid mistakes. Open circles go with $$<$$ and $$>$$; closed circles go with $$\le$$ and $$\ge$$.
-
----
 
 ### Absolute value inequalities
 
@@ -453,8 +535,6 @@ $$
 
 If the absolute value expression is compared to a negative number, pause. Since absolute value is never negative, statements like $$\lvert u \rvert <-3$$ have no solution.
 
----
-
 ### Polynomial inequalities
 
 Polynomial inequalities ask where a polynomial is positive or negative:
@@ -475,8 +555,6 @@ Multiplicity matters. A simple root usually changes the sign. An even-multiplici
 
 For example, $$(x-1)^2(x+3)<0$$ has critical numbers $$-3$$ and $$1$$. The squared factor is never negative and does not change sign at $$x=1$$, so the sign behavior is controlled mostly by $$x+3$$.
 
----
-
 ### Rational inequalities
 
 Typical form: $$\dfrac{P(x)}{Q(x)} > 0$$, $$\ge 0$$, $$< 0$$, or $$\le 0$$ (strict vs non-strict matters at zeros of the denominator).
@@ -495,8 +573,6 @@ The method is similar to polynomial inequalities, with one major warning: denomi
 :::warning
 Do not multiply both sides by the denominator unless you already know its sign. If the denominator could be positive or negative, multiplying by it may or may not reverse the inequality, which is exactly the problem the sign chart avoids.
 :::
-
----
 
 ### Radical inequalities
 
@@ -550,6 +626,18 @@ which simplifies back to $$y=x^3$$.
 **Extension.** If a graph has both $$x$$-axis and $$y$$-axis symmetry, does it necessarily have origin symmetry? If a graph has origin symmetry, does it necessarily have $$x$$-axis and $$y$$-axis symmetry?
 
 </div>
+
+---
+
+:::equations
+| Tool | Formula or condition |
+| --- | --- |
+| Distance and midpoint | $$d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$$; $$M=((x_1+x_2)/2,(y_1+y_2)/2)$$ |
+| Quadratic formula | $$x=(-b\pm\sqrt{b^2-4ac})/(2a)$$, $$a\ne0$$ |
+| Vieta's formulas | $$\sum_{i_1<\cdots<i_k}r_{i_1}\cdots r_{i_k}=(-1)^k a_{n-k}/a_n$$ |
+| Absolute value | $$\lvert u\rvert=a\iff u=\pm a$$, for $$a\ge0$$ |
+| Domain checks | Denominators nonzero; even-root radicands nonnegative; check after squaring |
+:::
 
 ---
 
@@ -1369,5 +1457,34 @@ Since $$(1,1)$$ works, every pair generated by the recurrence works. The descent
 $$
 \boxed{\text{All positive integer solutions are }(1,1),(1,2),(2,1),(2,5),(5,2),(5,13),(13,5),\ldots}
 $$
+:::
+::::
+
+::::problem
+17. Determine every real $$k$$ for which $$x^4-4x^3-x^2+10x+k=0$$ has four distinct real roots. Explain why a positive discriminant after substitution is necessary but insufficient by itself.
+
+:::solution
+Set $$u=x^2-2x=(x-1)^2-1$$, so real $$x$$ requires $$u\ge-1$$. The equation becomes
+
+$$
+u^2-5u+k=0.
+$$
+
+Four distinct real $$x$$ values require two distinct real $$u$$ roots, each strictly greater than $$-1$$. A root $$u=-1$$ gives only $$x=1$$, and a root below $$-1$$ gives no real $$x$$.
+
+The discriminant condition is $$25-4k>0$$. The smaller root must also satisfy
+
+$$
+\frac{5-\sqrt{25-4k}}2>-1
+\quad\Longleftrightarrow\quad\sqrt{25-4k}<7.
+$$
+
+Together these give
+
+$$
+-6<k<\frac{25}{4}.
+$$
+
+Conversely, every parameter in this interval gives two distinct $$u$$ roots greater than $$-1$$, each producing two distinct values $$x=1\pm\sqrt{u+1}$$. Thus the condition is sufficient as well as necessary.
 :::
 ::::

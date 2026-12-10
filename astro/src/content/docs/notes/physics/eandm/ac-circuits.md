@@ -263,6 +263,16 @@ For ideal parallel branches, at $$\omega_0=1/\sqrt{LC}$$ the capacitor and induc
 
 ## Switching transients versus steady state
 
+### Free oscillation in an LC or RLC circuit
+
+An initially charged capacitor can drive current through an inductor without an AC source. As the capacitor discharges, energy moves into the inductor’s magnetic field. Current persists through the zero-charge point and charges the capacitor to the opposite polarity. With $$i=dq/dt$$ in the direction that increases the reference plate charge, the source-free loop law is
+
+$$
+L\ddot q+R\dot q+\frac qC=0.
+$$
+
+When $$R=0$$, the motion is simple harmonic at $$1/\sqrt{LC}$$ and $$q^2/(2C)+Li^2/2$$ is constant. With resistance, that stored energy decreases at rate $$Ri^2$$. For $$R<2\sqrt{L/C}$$ the amplitude decays as $$e^{-Rt/(2L)}$$ and the angular frequency is $$\sqrt{1/(LC)-(R/2L)^2}$$. At or above the threshold, the natural response ceases to oscillate.
+
 A sinusoidal particular solution does not generally satisfy an initially uncharged capacitor or an assigned initial inductor current. The complete response is
 
 $$
@@ -442,6 +452,8 @@ For full-wave rectification $$f_{\text{ripple}}=2f$$; for half-wave it is $$f$$.
 
 ## Frequency response and filters
 
+A rectifier may use two bypass capacitors with a series inductor between them, forming a **pi filter**. The first capacitor supplies the load between rectified voltage peaks. The inductor presents higher impedance to faster current changes, and the second capacitor shunts remaining ripple. A resistor can replace the inductor in a simpler design at the cost of a DC voltage drop and power dissipation.
+
 A circuit’s **transfer function** compares output and input phasors at the same frequency:
 
 $$
@@ -555,6 +567,7 @@ At frequency $$f$$, for a fixed loop shape, $$P_{\text{hyst}}=fW_{\text{cycle}}$
 | Parallel RLC | $$Y=1/R+j(\omega C-1/(\omega L))$$ | Ideal separate parallel branches |
 | Ideal resonance | $$\omega_0=1/\sqrt{LC}$$ | Topology determines whether source current is maximal or minimal |
 | RC transient | $$q=q_{\text{ss}}+Ae^{-t/(RC)}$$ | $$A$$ fixed by initial charge |
+| Free series RLC | $$L\ddot q+R\dot q+q/C=0$$ | Oscillates only if $$R<2\sqrt{L/C}$$ |
 | Average power | $$P=V_{\text{rms}}I_{\text{rms}}\cos\phi$$ | Sinusoidal voltage and current |
 | Complex power | $$S=\widetilde V\widetilde I^*=P+jQ$$ | RMS phasors; insert factor $$1/2$$ for peak phasors |
 | Ideal transformer | $$V_2/V_1=N_2/N_1,\quad I_2/I_1=N_1/N_2$$ | Amplitude ratios, negligible losses and magnetizing current |

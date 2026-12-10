@@ -5,28 +5,19 @@ sidebar:
   order: 3
 ---
 
-## Timeline and turning points
-
-| Date | Development | Why it matters |
-| --- | --- | --- |
-| 1754–1763 | French and Indian War | Britain's victory creates new territorial and financial problems |
-| 1765 | Stamp Act | Direct taxation produces coordinated colonial resistance |
-| 1775 / 1776 | Fighting begins / independence declared | Resistance to imperial policy becomes a war for independence |
-| 1777 / 1781 | Saratoga / Yorktown | French assistance and the defeat at Yorktown make independence possible |
-| 1783 | Treaty of Paris | Britain recognizes U.S. independence |
-| 1787–1788 | Constitution drafted and ratified | A stronger federal system replaces the Articles of Confederation |
-| 1791 | Bill of Rights ratified | Amendments protect specified liberties and reserved powers |
-| 1800 | Jefferson wins the presidency | Power passes between rival political parties |
-
----
-
 ## The French and Indian War and the imperial crisis
+
+In the early 1750s, several governments laid claim to the country drained by the Ohio River. Virginia investors saw land they could survey and sell. French officials saw a route that connected Canada with the Mississippi valley. Native communities living and trading in the region had their own reasons to oppose permanent claims by either empire. Forts mattered because they gave an army a place to draw supplies and gave traders a protected point of exchange. As each empire tried to secure those advantages, overlapping claims that had been negotiable became harder to settle without force.
+
+Victory in 1763 created obligations whose costs would keep coming long after the peace celebrations. Britain had acquired territory to defend, garrisons to supply, and relationships with Native nations to repair. Colonial assemblies, which had raised money during the war, expected to retain control over local taxation. British officials concluded that the colonies should help finance their defense on terms set in London. The immediate controversy was about revenue, but any new method of collecting it put the location of political authority in dispute.
 
 The **French and Indian War** began as a struggle over the Ohio Valley and became part of the global Seven Years' War. Britain and France relied on Native alliances; Native nations chose partners according to their own territorial and political interests.
 
 Britain's victory in 1763 removed France as a major mainland rival in eastern North America. Britain gained Canada and French claims east of the Mississippi, except New Orleans, while Spain received Louisiana west of the river and New Orleans. Spain ceded Florida to Britain.
 
-Victory also left Britain with debt and the cost of managing an enlarged empire. British leaders believed colonists should help pay for their own defense. Many colonists believed their wartime service entitled them to greater autonomy and access to western land.
+The war also helped end **salutary neglect**, the uneven enforcement of imperial trade rules that had allowed colonial assemblies and merchants considerable practical independence. Britain sought more reliable customs revenue and closer administration after 1763. Colonists accustomed to managing local affairs could experience that reform as a loss of established liberties.
+
+Many colonists expected their wartime service to bring greater access to western land. Native nations had their own expectations for the postwar settlement, especially where the new boundaries threatened their control of trade and territory.
 
 **Pontiac's War** demonstrated Native resistance to British expansion. The **Proclamation of 1763** attempted to limit colonial settlement west of the Appalachian Mountains. Colonists who wanted land saw the restriction as an obstacle, while Britain viewed it as a way to reduce conflict and expense.
 
@@ -48,60 +39,59 @@ Britain expected greater colonial contributions after an expensive victory. Colo
 
 ---
 
-## From protest to independence
+## Road to the Revolution
 
-### Taxes and representation
+### Taxes, resistance, and representation
 
-Colonists argued that Parliament could not tax them without their consent through elected representatives. Parliament defended **virtual representation**, claiming its members represented the interests of all British subjects, including those who could not vote for them.
+Britain wanted colonists to help cover the debt and ongoing military costs of the French and Indian War. Parliament defended **virtual representation**, claiming that its members represented all British subjects. Colonists argued that taxes required consent through their own elected representatives. This disagreement over who could authorize taxation persisted even when particular taxes were repealed.
 
-| British measure | Purpose or effect | Colonial response |
-| --- | --- | --- |
-| Sugar Act, 1764 | Raises revenue and strengthens customs enforcement | Merchants resist tighter regulation |
-| Stamp Act, 1765 | Taxes printed materials | Stamp Act Congress, boycotts, and intimidation of stamp distributors |
-| Declaratory Act, 1766 | Asserts Parliament's authority after Stamp Act repeal | Leaves the constitutional dispute unresolved |
-| Townshend duties, 1767 | Taxes selected imports | Renewed nonimportation and protests |
-| Tea Act, 1773 | Helps the East India Company sell tea while retaining the tea tax | Boston Tea Party challenges the arrangement |
-| Coercive Acts, 1774 | Punishes Massachusetts after the Tea Party | Colonies coordinate through the First Continental Congress |
+The **Sugar Act of 1764** reduced the formal duty on foreign molasses but strengthened enforcement to collect revenue that smuggling had often avoided. Merchants objected to customs restrictions and vice-admiralty proceedings without local juries. The **Currency Act of 1764** restricted colonial paper money, worsening concerns about exchange and debt payments. Together, these measures brought imperial reform into everyday commercial life.
 
-The **Sons of Liberty**, colonial newspapers, and **committees of correspondence** helped organize opposition. Women participated through boycotts and the production of homespun cloth. Resistance depended on everyday economic choices as well as elite political arguments.
+The **Stamp Act of 1765** taxed printed materials, including legal papers and newspapers. Its reach brought lawyers, printers, merchants, and other colonists into the dispute. The **Stamp Act Congress** coordinated constitutional objections, while the **Sons of Liberty** and crowds pressured stamp distributors to resign. Nonimportation hurt British merchants, giving them reasons to lobby for repeal. Parliament repealed the tax in 1766 but simultaneously passed the **Declaratory Act**, asserting authority to legislate for the colonies in all cases. Resistance won a practical concession without resolving the constitutional question.
 
-The **Boston Massacre** in 1770 became a powerful propaganda symbol. The **Boston Tea Party** in 1773 and Britain's response made compromise harder.
+The **Quartering Act of 1765** required colonial assistance in supplying and housing troops through specified arrangements; describing it as a universal requirement to lodge soldiers in occupied private homes is misleading. Colonists disputed both its expense and the authority behind an army stationed among them.
 
-### Resistance as a political and economic movement
+The **Townshend duties of 1767** taxed imports including glass, paper, paint, and tea. Some revenue could pay royal officials, reducing their dependence on colonial assemblies. Renewed boycotts and tensions over enforcement led Britain to station troops in Boston. The **Boston Massacre of 1770** then became a powerful propaganda symbol of military coercion. Parliament repealed most Townshend duties but retained the tea duty as a claim of authority. The remaining tea tax kept the constitutional dispute alive.
 
-The **Stamp Act Congress** brought delegates from several colonies together to coordinate arguments against taxation. Boycotts then applied economic pressure to British merchants, who had reasons to lobby for repeal. Colonial resistance could succeed when it made imperial policy costly for influential people in Britain, not only when protesters convinced Parliament on constitutional principle.
+The **Tea Act of 1773** helped the East India Company sell tea while retaining that tax. It could lower the legal price, but accepting the arrangement still meant accepting Parliament's tax and a privileged commercial position that threatened colonial merchants. The **Boston Tea Party** destroyed the tea rather than allowing its sale. The protest targeted authority as much as price.
 
-Nonimportation also created a test of loyalty within colonial communities. Merchants who continued importing could face public criticism, while consumers were encouraged to forgo British goods. Women who organized household consumption and produced cloth played a political role even though they did not vote in colonial assemblies. The boundary between private household work and public protest became less clear.
+Britain responded with the **Coercive Acts of 1774**, closing Boston's port and restricting Massachusetts self-government. Intended to isolate Massachusetts, the measures instead convinced other colonies that their own institutions might be next. The **First Continental Congress** coordinated a response and supported wider economic resistance. Many colonists grouped the separate **Quebec Act** with the **Intolerable Acts** because it enlarged Quebec into disputed western lands and protected Catholic practice. The Quebec Act was not itself a punishment for the Tea Party.
 
-Protest was not always peaceful or universally supported. Crowds threatened officials and destroyed property, while some colonists feared that resistance would destabilize social order. Wealthy critics of Parliament could support constitutional protest yet worry about popular movements they could not fully control.
-
-The Tea Act illustrates why the conflict cannot be reduced to high prices. The measure could make legally imported tea cheaper, but accepting it still meant accepting a parliamentary tax and a privileged commercial arrangement. The Tea Party targeted a claim of authority as much as a consumer expense.
-
-Britain intended the Coercive Acts to isolate Massachusetts and restore obedience. Instead, many other colonists feared that the same treatment could be used against them. Punishing one colony encouraged broader solidarity, a result opposite to the policy's intended effect.
+Resistance relied on newspapers, **committees of correspondence**, and everyday choices. Women organized consumption and produced homespun cloth, making household work part of political protest. Merchants who continued importing could face public criticism. Crowds also threatened officials and destroyed property, so some opponents of Parliament feared that popular resistance might undermine social order. Constitutional protest did not mean agreement over every tactic.
 
 :::warning
-Distinguish an event's purpose from its outcome. A law meant to restore order can widen resistance, and a commercial concession can intensify a constitutional dispute.
+Distinguish a policy's purpose from its outcome. Commercial relief could sharpen a dispute about authority, while punishment intended to restore obedience could encourage intercolonial solidarity.
 :::
 
-### The decision to separate
+### Ideas and the politics of independence
 
-Fighting began at **Lexington and Concord** in April 1775, but independence was not yet a universal goal. The **Olive Branch Petition** still sought reconciliation. Thomas Paine's **Common Sense** in 1776 attacked monarchy and made separation seem both reasonable and necessary.
+The **First Great Awakening** had encouraged some colonists to question established religious authorities and to choose among competing preachers. Its shared revival networks crossed colonial boundaries. This experience could support habits of questioning authority, but revivalism did not automatically produce political rebellion, and religious communities divided over independence.
 
-The **Declaration of Independence** justified separation through natural rights, consent of the governed, and a list of grievances against the king. It drew on Enlightenment ideas and earlier traditions of resistance to arbitrary power.
+The **Enlightenment** supplied more direct arguments about government. **John Locke** described natural rights and government based on consent, with resistance justified when rulers violated their trust. Colonial writers adapted these ideas to disputes over taxation and representation. They also drew on British constitutional traditions and republican fears of corruption and concentrated power.
+
+A growing **print culture** spread these arguments beyond formal institutions. Newspapers, pamphlets, and readers sharing texts in taverns or public gatherings connected local grievances to an imperial dispute. **Benjamin Franklin's** work as a printer and his efforts at intercolonial cooperation illustrate how information networks helped people imagine shared interests. His later diplomacy also connected the independence movement to foreign support.
+
+In **Common Sense (1776)**, **Thomas Paine** used accessible language to attack hereditary monarchy and argue that reconciliation would keep America tied to Britain's conflicts. Earlier resistance had often blamed ministers while professing loyalty to the king. Paine challenged that distinction and made a republic independent of monarchy seem possible. Print amplified an argument whose appeal also depended on the fighting and the failure of reconciliation.
+
+---
+
+## The decision to separate
+
+The sequence from the First Continental Congress to the Declaration of Independence took nearly two years. Delegates who met in 1774 could agree on a boycott and a defense of colonial rights while disagreeing about the future of the empire. Fighting in Massachusetts the following spring forced Congress to organize an army even as some delegates continued to seek reconciliation. By 1776, the Crown's response and the costs of war made it harder to imagine returning to the old relationship. Independence also gave Congress a basis for asking other governments to recognize and support an American state.
+
+That change altered the language of the dispute. A protest against parliamentary taxation could begin with the rights of British subjects. A declaration that a new government could legitimately take the place of the old one needed a broader explanation. The Declaration located legitimate power in consent and justified separation by presenting a record of grievances against the king. Its general claims could be invoked later by people whose rights Congress had little intention of securing in 1776.
+
+British troops trying to seize colonial military supplies met armed resistance at **Lexington and Concord** in April 1775. Fighting began before most colonists had accepted independence. At **Bunker Hill** in June, British troops took the position but suffered heavy casualties, demonstrating both colonial resistance and the cost of suppressing it.
+
+The **Second Continental Congress**, first meeting in May 1775, coordinated the war effort, created the Continental Army, and appointed **George Washington** as commander. Congress had to support an armed struggle while delegates still disagreed over whether its purpose was reconciliation or separation.
+
+The **Olive Branch Petition** of July 1775 sought reconciliation with George III. The king refused to receive it, and his declaration that the colonies were in rebellion weakened the argument that loyalty to the monarch could preserve colonial rights. Continued fighting, British military measures, and Paine's **Common Sense** made separation more persuasive during 1776.
+
+Congress voted for independence on **July 2, 1776**, then adopted the **Declaration of Independence** on **July 4**. Drafted chiefly by **Thomas Jefferson** and revised by Congress, it justified separation through natural rights, consent of the governed, and grievances against the king. The document defended a political decision already made; its equality claims later gave excluded groups language for challenging the new republic.
 
 :::warning
 Do not assume everyone who opposed a tax supported independence. Positions changed as violence escalated, reconciliation failed, and the costs of remaining in the empire became clearer.
 :::
-
-### Natural rights and the meaning of consent
-
-Enlightenment arguments held that government existed to secure rights rather than simply reflect a monarch's inherited entitlement. If a government repeatedly violated that purpose, its people could claim a right to alter or replace it. The Declaration applied this reasoning to separation from Britain and presented the colonies' grievances to an international audience.
-
-The language was universal, but the political community imagined by many revolutionary leaders was limited. Enslaved people, women, and Native nations could use the same language to expose contradictions that white male leaders did not resolve. The significance of revolutionary ideas lies partly in the claims they made available to people excluded from immediate power.
-
-Paine made republican arguments accessible to a broad audience by attacking hereditary monarchy directly. This shifted the debate from whether a particular king had behaved badly to whether monarchy itself made sense. Independence became easier to imagine when political loyalty no longer depended on the hope of finding a better monarch.
-
-The Declaration also served practical diplomatic purposes. Foreign powers could more readily ally with a state claiming independence than with colonists merely demanding changes in British policy. Ideology and international strategy therefore worked together.
 
 ---
 
@@ -111,7 +101,15 @@ Britain possessed a powerful navy, an experienced army, and substantial resource
 
 **George Washington** kept the Continental Army together despite shortages and defeats. Victory did not require winning every battle; the army had to survive long enough to make British control too costly.
 
-The American victory at **Saratoga** in 1777 helped secure a formal alliance with France. French money, troops, and naval power were decisive. At **Yorktown** in 1781, American and French forces trapped Cornwallis while the French fleet blocked escape by sea. The **Treaty of Paris of 1783** recognized independence and U.S. territory extending to the Mississippi River.
+### Battles, leaders, and turning points
+
+British victories around New York in 1776 forced Washington to retreat, and preserving the Continental Army became more urgent than defending particular cities. The winter victories at **Trenton and Princeton** gave soldiers and supporters reasons to believe the army could endure. A year later the winter at **Valley Forge** made the demands of keeping an army in the field visible in shortages of food, clothing, and equipment. **Baron von Steuben's** training helped make the army a more disciplined force while Washington worked to hold it together.
+
+The defeat of **John Burgoyne's** army at **Saratoga** in 1777 changed what French officials could expect from an alliance. A government considering intervention against Britain had evidence that the rebel army could defeat a major British force. After the formal alliance in 1778, American forces gained access to resources and naval power that could alter campaigns far from the original victory. Meanwhile, in the South, **Nathanael Greene** made it costly for the British to turn success in particular engagements into control of the countryside.
+
+At **Yorktown** in 1781, Washington and forces under **Rochambeau** concentrated against Cornwallis after **Lafayette** had helped contain him in Virginia. **De Grasse's** fleet helped close off British reinforcement and escape by sea. The resulting surrender changed the prospects for continued British operations on the mainland. The **Treaty of Paris of 1783** recognized U.S. independence and its claims extending west to the Mississippi. Native nations whose lands lay within those boundaries had never consented to the transfer.
+
+French money, troops, and naval power were decisive. **Lafayette** served as a French officer in the American cause and helped hold British forces in Virginia before Yorktown. **Nathanael Greene** preserved resistance in the South through maneuver and attrition: even a British tactical victory could cost men and supplies that Britain struggled to replace. Greene's southern command helped undermine Britain's campaign.
 
 ### How the Patriots sustained resistance
 
@@ -129,13 +127,21 @@ Lord Dunmore's 1775 proclamation offered freedom to certain enslaved people belo
 
 Other Black people served the Patriot side, seeking freedom, pay, or recognition. Choices depended on location, military access, family needs, and the promises available. Patriot and British definitions of liberty were less important to someone escaping slavery than the practical question of which route offered a better chance of freedom.
 
+The options available to enslaved people varied sharply by place and timing. In Virginia in 1775, royal governor **Lord Dunmore** offered freedom to enslaved men held by rebels who could leave and serve the Crown. Freedom seekers risked retaliation, separation from their families, and sickness in British camps. Britain later made a broader offer to people fleeing rebel slaveholders. When British forces evacuated New York in 1783, officials recorded thousands of Black evacuees. Some went to Nova Scotia, where freedom did not guarantee adequate land or equal treatment. Military service and flight allowed people to make claims on both armies, and the prospects for securing those claims changed as forces advanced and withdrew.
+
+### Wartime participation and postwar treatment
+
+For enslaved people, joining either side could offer a route toward freedom, but promises were uneven and often limited by the interests of enslavers. Thousands escaped during the war. Some Black Loyalists evacuated with British forces to places such as Nova Scotia, while others remained enslaved or faced reenslavement. Northern gradual emancipation expanded after independence, but slavery and racial discrimination persisted.
+
+Women maintained households, farms, and businesses, supplied armies, and sometimes served as nurses, camp workers, or disguised soldiers. These responsibilities demonstrated political and economic capacity without producing equal citizenship after the war. **Republican motherhood** later promoted women's education while tying their public significance largely to raising citizens.
+
+Loyalists faced intimidation, confiscation, and exclusion during the conflict. Many left for Canada, Britain, or other British territories, while others stayed and eventually reentered local society. Treaty provisions urging restitution did not ensure that every confiscated property was returned. The Revolution was also a civil conflict within communities and families.
+
 ### A divided population
 
-- **Patriots** supported independence, though they differed over the future republic.
-- **Loyalists** remained attached to Britain for political, economic, religious, or personal reasons.
-- **Enslaved people** pursued freedom through escape and service to either side when opportunities arose. British offers of freedom were limited and tied to military needs.
-- **Native nations** often viewed a British victory as the better chance to limit settler expansion, but communities made different choices and sometimes split internally.
-- **Women** maintained farms and businesses, supplied armies, and sometimes participated directly in military activity.
+Independence divided neighbors who had previously understood themselves as British subjects. **Patriots** supported separation but differed over how authority should be distributed in the republic. **Loyalists** could remain attached to Britain for reasons of political principle, economic interest, faith, or family. Enslaved people weighed different prospects. Some escaped or sought military service on either side where it offered an opening for freedom. British offers were tied to military needs and applied only under particular conditions.
+
+Native nations also had to judge what the success of one army would mean for their communities. Some considered Britain more likely to limit settler expansion, while others chose different alliances, and the conflict divided some nations internally. Women maintained farms and businesses, found supplies for armies, and sometimes participated directly in military activity. Their work sustained a war whose political settlement gave them little formal power.
 
 :::note
 The peace settlement transferred imperial claims without securing Native consent. Independence expanded U.S. claims to western land while threatening Native sovereignty.
@@ -143,7 +149,7 @@ The peace settlement transferred imperial claims without securing Native consent
 
 ---
 
-## Revolutionary ideals and their limits
+## Republican ideology
 
 **Republicanism** held that legitimate government depended on the people and required civic virtue rather than hereditary monarchy. State constitutions expanded participation in some places, but property requirements and other exclusions remained.
 
@@ -173,6 +179,14 @@ For Native nations, American independence often meant a stronger settler state s
 Compare political authority, legal rights, and everyday conditions separately. The replacement of monarchy was a major political change even where property relations, gender hierarchy, or racial exclusion continued.
 :::
 
+### Atlantic revolutions and national culture
+
+American independence helped spread arguments about rights and representative government, but later revolutions developed from their own local conditions. The **French Revolution**, beginning in 1789, challenged monarchy and inherited privilege. The **Haitian Revolution**, beginning in 1791 in the French colony of Saint-Domingue, made enslaved people's freedom central to a struggle that also involved colonial rule, race, and international warfare. **Toussaint Louverture** became a major leader; Haiti achieved independence in 1804 after further fighting under other leaders.
+
+Haiti exposed a contradiction in white Americans' celebration of liberty: many feared a successful revolution against slavery. The conflict also contributed to France's loss of interest in a large American empire and thus to the circumstances surrounding the Louisiana Purchase. The revolutions were connected without sharing an identical program or outcome.
+
+A new republic also developed public images of national identity. **Charles Willson Peale's** portraits of Washington and **John Trumbull's** depictions of revolutionary events encouraged reverence for leaders and founding moments. Classical architectural forms associated republican America with the ancient world. Such images are interpretations created for later audiences, not photographic records of the events they depict.
+
 ---
 
 ## The Articles of Confederation
@@ -183,8 +197,7 @@ Congress could conduct diplomacy and war, but it could not directly tax individu
 
 The Confederation nevertheless established important western policies:
 
-- **Land Ordinance of 1785:** Created a survey system for organizing and selling western land.
-- **Northwest Ordinance of 1787:** Established a process for territorial government and statehood and prohibited slavery in the Northwest Territory.
+With the **Land Ordinance of 1785**, Congress instituted a survey system that made western land easier to divide and sell. The **Northwest Ordinance of 1787** established territorial government, provided a path to statehood, and barred slavery in the Northwest Territory. Congress could thereby offer settlers and investors rules for the disposition of land even as it struggled to secure money from the states.
 
 These measures encouraged expansion, but they treated Native lands as territory available for U.S. settlement.
 
@@ -204,23 +217,22 @@ Shays' Rebellion brought these economic pressures into view. Farmers who faced f
 
 ## The Constitution and ratification
 
+The disagreement over ratification was shaped by the experience of governing during and after the war. Soldiers and suppliers had received promises of payment from institutions with little power to collect revenue. Merchants had to operate under commercial rules that varied from state to state. The framers proposed giving Congress authority to tax and regulate interstate commerce, which would allow a national government to act directly where the Confederation had depended on requests to states. That change made the new government more capable of paying obligations. It also gave distant officials powers that opponents feared could be used against their communities.
+
+Ratification took place through state conventions, where the promise of amendments could influence delegates who accepted the need for a stronger union but worried about personal liberties. The eventual **Bill of Rights** placed explicit limits on federal power. The balance between that protection and the new government's capacity remained open to dispute. Arguments over Hamilton's bank and the Sedition Act would soon bring both sides of the settlement into national politics.
+
 The **Constitutional Convention** of 1787 replaced the Articles with a system combining national authority, state governments, and limits on power.
 
-| Principle or compromise | Meaning |
-| --- | --- |
-| Federalism | Power is divided between national and state governments |
-| Separation of powers | Legislative, executive, and judicial functions belong to different branches |
-| Checks and balances | Each branch can restrain actions of the others |
-| Great Compromise | Population-based representation in the House; equal state representation in the Senate |
-| Three-Fifths Compromise | Three-fifths of the enslaved population counts for representation and direct taxation |
-| Slave-trade compromise | Congress cannot prohibit the international slave trade before 1808 |
+The delegates designed a system of **federalism**, dividing authority between the national and state governments. At the national level they separated legislative, executive, and judicial functions and gave each branch ways to restrain the others. Congress could pass a bill, for instance, but a presidential veto forced its supporters to assemble a larger majority if they wanted it to become law. These checks addressed the fear that any institution able to act without opposition could eventually abuse its authority.
+
+The problem of representation cut across the debate about national power. Under the **Great Compromise**, population determined representation in the House while every state had equal representation in the Senate. Slavery created a second dispute about who would count toward a state's population. The **Three-Fifths Compromise** counted three-fifths of the enslaved population for representation and direct taxation, giving slaveholding states additional seats and electoral votes without giving enslaved people a political voice. Another concession prevented Congress from forbidding the importation of enslaved people into states existing at the founding before 1808. These provisions helped win agreement from slaveholding states and gave them tools to defend slavery within the new government.
 
 The Three-Fifths Compromise increased slaveholding states' political power without giving enslaved people political rights. The Constitution also required the return of people escaping from slavery.
 
 **Federalists** supported ratification and argued that a stronger republic could manage conflict and protect the union. **Anti-Federalists** feared concentrated power and the absence of explicit protections for individual liberties. Promises to add a bill of rights helped secure ratification.
 
 :::warning
-The Constitution did not abolish slavery or automatically end the international slave trade in 1808. It permitted Congress to prohibit that trade beginning in 1808; Congress then passed legislation to do so.
+The Constitution did not abolish slavery or automatically end the international slave trade in 1808. It protected importation into the states existing at the founding from congressional prohibition until 1808. Congress passed the national importation ban in 1807, effective January 1, 1808; this did not end the domestic slave trade or all illegal overseas trafficking.
 :::
 
 ### Representation, power, and compromise
@@ -247,14 +259,15 @@ Federalists in the ratification debate and the later Federalist Party overlapped
 
 **Alexander Hamilton** proposed federal assumption of state debts, reliable repayment of national debt, and a national bank. He wanted public credit and economic development to strengthen the federal government. **Thomas Jefferson** and **James Madison** feared that these policies favored financiers and concentrated power.
 
-| Federalists | Democratic-Republicans |
-| --- | --- |
-| Supported Hamilton's financial program | Opposed much of Hamilton's program |
-| Favored a stronger national government | Emphasized limited federal authority and agrarian independence |
-| Drew support from many merchants and commercial centers | Drew support from many southern and western farmers and planters |
-| Generally favored stable relations with Britain | Often sympathized with revolutionary France |
+The **Federalists** drew support from many merchants and commercial centers likely to benefit from a national bank, reliable credit, and a stronger central government. They generally favored stable relations with Britain, whose trade remained important to American merchants. The **Democratic-Republicans** attracted many southern and western farmers and planters. They opposed much of Hamilton's program, emphasized agrarian independence and limited federal authority, and often sympathized with revolutionary France. Domestic and foreign disputes could sharpen each other. A merchant who valued access to British markets had an additional reason to oppose a policy that placed American commerce at risk in the name of solidarity with France.
 
 The **Whiskey Rebellion** in 1794 tested federal taxation. Washington mobilized troops to enforce the law, contrasting the new government's capacity with the Confederation's weakness.
+
+### Elections and the Electoral College
+
+The Constitution gave each state electors equal in number to its representatives and senators. It left the method of choosing electors to state legislatures; a uniform nationwide popular-vote system was not part of the original arrangement. Likewise, senators were originally selected by state legislatures, while eligible voters chose members of the House.
+
+These arrangements balanced popular participation with safeguards favored by people who distrusted direct democracy. Modern winner-take-all practices should not be projected backward as an unchanging constitutional requirement. The tie in 1800 exposed a weakness in the original method, leading the Twelfth Amendment to separate electoral votes for president and vice president.
 
 ### Why the bank produced a constitutional dispute
 
@@ -268,11 +281,13 @@ The Whiskey Rebellion exposed the unequal local effects of national policy. Farm
 
 ### Neutrality and civil liberties
 
-Washington sought neutrality in European war. **Jay's Treaty** eased tensions with Britain but angered critics who thought it conceded too much. **Pinckney's Treaty** with Spain secured navigation of the Mississippi and access to New Orleans. The **Treaty of Greenville**, following the Battle of Fallen Timbers, forced major Native land cessions in the Ohio region.
+Washington sought neutrality during the European war. That policy soon put federal officials at odds with American supporters of France and left the administration negotiating with both Britain and Spain for access to trade. On the western frontier, the **Treaty of Greenville**, following the Battle of Fallen Timbers, forced major Native land cessions in the Ohio region.
 
-Under John Adams, the **XYZ Affair** increased hostility toward France and contributed to an undeclared naval conflict. The **Alien and Sedition Acts** restricted immigrants and punished some criticism of the government. The **Virginia and Kentucky Resolutions** challenged these laws and advanced arguments about state resistance to unconstitutional federal action.
+In the **Citizen Genêt affair of 1793**, France's representative sought American support for French military ventures despite Washington's neutrality policy. Washington requested his recall. The episode tested whether a foreign diplomat could bypass the administration and appeal to popular enthusiasm, making it a dispute about executive authority as well as sympathy for France.
 
-Jefferson's victory in **1800** led to a peaceful transfer of power between parties. The election demonstrated the durability of the constitutional system despite fierce disagreement.
+**Jay's Treaty**, signed in 1794, secured British agreement to evacuate frontier posts it had continued to hold after the Revolution. It also created mechanisms for resolving some financial and shipping disputes. The agreement helped avoid war with Britain's stronger navy and protected important commercial ties, but it failed to end impressment. Critics saw the concessions as favoritism toward Britain while France, America's former ally, fought for its survival against European rivals. **Pinckney's Treaty** with Spain in 1795 addressed a separate danger. Access to the Mississippi River and New Orleans mattered to farmers who could send goods downstream more cheaply than hauling them over the mountains.
+
+French seizures of American shipping brought the problem of neutrality back under President Adams. In the **XYZ Affair**, intermediaries demanded payments before negotiations could proceed. The publication of the dispatches strengthened support for naval preparations, and American and French vessels fought an undeclared **Quasi-War**. Fear of French influence helped Federalists justify the **Alien and Sedition Acts**, which tightened rules on immigrants and made some forms of criticism of federal officials a crime. The **Virginia and Kentucky Resolutions** challenged the constitutionality of the acts and advanced arguments about state resistance to federal power. Adams nevertheless sought a settlement with France and ended the fighting through the Convention of 1800. Jefferson's victory that year brought a peaceful transfer between rival parties. The same administration that enlarged federal power in the name of national security also accepted the political cost of negotiation to keep the conflict from widening.
 
 ### Revolution abroad and opposition at home
 
@@ -299,8 +314,17 @@ The election of 1800 tested that uncertainty in practice. A tie between Jefferso
 Imperial reform after 1763 helped turn colonial resistance into independence. Americans then debated how to create a republic strong enough to govern without threatening liberty. The Constitution provided a lasting framework, but disputes over slavery, federal power, and political opposition remained unresolved.
 :::
 
-## Sources and further reading
+---
 
-- [College Board: AP U.S. History course framework, Unit 3](https://apcentral.collegeboard.org/media/pdf/ap-us-history-course-and-exam-description.pdf)
-- [The American Yawp: The American Revolution](https://www.americanyawp.com/text/05-the-american-revolution/)
-- [The American Yawp: A New Nation](https://www.americanyawp.com/text/06-a-new-nation/)
+## Timeline and turning points
+
+| Date | Development | Why it matters |
+| --- | --- | --- |
+| 1754–1763 | French and Indian War | Britain's victory creates new territorial and financial problems |
+| 1765 | Stamp Act | Direct taxation produces coordinated colonial resistance |
+| 1775 / 1776 | Fighting begins / independence declared | Resistance to imperial policy becomes a war for independence |
+| 1777 / 1781 | Saratoga / Yorktown | French assistance and the defeat at Yorktown make independence possible |
+| 1783 | Treaty of Paris | Britain recognizes U.S. independence |
+| 1787–1788 | Constitution drafted and ratified | A stronger federal system replaces the Articles of Confederation |
+| 1791 | Bill of Rights ratified | Amendments protect specified liberties and reserved powers |
+| 1800 | Jefferson wins the presidency | Power passes between rival political parties |

@@ -33,7 +33,7 @@ $$
 
 Note that the second set is not empty (Its one element is $$\varnothing$$ (the empty set)) and thus has a cardinality of $$1$$.
 
-// add the universal set here
+A **universal set** $$U$$ specifies the objects under discussion. For example, if $$U=\mathbb R$$, complements contain only real numbers. The complement of a set depends on this choice: the complement of $$\{1,2\}$$ inside $$\{1,2,3\}$$ is $$\{3\}$$, while inside $$\mathbb Z$$ it contains every integer other than $$1,2$$.
 
 There are two common ways to describe a set:
 
@@ -45,19 +45,16 @@ The symbol $$\mid$$ in set-builder notation means “such that.” The expressio
 Roster notation is most useful when the list is short or follows an unmistakable pattern. Set-builder notation is better when the membership rule is more important than the list itself. For instance,
 
 $$
-\{m\in\mathbb Z\mid mn=60\text{ for some }n\in\mathbb Z\}
+\{m\in\mathbb Z\mid mn=6\text{ for some }n\in\mathbb Z\}
 $$
 
-is the set of all integer divisors of $$60$$ ($$\mathbb Z$$ means the set of integers). In roster form, the same set is
+is the set of all integer divisors of $$6$$ ($$\mathbb Z$$ means the set of integers). In roster form, the same set is
 
 $$
-\{-60,-30,-20,-15,-12,-10,-6,-5,-4,-3,-2,-1,
-1,2,3,4,5,6,10,12,15,20,30,60\}.
+\{-6,-3,-2,-1,1,2,3,6\}.
 $$
 
-// this list goes off the page, please change to a smaller number so the list is smaller
-
-// add subset notation somewhere above because you list it below in laters sections but don't introduce it here
+Write $$A\subseteq B$$ when every element of $$A$$ belongs to $$B$$; this allows $$A=B$$. Write $$A\subsetneq B$$ for a **proper subset**, meaning $$A\subseteq B$$ and $$A\ne B$$. Set equality means both $$A\subseteq B$$ and $$B\subseteq A$$. Membership and containment are different: $$1\in\{1,2\}$$, while $$\{1\}\subseteq\{1,2\}$$.
 
 <div class="theorem-box">
 
@@ -74,6 +71,38 @@ $$
 :::warning
 The braces describe one set. For example, $$\{1,2\}$$ is a set with two elements, while $$\{\{1,2\}\}$$ is a set with one element—the set $$\{1,2\}$$.
 :::
+
+Let $$A$$ and $$B$$ be subsets of a universal set $$U$$.
+
+<div class="theorem-box">
+
+**Definition.** The main set operations are
+
+$$
+A\cup B=\{x\mid x\in A\text{ or }x\in B\},
+$$
+
+$$
+A\cap B=\{x\mid x\in A\text{ and }x\in B\},
+$$
+
+$$
+A\times B=\{(a,b)\mid a\in A\text{ and }b\in B\},
+$$
+
+$$
+A^c=\{x\in U\mid x\notin A\},
+$$
+
+and the **symmetric difference**
+
+$$
+A\mathbin{\triangle}B=(A\cap B^c)\cup(A^c\cap B).
+$$
+
+</div>
+
+The union contains elements in at least one set. The intersection contains elements shared by both. The symmetric difference contains elements in exactly one of the two sets.
 
 ### Important number sets
 
@@ -139,6 +168,20 @@ The description would place $$1/2$$ both outside and inside $$B$$ depending on h
 When reading set-builder notation, test one candidate at a time: identify the candidate's allowed type, then check every condition after $$\mid$$. This is often clearer than trying to picture the entire set at once.
 :::
 
+The symbol $$\forall$$ means “for every,” while $$\exists$$ means “there exists.” If $$P(x)$$ is a property of elements in a domain $$D$$, then
+
+$$
+\forall x\in D,\ P(x)
+$$
+
+claims that every element of $$D$$ has the property, while
+
+$$
+\exists x\in D\text{ such that }P(x)
+$$
+
+claims that at least one does.
+
 ---
 
 ## Logic and Quantifiers
@@ -182,18 +225,9 @@ When doing logic problems, we often write out the statements using a truth table
 
 Here, “or” is inclusive: $$p\lor q$$ is true when one statement is true or when both are true.
 
-:::key{name="Logical equivalences"}
-The identities used most often in proofs are
+<div class="theorem-box">
 
-$$
-p\Rightarrow q\equiv\neg p\lor q,
-$$
-
-$$
-p\Rightarrow q\equiv\neg q\Rightarrow\neg p,
-$$
-
-and De Morgan's laws
+**Theorem.** De Morgan's laws state that
 
 $$
 \neg(p\lor q)\equiv\neg p\land\neg q,
@@ -201,10 +235,17 @@ $$
 \neg(p\land q)\equiv\neg p\lor\neg q.
 $$
 
-// write this out in a theorem (De Morgan's laws) and a definition (converse, inverse, contrapositive)
-:::
+A negated “or” requires both statements to be false; a negated “and” requires at least one to be false. Checking the four rows of a truth table verifies both equivalences.
 
-The statement $$q\Rightarrow p$$ is the **converse** of $$p\Rightarrow q$$. The statement $$\neg p\Rightarrow\neg q$$ is its **inverse**. Neither is automatically equivalent to the original conditional. The **contrapositive**, $$\neg q\Rightarrow\neg p$$, is equivalent.
+</div>
+
+<div class="theorem-box">
+
+**Definition.** For the conditional $$p\Rightarrow q$$, the **converse** is $$q\Rightarrow p$$, the **inverse** is $$\neg p\Rightarrow\neg q$$, and the **contrapositive** is $$\neg q\Rightarrow\neg p$$.
+
+</div>
+
+The original conditional is equivalent to its contrapositive and to $$\neg p\lor q$$. The converse and inverse are equivalent to each other, but neither is automatically equivalent to the original conditional.
 
 <div class="theorem-box">
 
@@ -230,20 +271,6 @@ The converse says that every even integer is divisible by $$4$$, which is false 
 
 </div>
 
-The symbol $$\forall$$ means “for every,” while $$\exists$$ means “there exists.” If $$P(x)$$ is a property of elements in a domain $$D$$, then
-
-$$
-\forall x\in D,\ P(x)
-$$
-
-claims that every element of $$D$$ has the property, while
-
-$$
-\exists x\in D\text{ such that }P(x)
-$$
-
-claims that at least one does.
-
 The order of quantifiers changes the meaning. Compare
 
 $$
@@ -257,8 +284,6 @@ $$
 $$
 
 The first statement is true: after $$x$$ is chosen, take $$y=-x$$. The second is false because it asks for one fixed number $$y$$ that cancels every real number at once. In the first statement, $$y$$ may depend on $$x$$; in the second, it may not.
-
-// put this notation in the first section (the notation of "for every", "there exists")
 
 Negating a quantified statement switches the quantifier:
 
@@ -302,41 +327,7 @@ In words, “there is a real number that is not the square of any real number.�
 
 ## Set Operations
 
-Let $$A$$ and $$B$$ be subsets of a universal set $$U$$.
-
-<div class="theorem-box">
-
-**Definition.** The main set operations are
-
-$$
-A\cup B=\{x\mid x\in A\text{ or }x\in B\},
-$$
-
-$$
-A\cap B=\{x\mid x\in A\text{ and }x\in B\},
-$$
-
-$$
-A\times B=\{(a,b)\mid a\in A\text{ and }b\in B\},
-$$
-
-$$
-A^c=\{x\in U\mid x\notin A\},
-$$
-
-and the **symmetric difference**
-
-$$
-A\mathbin{\triangle}B=(A\cap B^c)\cup(A^c\cap B).
-$$
-
-</div>
-
-The union contains elements in at least one set. The intersection contains elements shared by both. The symmetric difference contains elements in exactly one of the two sets.
-
-// put this in the first section
-
-// add a better intro after moving the set operations
+The operations introduced above let us build new sets. We can now use logic to explain identities between those sets and check them one element at a time.
 
 These operations are set versions of the logical operations above. Membership in a union uses “or,” membership in an intersection uses “and,” and membership in a complement uses “not”:
 

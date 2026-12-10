@@ -185,7 +185,7 @@ Thus their monic polynomial is $$x^3-s_2x^2+s_1s_3x-s_3^2$$. Recognizing this tr
 
 ---
 
-## Newton Sums
+## Using Newton Sums
 
 If the problem asks for high powers of roots, expanding symmetric identities repeatedly becomes awkward. Define $$p_k=a^k+b^k+c^k$$. For the monic cubic above,
 

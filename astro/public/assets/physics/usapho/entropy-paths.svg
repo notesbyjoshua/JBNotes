@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="title">
+  <title id="title">Two reversible pressure-volume paths from A to B</title>
+  <rect width="480" height="300" rx="12" fill="#fff"/>
+  <g fill="none" stroke-width="2">
+    <path d="M70 33v221h356" stroke="#334155"/>
+    <path d="M70 76h94M70 188h94m0 0v66m180-66v66" stroke="#64748b" stroke-dasharray="5 5"/>
+    <path d="M164 76C224 149.33 284 169.67 344 188" stroke="#1769aa" stroke-width="3"/>
+    <path d="M164 76v112h180" stroke="#a14b14" stroke-width="3"/>
+  </g>
+  <g fill="#1769aa">
+    <path d="m250 142 11 13-17-1z"/>
+  </g>
+  <g fill="#a14b14">
+    <path d="m157 128 7 12 7-12zm86 53 12 7-12 7z"/>
+  </g>
+  <g fill="#172b40">
+    <circle cx="164" cy="76" r="4"/><circle cx="164" cy="188" r="4"/><circle cx="344" cy="188" r="4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#172b40">
+    <text x="49" y="37">p</text><text x="433" y="262">V</text>
+    <text x="41" y="81">pᵢ</text><text x="28" y="193">pᵢ/2</text>
+    <text x="156" y="279">Vᵢ</text><text x="331" y="279">2Vᵢ</text>
+    <text x="153" y="62">A</text><text x="145" y="211">C</text><text x="356" y="193">B</text>
+    <text x="258" y="125" fill="#1769aa">Isothermal</text>
+    <text x="76" y="145" fill="#a14b14">Isochoric</text>
+    <text x="214" y="216" fill="#a14b14">Isobaric</text>
+  </g>
+</svg>

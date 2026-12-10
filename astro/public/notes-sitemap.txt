@@ -139,7 +139,12 @@ https://notesbyjoshua.com/notes/notes/
 https://notesbyjoshua.com/notes/physics/
 https://notesbyjoshua.com/notes/physics/advanced-mechanics-fluids/
 https://notesbyjoshua.com/notes/physics/advanced-mechanics-fluids/advmech/
+https://notesbyjoshua.com/notes/physics/advanced-mechanics-fluids/central-force-motion/
 https://notesbyjoshua.com/notes/physics/advanced-mechanics-fluids/fluiddynamics/
+https://notesbyjoshua.com/notes/physics/advanced-mechanics-fluids/lagrangian-mechanics/
+https://notesbyjoshua.com/notes/physics/advanced-mechanics-fluids/non-inertial-frames/
+https://notesbyjoshua.com/notes/physics/advanced-mechanics-fluids/rigid-body-dynamics/
+https://notesbyjoshua.com/notes/physics/advanced-mechanics-fluids/small-oscillations/
 https://notesbyjoshua.com/notes/physics/eandm/
 https://notesbyjoshua.com/notes/physics/eandm/ac-circuits/
 https://notesbyjoshua.com/notes/physics/eandm/circuits/

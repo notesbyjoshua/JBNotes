@@ -7,29 +7,29 @@ sidebar:
 
 ## Charging and the flow of charge
 
-Ordinary matter contains positively charged nuclei and negatively charged electrons. Most nuclei also contain neutral neutrons. Charging everyday objects mainly involves moving electrons between them. A proton has charge $$+e$$, an electron has charge $$-e$$, and a neutron is neutral, where
+Ordinary matter contains positively charged nuclei and negatively charged electrons, as you may have learned from chemistry class. Charging everyday objects mainly involves moving electrons between them. A proton has charge $$+e$$, an electron has charge $$-e$$, and a neutron is neutral, where
 
 $$
 e=1.602\times 10^{-19}\text{ C}.
 $$
 
-This is the **elementary charge**. An object becomes negative by gaining electrons and positive by losing them. Charging redistributes charge; it does not create net charge. The total charge of an isolated system stays constant.
-
-How that excess charge moves depends on the material:
+This is the **elementary charge**. An object becomes negative by gaining electrons and positive by losing them. Charging can only redistribute charge and cannot create or destroy them (Conservation of Charge). How that excess charge moves depends on the material:
 
 - **Conductors** have mobile charges that can redistribute through the material.
 - **Insulators** have charges that are locally bound, so charge does not freely flow through the object.
 - **Semiconductors** are between the two: they have some mobile charge carriers, but far fewer than a good conductor.
 
-This difference matters when we charge an object. In **conduction**, objects make electrical contact and electrons move between them. Two connected conductors reach the same potential at equilibrium; they do not necessarily end up with equal charges. Identical, widely separated metal spheres are a useful special case: after contact and separation, each has half the original total charge.
+This difference matters when we charge an object. In **conduction**, objects make electrical contact and electrons move between them. Two connected conductors reach the same potential at equilibrium (as we will explain later) and they do not necessarily end up with equal charges.
 
 In **induction**, a nearby charged object changes the charge distribution without touching the conductor. Bring a negative rod near an isolated neutral metal sphere: electrons move to the far side, leaving a positive region near the rod. The sphere is polarized, but its total charge is still zero.
 
-To leave a net positive charge on the sphere, connect it to ground while the negative rod is nearby. Repelled electrons can then leave through the wire. Disconnect the ground **first**, then remove the rod. The remaining positive charge redistributes over the sphere. Removing the rod while the sphere is still grounded would let electrons return and undo the charging. A positive inducing rod reverses the charge signs and electron-flow direction.
+To leave a net positive charge on the sphere, connect it to ground while the negative rod is nearby. Repelled electrons can then leave through the wire. Disconnect the ground first, then remove the rod. The remaining positive charge redistributes over the sphere. Removing the rod while the sphere is still grounded would let electrons return and undo the charging. A positive inducing rod reverses the charge signs and electron-flow direction.
 
 **Grounding** connects the conductor to a large charge reservoir, usually Earth. Electrons flow in either direction until the conductor reaches Earth's potential, which we choose as $$V=0$$. Grounding fixes potential, not net charge: the nearby rod can leave the grounded sphere positively charged even while it is connected.
 
 <img class="note-img note-img--w480" src="/assets/physics/usapho/comments/grounding.svg" alt="A negative rod repels electrons from a metal sphere through a wire to Earth, with arrows for electron flow and the ground symbol" loading="lazy" decoding="async" />
+
+// add an example question about a gold leaf electroscope
 
 ---
 
@@ -51,7 +51,18 @@ The force is repulsive for like charges and attractive for opposite charges.
 
 Here $$\hat r$$ points from source charge $$q_1$$ toward the charge $$q_2$$ experiencing the force. The signs of $$q_1q_2$$ then give the direction. Doubling the separation reduces the force to one quarter; the expression applies to stationary point charges in vacuum, or outside spherically symmetric charge distributions when their centers can be used as the source points.
 
-For several charges, use **superposition**: each source contributes its own force, and the net force is their vector sum. If a charge $$q$$ sits at $$\vec r$$ and source charges $$q_i$$ sit at $$\vec r_i$$,
+The constant $$\varepsilon_0$$, read “epsilon naught,” is the **vacuum permittivity**. It sets the strength of electric interactions in SI units:
+
+$$
+\varepsilon_0\approx8.854\times10^{-12}\ \frac{\mathrm C^2}{\mathrm{N\,m}^2}
+=8.854\times10^{-12}\ \mathrm{F/m},
+\qquad
+k=\frac{1}{4\pi\varepsilon_0}\approx8.988\times10^9\ \frac{\mathrm{N\,m}^2}{\mathrm C^2}.
+$$
+
+The factor $$4\pi$$ comes from the geometry of a sphere, which has area $$4\pi r^2$$. We will see it cancel when integrating a point charge's field over a spherical surface in Gauss's law.
+
+For several charges, we can use **superposition**: each source contributes its own force, and the net force is their vector sum. If a charge $$q$$ sits at $$\vec r$$ and source charges $$q_i$$ sit at $$\vec r_i$$,
 
 $$
 \vec F(\vec r)=kq\sum_i q_i\frac{\vec r-\vec r_i}{\lvert\vec r-\vec r_i\rvert^3}.
@@ -66,20 +77,9 @@ $$
 
 The source coordinate $$\vec r'$$ varies during integration; the observation point $$\vec r$$ stays fixed. Resolve directions before integrating. Adding force magnitudes would miss cancellations.
 
-### Vacuum permittivity
+// replace the equations with 1/r^2 instead of r/r^3 since it is weird writing it that way
 
-The constant $$\varepsilon_0$$, read “epsilon naught,” is the **vacuum permittivity**. It sets the strength of electric interactions in SI units:
-
-$$
-\varepsilon_0\approx8.854\times10^{-12}\ \frac{\mathrm C^2}{\mathrm{N\,m}^2}
-=8.854\times10^{-12}\ \mathrm{F/m},
-\qquad
-k=\frac{1}{4\pi\varepsilon_0}\approx8.988\times10^9\ \frac{\mathrm{N\,m}^2}{\mathrm C^2}.
-$$
-
-The factor $$4\pi$$ comes from the geometry of a sphere, which has area $$4\pi r^2$$. We will see it cancel when integrating a point charge's field over a spherical surface in Gauss's law.
-
-In a uniform, linear, isotropic dielectric filling the region, we often use $$\varepsilon=\varepsilon_r\varepsilon_0$$. Interfaces and nonuniform materials require more care because polarization adds bound charges; those effects are covered in the capacitor and dielectric notes.
+In addition, since force is a vector, we can also decompose the force into components, which is very useful in cases of symmetry.
 
 <div class="theorem-box">
 
@@ -96,6 +96,8 @@ $$
 For $$b\gg a$$ this approaches $$-2kQq/b^2$$, the force of a single charge $$2Q$$ at the origin.
 
 </div>
+
+// add a ran problem (hw 1 problem 2)
 
 ## Electric fields
 
@@ -137,17 +139,21 @@ Choose coordinates that fit the geometry (e.g. rectangular, polar, or spherical)
 
 <div class="theorem-box">
 
-**Example.** Find the electric field of a uniformly charged disk with radius $$R$$ at a point $$x$$ above the center.
+**Example.** Find the electric field of a uniformly charged disk with radius $$R$$ at a point $$x$$ above the center. Assume the disk has surface density $$\sigma$$
 
 <img class="note-img note-img--w480" src="/assets/physics/usapho/comments/charged-disk.svg" alt="Charged disk of radius R, thin source ring of radius r and width dr, and observation point P a distance x along the disk axis" loading="lazy" decoding="async" />
 
-A uniformly charged disk can be built from thin rings. If the disk has surface charge density $$\sigma$$, then a ring of radius $$r$$ and thickness $$dr$$ has
+// remove the label "surface density sigma", move the label for r a bit lower, say "dr" instead of "ring width dr", remove the "sqrt(x^2+r^2)" label
+
+For visualization purposes, we rotate the figure so the disk is vertical (still the same problem). A uniformly charged disk can be built from thin rings. If the disk has surface charge density $$\sigma$$, then a ring of radius $$r$$ and thickness $$dr$$ has
 
 $$
 dq=\sigma(2\pi r\,dr).
 $$
 
 Using the on-axis field of a thin ring — a ring of charge $$dq$$ at radius $$r$$ contributes an axial field $$k\,x\,dq/(x^2+r^2)^{3/2}$$ (this ring result is derived cheaply from the potential in the potential section below),
+
+// actually derive the formula for a ring for this problem
 
 $$
 dE_x=k\frac{x\,dq}{(x^2+r^2)^{3/2}}
@@ -212,11 +218,9 @@ The apparent $$1/r^2$$ singularity cancels against the volume element, so the in
 
 </div>
 
----
-
 ### Electric field lines
 
-Field lines are a visual tool:
+One way electric fields are visualized are using electric field lines. Field lines are a visual tool:
 
 - They begin on positive charge and end on negative charge.
 - They point in the direction of $$\vec E$$.
@@ -225,9 +229,11 @@ Field lines are a visual tool:
 
 Field lines are not the field itself. They are a way to visualize a vector field in space.
 
-// note to self: add the hw problem about electric field lines (problem 6 of Ran, HW 1)
+// add an image of example field lines
 
 ## Electric flux and Gauss' Law
+
+// talk aout field lines and electric flux somewhere here, and then add a ran problem (hw 1 problem 6)
 
 Electric flux measures how much electric field passes through a surface:
 
@@ -235,9 +241,9 @@ $$
 \Phi_E=\int \vec E\cdot d\vec A.
 $$
 
-The direction of $$d\vec A$$ is the local normal direction. For a closed surface, the outward normal is positive by convention.
+The direction of $$d\vec A$$ is the local normal direction (perpendicular to the surface). For a closed surface, the outward normal is positive by convention.
 
-For a uniform field through a flat area,
+For a uniform field through a flat area, we get a simpler formula:
 
 $$
 \Phi_E=EA\cos\theta.
@@ -245,7 +251,9 @@ $$
 
 <img class="note-img note-img--w480" src="/assets/physics/usapho/comments/flux.svg" alt="Uniform electric field crossing a tilted surface, with area normal and angle theta between the field and normal" loading="lazy" decoding="async" />
 
-For an open surface, flux depends on its area and orientation. For a **closed** surface, count outward crossings positively and inward crossings negatively. An external charge can send field through the surface, but its entering and leaving contributions cancel. Gauss's law makes this connection between net flux and enclosed charge exact:
+// remove the label "phi = ...", "area A"
+
+For an open surface, flux depends on its area and orientation. For a **closed** surface, count outward crossings positively and inward crossings negatively. An external charge can send field through the surface, but its entering and leaving contributions cancel. Gauss's law is used to solve these problems:
 
 <div class="theorem-box">
 
@@ -354,9 +362,9 @@ The total charge is $$\pi\rho_0R^3$$. The two expressions agree at $$r=R$$, and 
 
 </div>
 
-### Standard Gaussian results
+// add a harder problem
 
-// note to self, make sure to every standard E is here
+### Standard Gaussian results
 
 Often times, USAPhO problems rely on standard cases of Gauss' Law (which you can try to derive yourself!).
 
@@ -406,7 +414,30 @@ $$
 
 The direction is perpendicular to the sheet, away from positive charge and toward negative charge.
 
-Feel free to derive these yourself, although the procedures are pretty standard.
+For an infinite solid nonconducting cylinder of radius $$R$$ and uniform volume charge density $$\rho$$, the signed radial field is
+
+$$
+E_r(r)=
+\begin{cases}
+\rho r/(2\varepsilon_0),&0\le r\le R,\\
+\rho R^2/(2\varepsilon_0r),&r\ge R.
+\end{cases}
+$$
+
+A coaxial Gaussian cylinder of length $$\ell$$ has flux $$E_r2\pi r\ell$$. Inside the material it encloses $$\rho\pi r^2\ell$$; outside it encloses $$\rho\pi R^2\ell$$. This explains both branches and their agreement at the surface.
+
+For an infinite slab occupying $$-a\le x\le a$$ with uniform density $$\rho$$, symmetry makes the field normal to its midplane. The signed component is
+
+$$
+E_x(x)=
+\begin{cases}
+-\rho a/\varepsilon_0,&x<-a,\\
+\rho x/\varepsilon_0,&-a\le x\le a,\\
+\rho a/\varepsilon_0,&x>a.
+\end{cases}
+$$
+
+A pillbox centered on the midplane has two contributing faces. Before its faces leave the slab, enclosed charge grows with their separation; afterward it stays fixed. Infinite cylinders, lines, planes, and slabs are idealizations. Finite objects approach these results only where edge effects are negligible.
 
 Two of these combine constantly. A **pair of parallel, oppositely charged sheets** $$\pm\sigma$$ superpose to give a uniform field between them and (ideally) zero field outside:
 
@@ -416,7 +447,7 @@ $$
 
 This is the parallel-plate capacitor field — twice the single-sheet value, because in the gap both sheets push the same way while outside they cancel.
 
-Superposition also cracks a classic that has no symmetry of its own:
+// make the formulas above into a table or smth to make it look prettier
 
 <div class="theorem-box">
 
@@ -431,6 +462,25 @@ $$
 The field point $$\vec r$$ cancels, leaving the same field everywhere in the cavity: a **uniform** field $$\dfrac{\rho}{3\varepsilon_0}\vec d$$ parallel to the displacement $$\vec d$$.
 
 </div>
+
+// add a harder problem
+
+### Other standard fields from direct integration
+
+Gauss's law always holds, but it does not by itself isolate the local field when the Gaussian surface lacks enough symmetry. Keep these common finite-source results separate from the infinite-source shortcuts:
+
+| Source and observation point | Field in vacuum |
+| --- | --- |
+| Point charge $$Q$$, distance $$r>0$$ | $$\vec E=kQ\hat r/r^2$$ |
+| Uniform ring, radius $$R$$ and total charge $$Q$$, axis coordinate $$z$$ from its center | $$E_z=kQz/(z^2+R^2)^{3/2}$$ |
+| Uniform disk, radius $$R$$ and surface density $$\sigma$$, axis coordinate $$z>0$$ | $$E_z=\dfrac{\sigma}{2\varepsilon_0}\left(1-\dfrac z{\sqrt{z^2+R^2}}\right)$$ |
+| Uniform rod of length $$2L$$ and line density $$\lambda$$, distance $$s>0$$ along its perpendicular bisector | $$E_\perp=\dfrac{2k\lambda L}{s\sqrt{s^2+L^2}}$$ |
+
+The signed ring field points away from the ring's plane for positive $$Q$$. The disk expression is stated only above the disk; below it, reflect the direction. As $$z\gg R$$, the ring and disk approach the point-charge field. As $$R\to\infty$$ with fixed $$\sigma$$, the disk approaches the infinite-sheet result. As $$L\to\infty$$, the rod approaches an infinite line. These limits help check coefficients and powers.
+
+// add a ran problem (hw 1 problem 4)
+
+---
 
 ## Electrostatic equilibrium in conductors
 
@@ -478,6 +528,8 @@ $$
 Doubling the charge quadruples the pressure. At fixed charge, doubling the radius reduces the pressure by a factor of $$16$$. The pressure is outward for either sign of $$Q$$.
 
 </div>
+
+//
 
 ### Conducting cavities
 
@@ -531,7 +583,7 @@ The off-center position makes the inner surface charge nonuniform, but it does n
 
 ### Review: Conservative forces
 
-A force is **conservative** if the work it does between two points is path-independent, i.e.
+As a reminder, a force is **conservative** if the work it does between two points is path-independent, i.e.
 
 $$
 W=\int_A^B \vec F\cdot d\vec\ell
@@ -545,7 +597,13 @@ $$
 \vec F=-\nabla U
 $$
 
-for some scalar potential energy $$U$$. Defining $$\Delta U=U(B)-U(A)=-W$$ then guarantees mechanical energy conservation, $$\Delta E_k+\Delta U=0$$, since the work–energy theorem gives $$\Delta E_k=W$$. Only **differences** in $$U$$ are physical; you must fix a reference where $$U=0$$, and that choice is arbitrary.
+for some scalar potential energy $$U$$. Defining $$\Delta U=U(B)-U(A)=-W$$ then guarantees mechanical energy conservation, $$\Delta E_k+\Delta U=0$$, since the work–energy theorem gives $$\Delta E_k=W$$. Only **differences** in $$U$$ are physical, meaning you must fix a reference where $$U=0$$, and that choice is arbitrary.
+
+### Defining electric potential energy and electric potential
+
+For a charge $$q$$ in the field of a fixed $$Q$$ with the reference at infinity, we define the electric potential energy to be $$U(r)=kQq/r$$.
+
+// derive the proof for electric potential energy formula, starting with the conservative nature of the coulomb force and then deriving U
 
 <div class="theorem-box">
 
@@ -561,9 +619,7 @@ which depends only on the initial and final distances and not the path. For a sy
 
 </div>
 
-### Potential energy and potential
-
-For a charge $$q$$ in the field of a fixed $$Q$$ with the reference at infinity, $$U(r)=kQq/r$$. In a general field, pick a reference point $$O$$ with $$U_O=0$$:
+In a general field, pick a reference point $$O$$ with $$U_O=0$$:
 
 $$
 E_p(A)=-\int_O^A q\vec E\cdot d\vec\ell .
@@ -586,7 +642,9 @@ $$
 
 For like charges this is positive: bringing them together requires positive external work. For opposite charges it is negative: the electric force does positive work as they approach.
 
-The **electric potential** is defined as the energy per unit charge,
+// the part above should go into a proof box
+
+In addition to electric potential energy, we also define the **electric potential**, which is defined to be the energy per unit charge,
 
 $$
 V(A)=\frac{E_p}{q}=-\int_O^A \vec E\cdot d\vec\ell,
@@ -625,7 +683,9 @@ This matches the vector field integral with less calculation. To find $$\vec E$$
 
 </div>
 
-### Solving Potentials
+// add a ran problem (hw 2 problem 2)
+
+### Common potentials
 
 - **Uniform field:** $$\Delta V=-\vec E\cdot \vec d$$.
 - **Center of a uniformly charged hemispherical shell** (radius $$R$$, charge $$Q$$): every element sits at distance $$R$$, so $$V=\frac{k}{R}\int dq=\frac{kQ}{R}$$. The same "constant $$r$$" trick gives the full shell.
@@ -636,17 +696,35 @@ This matches the vector field integral with less calculation. To find $$\vec E$$
 
 If you want, it is a good exercise to derive these yourself!
 
+// put this into a table or smth
+
 ### Problem-solving tips
 
 A few habits that save the most time on potential problems:
 
 :::tip
-- **Reach for the scalar first.** Potential adds without components, so $$V=k\int dq/r$$ is almost always easier than the field integral. If you ultimately need $$\vec E$$ on a symmetry axis, find $$V$$ and take $$-\nabla V$$ (as in the ring example above).
+- **Reach for the scalar first.** Potential adds without components, so $$V=k\int dq/r$$ is almost always easier than the field integral. If you ultimately need $$\vec E$$ on a symmetry axis, find $$V$$ and take $$-\nabla V$$.
 - **Look for "constant $$r$$."** If every charge element is equidistant from the field point (e.g. the center of a ring, shell, arc, or hemisphere) the integral collapses to $$V=kQ/r$$ with no work.
 - **If you already have $$\vec E$$, integrate it, don't re-integrate $$dq$$.** Once Gauss's law has given $$\vec E$$, use $$\Delta V=-\int\vec E\cdot d\vec\ell$$ along the simplest path (usually radial, so $$\vec E\cdot d\vec\ell=E\,dr$$).
 - **Choose the reference to kill terms.** Use $$V(\infty)=0$$ for localized charge; for an infinite line or plane pick a convenient finite point and track only differences.
 - **Use continuity of $$V$$ as a free check.** When you stitch together piecewise regions (inside/outside a shell, across a boundary), the pieces must agree in value even where $$\vec E$$ jumps. A mismatch means an algebra error.
 :::
+
+<div class="theorem-box">
+
+**Example.** A uniformly charged hemispherical shell of radius $$R$$ lies in $$z\ge0$$ and carries total charge $$Q$$. Find the field at the center.
+
+The potential $$kQ/R$$ at the center alone cannot tell us its derivative. Keep the observation height $$z$$ variable. Each source element at polar angle $$\theta$$ is a distance $$\sqrt{R^2+z^2-2Rz\cos\theta}$$ away. Differentiating its contribution to the potential and only then taking $$z=0$$ gives
+
+$$
+E_z(0)=-\frac{k}{R^2}\int\cos\theta\,dq.
+$$
+
+A ring of angular width $$d\theta$$ carries $$dq=2\pi R^2\sigma\sin\theta\,d\theta$$. The integral from $$0$$ to $$\pi/2$$ is $$Q/2$$. Symmetry cancels transverse components, leaving $$\vec E(0)=-kQ\hat z/(2R^2)$$.
+
+</div>
+
+// add a harder problem
 
 ### Equipotential surfaces and the gradient
 
@@ -685,7 +763,6 @@ $$
 The field is perpendicular to the line and has magnitude $$2\sqrt2 Aa$$. Potential zero at a point does not imply field zero there.
 
 </div>
-
 
 <div class="theorem-box">
 
@@ -876,15 +953,11 @@ $$
 
 </div>
 
-<div class="theorem-box">
-
-**Example.** // note to self: use a Ran problem
-
-</div>
-
 ---
 
 ## Problem-solving strategy
+
+For an off-center charge $$q$$ at distance $$a<R$$ inside a spherical cavity of radius $$R$$, the same sphere distance ratio gives an image $$-qR/a$$ at distance $$R^2/a$$, now **outside the cavity**. It fixes the cavity wall to constant potential. In an isolated neutral conductor with spherical exterior of radius $$b$$, Gauss’s law fixes the inner charge at $$-q$$ and the outer charge at $$+q$$. The exterior field is therefore that of a **centered** charge $$q$$ by uniqueness, even though the internal charge is off-center. Add the constant $$kq/b$$ to the cavity potential to match the metal. Grounding the shell instead gives zero exterior field when there are no external sources.
 
 :::strategy
 1. **A handful of discrete point charges, want force or field:** Coulomb's law $$\vec F=k\dfrac{q_1q_2}{r^2}\hat r$$ with vector superposition $$\vec E_{\text{net}}=\sum_i\vec E_i$$. Resolve into components or use symmetry to kill a direction before adding — never sum magnitudes.
@@ -897,3 +970,21 @@ $$
 :::
 
 Capacitance, electric dipoles, polarization, and dielectric fields continue in [Capacitors and Dielectrics](/notes/physics/eandm/conductors-capacitors/).
+
+---
+
+:::equations
+| Idea | Equation and conditions |
+| --- | --- |
+| Superposition | $$\vec E(\vec r)=k\int(\vec r-\vec r')\,dq/\lvert\vec r-\vec r'\rvert^3$$, away from point-source singularities |
+| Gauss's law | $$\oint\vec E\cdot d\vec A=Q_{\rm enc}/\varepsilon_0$$, outward normal |
+| Infinite line | $$E_r=\lambda/(2\pi\varepsilon_0r)$$ |
+| Infinite sheet | $$E_n=\sigma/(2\varepsilon_0)$$ on either side, directed away for $$\sigma>0$$ |
+| Conductor boundary | $$\vec E_{\rm inside}=0$$; $$E_{n,\rm outside}=\sigma/\varepsilon_0$$, electrostatic equilibrium in vacuum |
+| Uniform solid cylinder | $$E_r=\rho r/(2\varepsilon_0)$$ inside; $$\rho R^2/(2\varepsilon_0r)$$ outside |
+| Uniform slab | $$E_x=\rho x/\varepsilon_0$$ for $$\lvert x\rvert\le a$$; $$\rho a\operatorname{sgn}(x)/\varepsilon_0$$ outside |
+| Potential and energy | $$\vec E=-\nabla V$$; $$\Delta U=q\Delta V$$; $$\Delta K=-\Delta U$$ for electrostatic work alone |
+| Field energy | $$U=\tfrac12\varepsilon_0\int E^2\,dV$$ in vacuum |
+| Grounded plane image | $$F=kq^2/(4a^2)$$ toward plane; $$U=-kq^2/(4a)$$ with zero at infinite separation |
+| Uniform hemispherical shell | $$\vec E_{\rm center}=-kQ\hat z/(2R^2)$$ for the shell in $$z\ge0$$ |
+:::

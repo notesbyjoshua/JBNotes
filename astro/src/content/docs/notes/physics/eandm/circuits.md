@@ -507,6 +507,14 @@ but real lamps and other temperature-dependent devices need not remain ohmic far
 
 ---
 
+<div class="theorem-box">
+
+**Example.** Two identical bulbs rated $$120\ \mathrm V,\ 20\ \mathrm W$$ are connected in series across $$120\ \mathrm V$$. Treating their rated resistances as constant, find the power of each bulb.
+
+At its rating each bulb has resistance $$R=120^2/20=720\ \Omega$$. Equal resistors in series split the source voltage equally. Each receives $$60\ \mathrm V$$, so its power is $$60^2/720=5\ \mathrm W$$. Together they draw $$10\ \mathrm W$$. In a real incandescent bulb the filament resistance also changes when it cools.
+
+</div>
+
 ## Measuring current and voltage
 
 An ideal voltmeter has infinite resistance and is connected in parallel. It draws no current and behaves like an open branch. An ideal ammeter has zero resistance and is connected in series. It causes no voltage drop and behaves like a wire.

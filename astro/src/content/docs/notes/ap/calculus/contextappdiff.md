@@ -321,6 +321,46 @@ The particle slows down on $$(0,1)$$ and $$(3,4)$$, and speeds up on $$(1,3)$$ a
 
 </div>
 
+### Distance and displacement from position
+
+**Displacement** is the signed change in position:
+
+$$
+\Delta s=s(b)-s(a).
+$$
+
+**Total distance traveled** counts all motion positively. If the particle changes direction, its distance can exceed the magnitude of its displacement. Find the times where velocity changes sign, divide the interval at those times, and add the absolute changes in position. If $$a=t_0<t_1<\cdots<t_n=b$$ contains every direction change, then
+
+$$
+D=\sum_{i=1}^n\lvert s(t_i)-s(t_{i-1})\rvert.
+$$
+
+A stop without a sign change does not require a new segment, though including it gives the same total. This method needs a position function or enough position values. A velocity table alone generally does not determine exact distance without further information.
+
+<div class="theorem-box">
+
+**Example.** A particle has position $$s(t)=t^3-6t^2+9t$$ meters for $$0\le t\le4$$. Find its displacement and total distance traveled.
+
+Differentiate to locate possible direction changes:
+
+$$
+v(t)=3(t-1)(t-3).
+$$
+
+Velocity is positive on $$(0,1)$$, negative on $$(1,3)$$, and positive on $$(3,4)$$. Evaluate position at the endpoints and turning times:
+
+$$
+s(0)=0,\qquad s(1)=4,\qquad s(3)=0,\qquad s(4)=4.
+$$
+
+The displacement is $$s(4)-s(0)=4\ \mathrm m$$. The total distance is
+
+$$
+\lvert4-0\rvert+\lvert0-4\rvert+\lvert4-0\rvert=12\ \mathrm m.
+$$
+
+</div>
+
 ---
 
 ## Related rates
@@ -1371,6 +1411,8 @@ AP free-response scoring usually expects a complete sentence with units. A corre
 :::equations
 | Idea | Equation and conditions |
 | --- | --- |
+| Displacement | $$\Delta s=s(b)-s(a)$$ |
+| Distance from position | $$D=\sum_i\lvert s(t_i)-s(t_{i-1})\rvert$$, splitting at every direction change |
 | Average rate | $$[Q(b)-Q(a)]/(b-a),\quad a\ne b$$ |
 | Instantaneous rate | $$Q'(t)=\lim_{h\to0}[Q(t+h)-Q(t)]/h$$ |
 | Composed rates | $$dQ/dt=(dQ/dx)(dx/dt)$$ |
@@ -1396,7 +1438,7 @@ AP free-response scoring usually expects a complete sentence with units. A corre
 
 ## Practice
 
-::::frq{id="calc-contextappdiff-1"}
+::::problem
 1. A particle's position in meters is $$s(t)=t^2$$, but an inaccurate clock displays $$\tau(t)=t+\frac12\sin t$$ seconds instead of the true time $$t$$. Here $$t\ge0$$ is the numerical value of true time in seconds. The observer defines acceleration using the displayed time. Find the difference between reported acceleration $$\frac{d^2s}{d\tau^2}$$ at $$t=3\pi/2$$ and the real acceleration of the particle.
 
 :::solution
@@ -1434,7 +1476,7 @@ The reported value is smaller by $$3\pi/2$$ meters per second squared; it even h
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-2"}
+::::problem
 2. A particle moves along a line with velocity
 
    $$
@@ -1470,7 +1512,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-3"}
+::::problem
 3. Two cars travel on perpendicular roads. Their positions relative to the intersection are $$(x(t),0)$$ and $$(0,y(t))$$, where $$x$$ and $$y$$ are signed distances in meters and $$t$$ is in seconds. Both cars maintain constant, but unknown, signed velocities $$u=x'(t)$$ and $$w=y'(t)$$. At $$t=0$$,
 
    $$
@@ -1539,7 +1581,7 @@ with both velocity components measured in meters per second.
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-5"}
+::::problem
 4. Water is pumped from an inverted conical tank into an upright cylindrical tank, with no loss. The cone has height $$6$$ meters and top radius $$3$$ meters; the cylinder has radius $$1$$ meter. Write $$h(t)$$ for the cone's water depth, $$z(t)$$ for the cylinder's water depth, and $$Q(t)>0$$ for the transfer rate in cubic meters per minute. Assume $$Q$$ is differentiable.
 
    At a particular instant,
@@ -1600,7 +1642,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-6"}
+::::problem
 5. A point moves on the circle
 
    $$
@@ -1646,7 +1688,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-7"}
+::::problem
 6. Let $$y=f(x)$$ be the differentiable branch through $$(1,1)$$ of the curve
 
    $$
@@ -1684,7 +1726,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-8"}
+::::problem
 7. Construct a pair of functions $$f$$ and $$g$$ that are continuously differentiable near $$0$$, satisfy
 
    $$
@@ -1745,7 +1787,7 @@ The numerator $$1+2x$$ tends to the positive number $$1$$, so the divergence is 
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-9"}
+::::problem
 8. The true density of a solid cylinder is
 
    $$
@@ -1804,7 +1846,7 @@ At $$\varepsilon=0.01$$, the exact signed percentage error is about $$-0.0292\%$
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-10"}
+::::problem
 9. Evaluate the limit exactly:
 
     $$
@@ -1856,7 +1898,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-11"}
+::::problem
 10. For $$-1<x<1$$ with $$x\ne0$$, define
 
     $$
@@ -1925,7 +1967,7 @@ $$
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-12"}
+::::problem
 11. Evaluate the limit exactly:
 
     $$
@@ -1994,83 +2036,36 @@ $$
 :::
 ::::
 
-::::frq{id="calc-contextappdiff-bonus-newton-iteration"}
-12. (Bonus, Newton's method)
+::::frq{id="calc-contextappdiff-bonus-refraction"}
+12. (Bonus, Snell's Law)
 
-    Fix $$a>0$$ and choose any $$x_0>0$$. For each integer $$n\ge0$$, let $$x_{n+1}$$ be the $$x$$-intercept of the tangent line to
-
-    $$
-    y=x^2-a
-    $$
-
-    at the point $$(x_n,x_n^2-a)$$. Find a closed formula for $$x_n$$ in terms of $$a$$, $$x_0$$, and $$n$$, rather than only a recurrence.
+    Two transparent materials meet at the horizontal line $$y=0$$. Light travels at constant speed $$v_1>0$$ above the line and $$v_2>0$$ below it. A ray goes from $$A=(0,a)$$ to $$B=(d,-b)$$ with $$a,b,d>0$$. In this model the ray follows straight segments on each side and chooses the crossing point $$P=(x,0)$$ that minimizes total travel time. Derive the relation between the speeds and the angles $$\theta_1,\theta_2$$ that the two segments make with the vertical line through $$P$$.
 
 :::solution
-First use calculus to find the iteration. The tangent line at $$x_n$$ has slope $$2x_n$$, so its equation is
+Each travel time is distance divided by speed, so
 
 $$
-y-(x_n^2-a)=2x_n(x-x_n).
+T(x)=\frac{\sqrt{a^2+x^2}}{v_1}
++\frac{\sqrt{b^2+(d-x)^2}}{v_2}.
 $$
 
-Its $$x$$-intercept satisfies
+Differentiating gives
 
 $$
-0=x_n^2-a+2x_n(x_{n+1}-x_n),
+T'(x)=\frac{x}{v_1\sqrt{a^2+x^2}}
+-\frac{d-x}{v_2\sqrt{b^2+(d-x)^2}}.
 $$
 
-giving
+The derivative is negative at $$x=0$$ and positive at $$x=d$$. It is strictly increasing on the entire real line: its derivative is the sum of the two positive terms $$a^2/[v_1(a^2+x^2)^{3/2}]$$ and $$b^2/[v_2(b^2+(d-x)^2)^{3/2}]$$. Thus $$T'$$ changes from negative to positive at one and only one crossing in $$(0,d)$$, giving the absolute minimum.
+
+At this crossing, the ratios of horizontal leg to hypotenuse are $$\sin\theta_1=x/\sqrt{a^2+x^2}$$ and $$\sin\theta_2=(d-x)/\sqrt{b^2+(d-x)^2}$$. Setting $$T'(x)=0$$ therefore gives Snell's law in speed form:
 
 $$
-x_{n+1}=\frac{x_n^2+a}{2x_n}.
+\boxed{\frac{\sin\theta_1}{v_1}=\frac{\sin\theta_2}{v_2}.}
 $$
 
-Every iterate stays positive, so each subsequent tangent is well-defined. Finding a closed formula requires a different variable: let $$r=\sqrt a$$ and compare the distances to $$r$$ and $$-r$$. The recurrence gives
+If light travels more slowly in the second material, then $$\theta_2<\theta_1$$: the ray bends toward the vertical.
 
-$$
-x_{n+1}-r=\frac{(x_n-r)^2}{2x_n},
-\qquad
-x_{n+1}+r=\frac{(x_n+r)^2}{2x_n}.
-$$
-
-Divide these two identities:
-
-$$
-\frac{x_{n+1}-r}{x_{n+1}+r}
-=\left(\frac{x_n-r}{x_n+r}\right)^2.
-$$
-
-Thus, if
-
-$$
-q_n=\frac{x_n-r}{x_n+r},
-$$
-
-the nonlinear iteration becomes the simple squaring rule $$q_{n+1}=q_n^2$$. By induction,
-
-$$
-q_n=q_0^{\,2^n},
-\qquad q_0=\frac{x_0-r}{x_0+r}.
-$$
-
-Solving $$q_n=(x_n-r)/(x_n+r)$$ for $$x_n$$ gives the closed formula
-
-$$
-\boxed{
-x_n=\sqrt a\,\frac{1+q_0^{\,2^n}}{1-q_0^{\,2^n}},
-\qquad
-q_0=\frac{x_0-\sqrt a}{x_0+\sqrt a}.
-}
-$$
-
-Because $$x_0>0$$ and $$\sqrt a>0$$, we have $$\lvert q_0\rvert<1$$. The formula therefore shows that $$x_n\to\sqrt a$$. It also explains the rapid improvement: after the first iterate, each new error is the square of the previous error divided by $$2x_n$$.
-
-The iteration is a repeated composition of the map $$N(x)=(x+a/x)/2$$. Its derivative satisfies
-
-$$
-N'(x)=\frac12\left(1-\frac a{x^2}\right),
-\qquad N'(\sqrt a)=0,
-$$
-
-so the iteration map has a horizontal tangent at the desired root. The exact error identity above shows how that flatness leads to squared errors, without using a power series.
+The least-time assumption in this problem is the form of Fermat's principle that applies to this path.
 :::
 ::::

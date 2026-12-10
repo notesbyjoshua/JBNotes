@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img">
+  <title>Reverse three-leg pressure-volume cycle</title>
+  <rect width="480" height="300" rx="12" fill="#fff"/>
+  <g fill="none" stroke-width="2">
+    <path d="M70 33v221h356M66 194h118m-118-113h118m0 177v-64m180 64v-64" stroke="#64748b" stroke-dasharray="5 5"/>
+    <path d="M70 33v221h356" stroke="#334155"/>
+    <path d="M184 81v113h180Q255 163 184 81" fill="#edf4fa" stroke="#1769aa" stroke-width="3"/>
+  </g>
+  <path d="M177 131h14l-7 11zm81 56v14l12-7zM232 124l14 2-8 9z" fill="#1769aa"/>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#172b40">
+    <text x="49" y="35">p</text><text x="433" y="262">V</text>
+    <text x="29" y="87">2p₀</text><text x="37" y="200">p₀</text>
+    <text x="175" y="282">V₀</text><text x="349" y="282">2V₀</text>
+    <text x="161" y="217">A</text><text x="166" y="72">B</text><text x="375" y="200">C</text>
+    <text x="277" y="126">Isothermal</text>
+  </g>
+</svg>
